@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28 14:01 UTC",
+ "generated": "2026-11-29 14:08 UTC",
  "source_note": "Auto-scraped from 7 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
@@ -14,87 +14,6 @@
  },
  "events": [
   [
-   "2026-11-28",
-   "17:00",
-   "Sitaattiklubi Sitaattiklubi",
-   "Tampere-talo",
-   "rock",
-   0,
-   "https://keikat.live/keikka/9088-sitaattiklubi"
-  ],
-  [
-   "2026-11-28",
-   "18:00",
-   "Stam1na, Stoned Statues Metal Stam1na, Stoned Statues Tullikamarin",
-   "Klubi",
-   "metal",
-   0,
-   "https://keikat.live/keikka/2183-stam1na-stoned-statues"
-  ],
-  [
-   "2026-11-28",
-   "18:00",
-   "Kohtaamisia – Alma Solina & Hale Heikkilä Kohtaamisia – Alma Solina & Hale Heikkilä",
-   "Olotila",
-   "rock",
-   0,
-   "https://keikat.live/keikka/8714-kohtaamisia-alma-solina-hale-heikkila"
-  ],
-  [
-   "2026-11-28",
-   "19:00",
-   "Anssi Kela - Nummela 25-vuotisjuhlakiertue Anssi Kela - Nummela 25-vuotisjuhlakiertue",
-   "Tampere-talo",
-   "rock",
-   0,
-   "https://keikat.live/keikka/10315-anssi-kela-nummela-25-vuotisjuhlakiertue"
-  ],
-  [
-   "2026-11-28",
-   "20:30",
-   "Wyatt E (be) (23.00), Fife the Hierophant (uk) (22.00), Radien (21.00)",
-   "Vastavirta-Klubi",
-   "rock",
-   0,
-   "https://www.vastavirta.net"
-  ],
-  [
-   "2026-11-28",
-   "21:00",
-   "Moonlight Bandits Rock Moonlight Bandits Katubaari",
-   "Axu",
-   "rock",
-   0,
-   "https://keikat.live/keikka/4529-moonlight-bandits"
-  ],
-  [
-   "2026-11-28",
-   "21:00",
-   "Master Boot Record (ITA) & Fulci (ITA) + Arottenbit (ITA) K-18 Master Boot Record (ITA) & Fulci (ITA) + Arottenbit (ITA) K-18 Panimoravintola",
-   "Plevna",
-   "rock",
-   0,
-   "https://keikat.live/keikka/7781-master-boot-record-ita-fulci-ita-arottenbit-ita-k-18"
-  ],
-  [
-   "2026-11-28",
-   "21:00",
-   "Soul Gutter, Rückwater, Liane Metal Festari Soul Gutter, Rückwater, Liane Kulttuurikeskus",
-   "Maanalainen",
-   "metal",
-   0,
-   "https://keikat.live/keikka/9962-soul-gutter-ruckwater-liane"
-  ],
-  [
-   "2026-11-28",
-   "23:00",
-   "Playmaker Houseparty K-20 Elektro / DJ Playmaker Houseparty K-20 Oluthuone",
-   "Panimomestari",
-   "electronic",
-   0,
-   "https://keikat.live/keikka/10128-playmaker-houseparty-k-20"
-  ],
-  [
    "2026-11-29",
    "18:00",
    "20 000 Hz (19.00), Discoteca Fatale (18.00)",
@@ -102,6 +21,15 @@
    "electronic",
    1,
    "https://facebook.com/events/s/terassi-pub-ylakerta-tampere-2/963578179903473/"
+  ],
+  [
+   "2026-11-30",
+   "17:00",
+   "Kadonneiden lajien muistopäivä Kadonneiden lajien muistopäivä Tahmelan Huvila",
+   "Ilmainen",
+   "rock",
+   0,
+   "https://keikat.live/keikka/10395-kadonneiden-lajien-muistopaiva"
   ],
   [
    "2026-12-01",
@@ -191,7 +119,7 @@
    "Vastavirta-Klubi",
    "rock",
    1,
-   "https://www.vastavirta.net"
+   "https://facebook.com/events/s/kaista-goes-vv/1820633645855934/"
   ],
   [
    "2026-12-04",
@@ -569,6 +497,15 @@
    "Terassi Pub Yläkerta",
    "rock",
    1,
+   "https://www.vastavirta.net"
+  ],
+  [
+   "2026-12-30",
+   "22:00",
+   "R4VITY : Kinked up, djt: Herkkisjetro, Cuntykuma b2b Tapsa, Nilkki6000, Cheezy Fingers, Dj Ronioni",
+   "Vastavirta-Klubi",
+   "electronic",
+   0,
    "https://www.vastavirta.net"
   ],
   [
