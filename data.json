@@ -1,27 +1,18 @@
 {
- "generated": "2026-11-29 14:08 UTC",
+ "generated": "2026-11-30 16:41 UTC",
  "source_note": "Auto-scraped from 7 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
-  "keikat_live": "OK",
   "puistokonsertit": "NO_EVENTS_OR_PARSE_FAILURE",
+  "keikat_live": "OK",
   "vastavirta": "OK",
   "keikat_org": "NO_EVENTS_OR_PARSE_FAILURE",
   "tampere_filharmonia": "OK",
   "tampere_kirjastot": "OK",
-  "meteli": "NO_EVENTS_OR_PARSE_FAILURE",
+  "meteli": "OK",
   "kohokohdat": "OK"
  },
  "events": [
-  [
-   "2026-11-29",
-   "18:00",
-   "20 000 Hz (19.00), Discoteca Fatale (18.00)",
-   "Terassi Pub Yläkerta",
-   "electronic",
-   1,
-   "https://facebook.com/events/s/terassi-pub-ylakerta-tampere-2/963578179903473/"
-  ],
   [
    "2026-11-30",
    "17:00",
@@ -59,13 +50,76 @@
    "https://www.vastavirta.net"
   ],
   [
+   "2026-12-02",
+   "",
+   "St. Aurora,",
+   "Melankolia Klubi",
+   "rock",
+   0,
+   "https://www.meteli.net/tapahtuma/beyond-awareness-st-aurora"
+  ],
+  [
+   "2026-12-02",
+   "",
+   "Pelle Miljoona & Pispala Punks, Purran lista, Kinnuset",
+   "Vastavirta-Klubi",
+   "metal",
+   0,
+   "https://www.meteli.net/tapahtuma/pelle-miljoona-pispala-punks-purran-lista-kinnuset"
+  ],
+  [
+   "2026-12-03",
+   "03:12",
+   "Ilta – Joulukonsertti: Hyvää joulua",
+   "Tampereen tuomiokirkko",
+   "rock",
+   0,
+   "https://kohokohdat.fi/tampere/tapahtuma/ilta-joulukonserttikiertue/"
+  ],
+  [
    "2026-12-03",
    "19:00",
-   "Säädöt, Tabloited (est), Sumu + kikkerikisat",
+   "Kotirauha (19.30), Sumu (20.15), Säädöt (21.00)  + kikkerikisat",
    "Terassi Pub Yläkerta",
    "rock",
    1,
    "https://www.vastavirta.net"
+  ],
+  [
+   "2026-12-03",
+   "",
+   "Aatulove,",
+   "Jemina Klubi",
+   "rock",
+   0,
+   "https://www.meteli.net/tapahtuma/aatulove-jemina"
+  ],
+  [
+   "2026-12-03",
+   "",
+   "Rahvaanmusiikin kerho: Junna, Hartiamon",
+   "Telakka",
+   "rock",
+   0,
+   "https://www.meteli.net/tapahtuma/rahvaanmusiikin-kerho-junna"
+  ],
+  [
+   "2026-12-03",
+   "",
+   "Säädöt, Tabloited (EST), Sumu",
+   "Vastavirta-Klubi",
+   "rock",
+   1,
+   "https://www.meteli.net/tapahtuma/saadot-tabloited-est-sumu"
+  ],
+  [
+   "2026-12-03",
+   "",
+   "Hyvää Joulua",
+   "Ilta Tampereen Tuomiokirkko",
+   "rock",
+   0,
+   "https://www.meteli.net/tapahtuma/hyvaa-joulua-ilta-4"
   ],
   [
    "2026-12-04",
@@ -120,6 +174,33 @@
    "rock",
    1,
    "https://facebook.com/events/s/kaista-goes-vv/1820633645855934/"
+  ],
+  [
+   "2026-12-04",
+   "",
+   "Granfelt & Nikku Classic Guitar Rock",
+   "TTT-Klubi",
+   "rock",
+   0,
+   "https://www.meteli.net/tapahtuma/granfelt-nikku-classic-guitar-rock-2"
+  ],
+  [
+   "2026-12-04",
+   "",
+   "Blues Pills (SWE), Graveyard (SWE)",
+   "Tavara-asema",
+   "jazz",
+   0,
+   "https://www.meteli.net/tapahtuma/blues-pills-swe-graveyard-swe"
+  ],
+  [
+   "2026-12-04",
+   "",
+   "Pihlaja",
+   "G Livelab Tampere",
+   "rock",
+   0,
+   "https://www.meteli.net/tapahtuma/pihlaja-9"
   ],
   [
    "2026-12-04",
@@ -187,6 +268,42 @@
   [
    "2026-12-05",
    "",
+   "Julma Henri, Steen1",
+   "G Livelab Tampere",
+   "rock",
+   0,
+   "https://www.meteli.net/tapahtuma/julma-henri-steen1-3"
+  ],
+  [
+   "2026-12-05",
+   "",
+   "Pambikallio",
+   "Telakka",
+   "rock",
+   0,
+   "https://www.meteli.net/tapahtuma/pambikallio-3"
+  ],
+  [
+   "2026-12-05",
+   "",
+   "Homecoming: DJ Orion",
+   "Tavara-asema",
+   "electronic",
+   0,
+   "https://www.meteli.net/tapahtuma/homecoming-dj-orion"
+  ],
+  [
+   "2026-12-05",
+   "",
+   "Sweet Jeena and her Sweethearts",
+   "Paapan Kapakka",
+   "rock",
+   1,
+   "https://www.meteli.net/tapahtuma/sweet-jeena-and-her-sweethearts-10"
+  ],
+  [
+   "2026-12-05",
+   "",
    "Pianomusiikkia Astorissa",
    "Ravintola Astor",
    "rock",
@@ -201,6 +318,15 @@
    "electronic",
    1,
    "https://www.vastavirta.net"
+  ],
+  [
+   "2026-12-06",
+   "",
+   "Suomi-hitit: Tani Tamminen Big Band",
+   "Telakka",
+   "rock",
+   0,
+   "https://www.meteli.net/tapahtuma/tani-tamminen-big-band-goes-finnhits"
   ],
   [
    "2026-12-09",
@@ -228,6 +354,24 @@
    "rock",
    1,
    "https://www.vastavirta.net"
+  ],
+  [
+   "2026-12-10",
+   "",
+   "Liisa Akimof & Yökerho,",
+   "Amuri Klubi",
+   "rock",
+   0,
+   "https://www.meteli.net/tapahtuma/liisa-akimof-yokerho-amuri"
+  ],
+  [
+   "2026-12-10",
+   "",
+   "Free Carmen, Miles Altimera",
+   "G Livelab Tampere",
+   "rock",
+   0,
+   "https://www.meteli.net/tapahtuma/free-carmen-miles-altimera-2"
   ],
   [
    "2026-12-11",
@@ -284,6 +428,60 @@
    "https://www.facebook.com/events/1520898466523488/"
   ],
   [
+   "2026-12-11",
+   "",
+   "Joulukonsertti",
+   "Oneviolin Pakkahuone",
+   "rock",
+   0,
+   "https://www.meteli.net/tapahtuma/joulukonsertti-oneviolin-4"
+  ],
+  [
+   "2026-12-11",
+   "",
+   "Luxury Toys, Jann Wilde & The Neon Comets",
+   "G Livelab Tampere",
+   "rock",
+   0,
+   "https://www.meteli.net/tapahtuma/luxury-toys-jann-wilde-the-neon-comets"
+  ],
+  [
+   "2026-12-11",
+   "",
+   "D1Dani, Koira, Rosluv, Nonexx,",
+   "Internet Soulja Klubi",
+   "jazz",
+   0,
+   "https://www.meteli.net/tapahtuma/d1dani-koira-rosluv-nonexx-internet-soulja"
+  ],
+  [
+   "2026-12-11",
+   "",
+   "Are & Kriso",
+   "Telakka",
+   "rock",
+   0,
+   "https://www.meteli.net/tapahtuma/are-kriso-4"
+  ],
+  [
+   "2026-12-11",
+   "",
+   "Aavikko – Ydintalvi: Green King, Meteor Vortex, Malamute",
+   "Bar Kotelo",
+   "rock",
+   0,
+   "https://www.meteli.net/tapahtuma/aavikko-ydintalvi-green-king-meteor-vortex-malamute"
+  ],
+  [
+   "2026-12-11",
+   "",
+   "Haexler (DEU), Dehumanisaatio, Mielivalta, Suitsuke",
+   "Vastavirta-Klubi",
+   "rock",
+   0,
+   "https://www.meteli.net/tapahtuma/haexler-deu-dehumanisaatio-mielivalta-suitsuke"
+  ],
+  [
    "2026-12-12",
    "11:00",
    "Reissu-Rulla: Palago-duon konsertti ja työpaja",
@@ -327,6 +525,15 @@
    "electronic",
    1,
    "https://www.vastavirta.net"
+  ],
+  [
+   "2026-12-12",
+   "",
+   "Dingo",
+   "Tavara-asema",
+   "rock",
+   0,
+   "https://www.meteli.net/tapahtuma/dingo-24"
   ],
   [
    "2026-12-13",
@@ -516,6 +723,15 @@
    "rock",
    0,
    "https://kohokohdat.fi/tampere/tapahtuma/roamin-street-bandin-gumbo-club-huurteessa-2-2026-12-30/"
+  ],
+  [
+   "2026-12-31",
+   "21:30",
+   "Skyjoggers, Pystyyn Kuolleet Hipit, Echolove (ee)",
+   "Vastavirta-Klubi",
+   "rock",
+   0,
+   "https://www.vastavirta.net"
   ],
   [
    "2027-01-09",
