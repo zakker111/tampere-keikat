@@ -1,9 +1,24 @@
 """
 keikat.live source scraper — independent Tampere calendar source.
 
-UPDATED: Site structure changed! Now uses single <a class="gig"> tags containing
-all event info (genre, title, venue, date/time) in one text blob.
-Pattern: "GENRE TITLE VENUE DATE klo TIME" or "TITLE GENRE TITLE VENUE Today/Tomorrow klo TIME"
+The listing is structured, so this reads the markup directly instead of
+guessing from one flattened text blob (which produced titles like
+"Aatulove ... Aatulove Tullikamarin" and venues like "Klubi", and only found
+the gigs whose date happened to be written inline).
+
+    <section class="daygroup">
+      <div class="dayhead"><span class="dnum">3.12.</span>
+                            <span class="ddow">Tänään</span></div>
+      <div class="daylist">
+        <a class="gig" href="/keikka/123-slug">
+          <h3 class="gtitle">Artist — gig</h3>
+          <div class="gmeta">
+            <span class="m">Venue Name</span>        <!-- venue -->
+            <span class="m">Tänään klo 16.00</span>  <!-- time -->
+            <span class="gprice">Ilmainen</span>
+          </div>
+          <span class="genre-tag">Rock</span>
+        </a>
 """
 import re
 import sys
@@ -14,11 +29,14 @@ from bs4 import BeautifulSoup
 
 from .common import (
     EXCLUDE_KEYWORDS, HEADERS,
-    guess_genre, fetch_with_retries, _looks_like_block_page, log_http_error,
+    guess_genre, venue_looks_valid, fetch_with_retries,
+    _looks_like_block_page, log_http_error,
 )
 
 KEIKAT_LIVE_URL = "https://keikat.live/kaupunki/tampere"
 
+# The site's genre tags, mapped onto the keys the frontend filter uses.
+# A tag that isn't listed here falls back to guess_genre() on title + venue.
 KEIKAT_LIVE_GENRE_MAP = {
     "rock": "rock",
     "metal": "metal",
@@ -26,128 +44,114 @@ KEIKAT_LIVE_GENRE_MAP = {
     "pop": "pop",
     "hip hop": "hiphop",
     "jazz": "jazz",
-    "blues": "jazz",
-    "iskelmä": "folk",
+    "blues": "blues",
+    "iskelmä": "pop",
     "folk": "folk",
-    "reggae": "folk",
     "elektro / dj": "electronic",
     "klassinen": "classical",
-    "festari": "festival",
 }
+
+DAY_MONTH_RE = re.compile(r"(\d{1,2})\.(\d{1,2})\.")
+TIME_RE = re.compile(r"klo\s+(\d{1,2})[.:](\d{2})")
+
+# Day groups carry a Finnish weekday label, which is what tells us whether a
+# bare DD.MM. means this year or next (the page lists both near-term days and
+# far-future dates).
+WEEKDAY_ABBR = {"ma": 0, "ti": 1, "ke": 2, "to": 3, "pe": 4, "la": 5, "su": 6}
+
+
+def _group_date(group, today, year):
+    """Resolve a day group's date.
+
+    "Tänään"/"Huomenna" win. Otherwise DD.MM. is matched against the group's
+    weekday label, which picks the year: a stale past entry stays in the past
+    (the pipeline's date filter drops it) while a January listing read in
+    December correctly lands in the next year. A group whose label matches
+    neither year is skipped rather than given a guessed date.
+    """
+    ddow_el = group.select_one(".ddow")
+    ddow = ddow_el.get_text(" ", strip=True).casefold() if ddow_el else ""
+    if "tänään" in ddow:
+        return today
+    if "huomenna" in ddow:
+        return today + datetime.timedelta(days=1)
+
+    dnum_el = group.select_one(".dnum")
+    m = DAY_MONTH_RE.search(dnum_el.get_text(" ", strip=True)) if dnum_el else None
+    if not m:
+        return None
+    day, month = int(m.group(1)), int(m.group(2))
+
+    expected_weekday = WEEKDAY_ABBR.get(ddow)
+    for candidate_year in (year, year + 1):
+        try:
+            candidate = datetime.date(candidate_year, month, day)
+        except ValueError:
+            continue
+        if expected_weekday is None or candidate.weekday() == expected_weekday:
+            return candidate
+    return None
+
+
+def _parse_time(text):
+    m = TIME_RE.search(text or "")
+    if not m:
+        return ""
+    hour, minute = int(m.group(1)), int(m.group(2))
+    if hour > 23 or minute > 59:
+        return ""
+    return f"{hour:02d}:{minute:02d}"
 
 
 def parse_keikat_live_page(html, year=None):
-    """Parses keikat.live with new single-anchor format.
-    Each event is in one <a class="gig"> tag with text like:
-    "Musta Juhla Festari Musta Juhla Vastavirta-Klubi Tänään klo 19.00"
-    or "Tuomiofest Klassinen Festari Tuomiofest Hatanpään valtatie 40 Huomenna klo 15.00"
-    or "Band Name Genre Band Name Venue 5.9. klo 21.00"
-    """
-    year = year or datetime.date.today().year
+    """Parse the keikat.live Tampere listing into event dicts."""
     today = datetime.date.today()
     soup = BeautifulSoup(html, "html.parser")
     events = []
     seen_urls = set()
-    
-    # Find all gig anchors (new format)
-    gig_anchors = soup.find_all("a", class_="gig")
-    
-    for a in gig_anchors:
-        href = a.get("href")
-        if not href:
+
+    for anchor in soup.find_all("a", class_="gig"):
+        href = anchor.get("href")
+        group = anchor.find_parent("section", class_="daygroup")
+        if not href or not group:
             continue
-            
-        text = a.get_text(" ", strip=True)
-        if not text or len(text) < 10:
-            continue
-            
         full_url = urljoin(KEIKAT_LIVE_URL, href)
         if full_url in seen_urls:
             continue
-        
-        # Extract date/time - supports "Tänään", "Huomenna", or specific date
-        date_obj = None
-        time_str = None
-        
-        # Check for "Tänään klo HH.MM"
-        today_match = re.search(r'Tänään klo (\d{1,2}\.\d{2})', text)
-        if today_match:
-            date_obj = today
-            time_str = today_match.group(1)
-        else:
-            # Check for "Huomenna klo HH.MM"
-            tomorrow_match = re.search(r'Huomenna klo (\d{1,2}\.\d{2})', text)
-            if tomorrow_match:
-                date_obj = today + datetime.timedelta(days=1)
-                time_str = tomorrow_match.group(1)
-            else:
-                # Check for specific date "DD.DD. klo HH.MM"
-                date_match = re.search(r'(\d{1,2}\.\d{1,2}\.)\s+klo\s+(\d{1,2}\.\d{2})', text)
-                if date_match:
-                    day_month = date_match.group(1).rstrip('.')
-                    day, month = map(int, day_month.split('.'))
-                    time_str = date_match.group(2)
-                    
-                    try:
-                        candidate = datetime.date(year, month, day)
-                        # Handle year rollover
-                        if candidate < today - datetime.timedelta(days=3):
-                            candidate = datetime.date(year + 1, month, day)
-                        date_obj = candidate
-                    except ValueError:
-                        continue
-        
-        if not date_obj or not time_str:
+
+        date_obj = _group_date(group, today, year or today.year)
+        title_el = anchor.select_one(".gtitle")
+        meta = anchor.select(".gmeta span.m")
+        if not date_obj or not title_el or len(meta) < 2:
             continue
-        
-        # Extract genre (usually first word or phrase before title)
-        # Look for known genre keywords in text
-        genre = None
-        text_lower = text.lower()
-        for genre_key, genre_val in KEIKAT_LIVE_GENRE_MAP.items():
-            if genre_key in text_lower:
-                genre = genre_val
-                break
-        
-        if not genre:
-            genre = guess_genre(text, "")
-        
-        # Clean up title and venue
-        # Remove date/time parts from text for title extraction
-        clean_text = re.sub(r'(Tänään|Huomenna|\d{1,2}\.\d{1,2}\.)\s+klo\s+\d{1,2}\.\d{2}', '', text).strip()
-        
-        # Try to split into title and venue
-        # Usually pattern is: "Genre Title Venue" or "Title Genre Title Venue"
-        # Take first part as title, last part before date as venue
-        parts = clean_text.split()
-        if len(parts) >= 3:
-            # Heuristic: title is first 2-4 words, venue is last 1-3 words
-            venue = parts[-1] if len(parts) > 2 else clean_text
-            title = ' '.join(parts[:-1]) if len(parts) > 2 else clean_text
-        else:
-            title = clean_text
-            venue = "Tampere"
-        
-        # Skip excluded content
-        if any(kw in f"{title}".casefold() for kw in EXCLUDE_KEYWORDS):
+
+        # Some titles contain literal line breaks inside a text node, which
+        # get_text() keeps, so collapse all whitespace rather than just edges.
+        title = " ".join(title_el.get_text(" ", strip=True).split())
+        venue = re.sub(r",?\s*Tampere$", "", " ".join(meta[0].get_text(" ", strip=True).split()), flags=re.IGNORECASE).strip()
+        if not title or not venue_looks_valid(venue):
             continue
-        
-        # Limit lengths
         if len(title) > 180 or len(venue) > 80:
             continue
-            
+        if any(kw in f"{title} {venue}".casefold() for kw in EXCLUDE_KEYWORDS):
+            continue
+
+        tag_el = anchor.select_one(".genre-tag")
+        genre = KEIKAT_LIVE_GENRE_MAP.get(tag_el.get_text(strip=True).casefold()) if tag_el else None
+        price_el = anchor.select_one(".gprice")
+
         seen_urls.add(full_url)
-        
         events.append({
             "date": date_obj.isoformat(),
-            "time": time_str.replace('.', ':'),
-            "title": title.strip(),
-            "venue": venue.strip(),
-            "genre": genre,
-            "free": 0,
+            "time": _parse_time(meta[1].get_text(" ", strip=True)),
+            "title": title,
+            "venue": venue,
+            "genre": genre or guess_genre(title, venue),
+            # The listing shows "Ilmainen" for free entry, or a price string.
+            "free": 1 if price_el and "ilmainen" in price_el.get_text(" ", strip=True).casefold() else 0,
             "url": full_url,
         })
-    
+
     return events
 
 
