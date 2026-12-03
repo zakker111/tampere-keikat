@@ -1,8 +1,10 @@
 # TEMPORARY: applies the source-health change set to feat/source-health, then is deleted.
+# Runs on push to that branch; exits quietly once the patch is already applied.
 name: TEMP apply source-health
 
 on:
-  workflow_dispatch:
+  push:
+    branches: [feat/source-health]
 
 permissions:
   contents: write
@@ -50,6 +52,10 @@ jobs:
           base64 -d /tmp/change.patch.gz.b64 | gunzip > /tmp/change.patch
           echo "69397fe36cbdbe0c94a0781791e110f63f3cf4c71c437581d6e6aedec82867ee  /tmp/change.patch" | sha256sum -c -
           git apply --stat /tmp/change.patch
+          if ! git apply --check /tmp/change.patch; then
+            echo "Patch already applied (or not applicable); nothing to do."
+            exit 0
+          fi
           git apply /tmp/change.patch
           git config user.name "zakker"
           git config user.email "2182664+zakker111@users.noreply.github.com"
