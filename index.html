@@ -383,7 +383,9 @@ const GENRES = {
   blues:     {label:"Blues",               color:"var(--amber)"},
   alternative:{label:"Alternative",        color:"var(--brick-2)"},
   reggae:    {label:"Reggae",              color:"var(--olive)"},
-  ambient:   {label:"Ambient",             color:"var(--teal)"}
+  ambient:   {label:"Ambient",             color:"var(--teal)"},
+  iskelma:   {label:"Iskelma & Schlager",   color:"var(--plum)"},
+  other:     {label:"Other / Mixed",       color:"var(--steel)"}
 };
 
 // Data now lives in data.json (regenerated daily by scrape.py via GitHub Actions).
@@ -829,7 +831,7 @@ function toEvents(raw){
         'ckor':'rock',
         'ceilnort':'electronic'
       };
-      genre = anagramMap[sorted] || 'rock';
+      genre = anagramMap[sorted] || 'other';
     } else if(typeof genre === 'string' && genre.startsWith("['")){
       // Handle string representation of array like "['c', 'k', 'o', 'r']"
       // Extract letters and decode anagram
@@ -841,9 +843,9 @@ function toEvents(raw){
           'ckor':'rock',
           'ceilnort':'electronic'
         };
-        genre = anagramMap[sorted] || 'rock';
+        genre = anagramMap[sorted] || 'other';
       } else {
-        genre = 'rock';
+        genre = 'other';
       }
     }
     return {id:i,date:r[0],time:r[1],title:r[2],venue:r[3],genre:genre,free:!!r[5],url:r[6]};
@@ -929,7 +931,7 @@ function fmtDate(dateStr){
 }
 
 function ticketHTML(ev){
-  const g = GENRES[ev.genre];
+  const g = GENRES[ev.genre] || GENRES.other;
   const timeHtml = ev.time ? `<div class="time">${escapeHtml(ev.time)}</div>` : `<div class="time tbd">FEST</div>`;
   return `<a class="ticket" href="${escapeHtml(ev.url)}" target="_blank" rel="noopener">
     <div class="stub">${timeHtml}</div>
@@ -989,7 +991,7 @@ function renderCalendar(){
     // Only mark as selected if the selectedDay is actually in this month
     const isSelected = (selectedDay === dateStr);
     const dotsShown = dayEvents.slice(0,5);
-    const dotsHtml = dotsShown.map(e=>`<span class="d" style="background:${GENRES[e.genre].color}"></span>`).join("");
+    const dotsHtml = dotsShown.map(e=>`<span class="d" style="background:${(GENRES[e.genre]||GENRES.other).color}"></span>`).join("");
     const moreHtml = dayEvents.length>5 ? `<span class="more">+${dayEvents.length-5}</span>` : "";
     html += `<div class="calCell${isToday?' today':''}${isSelected?' selected':''}" data-date="${dateStr}">
       <div class="num">${day}</div>

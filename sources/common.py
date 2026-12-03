@@ -35,16 +35,45 @@ except Exception:
     PLAYWRIGHT_STEALTH_AVAILABLE = False
 
 
+# Most specific first. A genre is only assigned when a keyword really
+# appears in the title/venue; anything else stays DEFAULT_GENRE. Guessing
+# used to fall back to "rock", which is why half the wall claimed to be rock
+# even though most sources publish no genre at all.
 GENRE_KEYWORDS = {
-    "metal":      ["metal", "punk", "hardcore", "black metal", "death metal", "core"],
-    "jazz":       ["jazz", "blues", "soul", "country", "swing"],
-    "electronic": ["dj", "dj:t", "vinyyli", "disco", "techno", "electro", "silent disco"],
-    "hiphop":     ["hip hop", "hiphop", "rap", "pop"],
-    "folk":       ["folk", "reggae", "salsa", "latin", "afro", "world", "kansanmusiikki"],
-    "classical":  ["klassinen", "sinfonia", "filharmonia", "ooppera", "orkesteri"],
+    "metal":      ["metal", "heavy", "doom", "sludge", "death metal", "black metal"],
+    "punk":       ["punk", "hardcore", "crust", "ramopunk"],
+    "jazz":       ["jazz", "blues", "swing", "soul"],
+    "electronic": ["dj", "disco", "techno", "house", "electro", "vinyyli", "silent disco", "rave", "trance"],
+    "hiphop":     ["hip hop", "hiphop", "rap", "trap"],
+    "pop":        ["pop", "iskelmä", "karaoke"],
+    "folk":       ["folk", "kansanmusiikki", "reggae", "salsa", "latin", "afro", "world", "country"],
+    "classical":  ["klassinen", "classical", "sinfonia", "filharmonia", "ooppera", "orkesteri", "kamari", "chamber"],
+    "rock":       ["rock", "indie", "garage", "grunge", "alternative", "suomirock", "bändi"],
     "festival":   ["festivaali", "festival"],
 }
-DEFAULT_GENRE = "rock"
+DEFAULT_GENRE = "other"
+
+# Whole-word patterns: substring matching turned "encore" into metal ("core")
+# and "pop up" into hip hop ("pop" was listed under hiphop).
+_GENRE_PATTERNS = {
+    genre: [re.compile(rf"(?<![a-zåäö]){re.escape(kw)}(?![a-zåäö])") for kw in kws]
+    for genre, kws in GENRE_KEYWORDS.items()
+}
+
+# Tags as the sources spell them (keikat.live genre-tags, mostly Finnish).
+TAG_GENRES = {
+    "rock": "rock", "indie": "rock", "alternative": "rock", "suomirock": "rock",
+    "metal": "metal", "heavy": "metal", "metalli": "metal",
+    "punk": "punk", "hardcore": "punk",
+    "jazz": "jazz", "blues": "blues", "soul": "jazz",
+    "iskelmä": "iskelma", "iskelma": "iskelma", "schlager": "iskelma",
+    "hip hop": "hiphop", "hiphop": "hiphop", "rap": "hiphop",
+    "elektro / dj": "electronic", "elektro": "electronic", "electronic": "electronic",
+    "dj": "electronic", "techno": "electronic", "house": "electronic",
+    "pop": "pop", "folk": "folk", "reggae": "folk", "country": "folk", "world": "folk",
+    "klassinen": "classical", "classical": "classical", "ooppera": "classical",
+    "festari": "festival", "festivaali": "festival", "festival": "festival",
+}
 
 EXCLUDE_KEYWORDS = [
     "teatterikesä", "telttalab", "näytelmä", "teatteriesitys",
@@ -75,7 +104,7 @@ KNOWN_VENUES = [
     "Sisko ja sen Veli", "Mustalahden satama", "Ratinan stadion",
     "Ratinanniemen festivaalipuisto", "Sorsapuisto", "Finlaysonin Palatsi",
     "Väinö Linnan aukio", "Tyrvään Pappila", "Kuudes Linja", "Semifinal",
-    "Kulttuuritehdas Korjaamo", "Tavastia-klubi", "Nekala", "Ylöjärven kaupungintalo",
+    "Kulttuuritehdas Korjaamo", "Tavastia-klubi", "Ylöjärven kaupungintalo",
     "Tampereen Messu- ja Urheilukeskus", "Ratinanniemi", "Hakametsän jäähalli",
     "Spiral Tampere", "Sorin Sirkus", "Vooninki", "Hiedanrannan Tehdasaukio",
     "Teatteri Telakka", "TTT-Klubi", "Kulttuuritalo Laikku", "Pyynikki",
@@ -143,28 +172,106 @@ def _print_final_events(events):
 # Genre / venue helpers
 # ---------------------------------------------------------------------------
 def guess_genre(title, venue):
-    text = f"{title} {venue}".lower()
-    for genre, kws in GENRE_KEYWORDS.items():
-        if any(kw in text for kw in kws):
+    """Keyword-guess a genre, or DEFAULT_GENRE ("other") when unsure.
+
+    Only a real keyword match assigns a genre — no more "everything is rock".
+    """
+    text = f"{title or ''} {venue or ''}".lower()
+    for genre, patterns in _GENRE_PATTERNS.items():
+        if any(p.search(text) for p in patterns):
             return genre
+    # "KiskoFest", "Punkfest" — a festival suffix that isn't a separate word
+    if re.search(r"fest(?!\w)", text):
+        return "festival"
     return DEFAULT_GENRE
 
 
+def genre_from_tag(text):
+    """Map a source's own genre tag to our genre key, or "" if unknown.
+
+    Real publisher tags beat guessing: keikat.live tags say "Iskelmä",
+    "Hip hop" or "Elektro / DJ" while its card text also carries the venue.
+    """
+    if not text:
+        return ""
+    key = re.sub(r"\s+", " ", str(text)).strip().lower()
+    if key in TAG_GENRES:
+        return TAG_GENRES[key]
+    guessed = guess_genre(key, "")
+    return "" if guessed == DEFAULT_GENRE else guessed
+
+
+# Words that are never a venue, however they ended up in the venue field.
+NOT_A_VENUE = {
+    "ilmainen", "ilmainen sisäänpääsy", "maksuton", "vapaa pääsy", "free",
+    "free entry", "liput", "0 €", "0€", "ikärajaton", "k-18",
+}
+
+# Bare districts/areas: real places, but not a venue a card can name.
+AREA_ONLY = {
+    "keskusta", "nekala", "tammela", "kaleva", "hervanta", "pispala",
+    "pyynikki", "ratina", "lielahti", "tesoma", "kaukajärvi", "härmä",
+    "ylöjärvi", "nokia", "kangasala", "pirkkala", "vesilahti",
+    "lempäälä", "valkeakoski", "orivesi", "sastamala", "tampere",
+}
+
+# A generic noun alone ("aukio") names a kind of place, not a place.
+GENERIC_PLACE_WORDS = {"aukio", "katu", "tori", "puisto", "ranta", "asema", "kirkko", "kirjasto", "sali"}
+
+# Street suffixes are matched without a leading boundary on purpose:
+# "Uramonkatu" and "Pirkankatu 2" carry theirs inside the word.
+_STREET_SUFFIX = re.compile(r"(?:katu|kuja|tie|polku|väylä|rinne|raitio)\b", re.I)
+_STREET_ONLY = re.compile(r"^[^,]{0,40}(?:katu|kuja|tie|polku|väylä|rinne|raitio)\b\s*\d{0,4}\s*[a-z]?$", re.I)
+_POSTCODE = re.compile(r"\b\d{5}\b")
+
+
+def display_venue(venue):
+    """Return what a card should show as the venue, or "" if it isn't one.
+
+    Sources hand us prices ("Ilmainen"), districts ("Nekala"), full postal
+    addresses ("Pääkirjasto Metso, Pirkankatu 2, 33210 Tampere") and street
+    addresses ("Uramonkatu"). A price word or an area is not a venue, and an
+    address is a location: the event is dropped rather than labelled with it,
+    the same way a bare city name already was.
+    """
+    if not venue or not isinstance(venue, str):
+        return ""
+    v = re.sub(r"\s+", " ", venue).strip(" -–:,;")
+    if not v:
+        return ""
+
+    # "Winebistro1910 viiniravintola ... - international wine bistro ...":
+    # the source appends a description after a dash.
+    v = re.split(r"\s+[–-]\s+", v)[0].strip(" -–:,")
+
+    # "Pääkirjasto Metso, Pirkankatu 2, 33210 Tampere" -> "Pääkirjasto Metso"
+    parts = [p.strip() for p in v.split(",") if p.strip()]
+    if len(parts) > 1:
+        keep = [parts[0]]
+        for part in parts[1:]:
+            if _POSTCODE.search(part) or _STREET_SUFFIX.search(part) or part.lower() == "tampere":
+                continue
+            keep.append(part)
+        v = ", ".join(keep).strip(" -–:,")
+
+    low = v.lower().strip(" .")
+    if low in NOT_A_VENUE or low in AREA_ONLY or low in GENERIC_PLACE_WORDS:
+        return ""
+    if _STREET_ONLY.match(v):
+        return ""
+    if len(v) > 40:
+        v = v[:40].rsplit(" ", 1)[0].strip(" -–:,")
+    if len(v) < 2 or v[0].isdigit():
+        return ""
+    return v
+
+
 def venue_looks_valid(venue):
-    """Rejects garbled venue splits (e.g. '00 Tampereen Messu...' from a
-    mis-parsed time like '20:00') that individual parsers might still let
-    through. Applied as a last line of defense in main()'s post-filter too."""
-    if not venue or len(venue.strip()) < 2:
-        return False
-    v = venue.strip()
-    if v[0].isdigit():
-        return False
-    if not re.search(r"[a-zA-ZåäöÅÄÖ]", v):
-        return False
-    # Reject bare city names used as lazy fallbacks — these aren't actual venues
-    if v.lower() in ("tampere",):
-        return False
-    return True
+    """Rejects garbled or non-venue values (e.g. '00 Tampereen Messu...' from
+    a mis-parsed time like '20:00', a price word, a bare district, a street
+    address) that individual parsers might still let through. Applied as a
+    last line of defense in main()'s post-filter too."""
+    return bool(display_venue(venue))
 
 
 def is_suspicious_heading(text):
@@ -555,6 +662,14 @@ def sanitize_events(events):
         if not venue or not isinstance(venue, str):
             dropped += 1
             continue
+        raw_venue = venue
+        venue = display_venue(venue)
+        if not venue:
+            # A price word, a bare district or a street address is not a
+            # venue name — a card labelled "Ilmainen" is worse than no card.
+            print(f"[sanitize] dropping event with no usable venue ({raw_venue!r}): title={title!r}", file=sys.stderr)
+            dropped += 1
+            continue
 
         time_str = e.get("time")
         if not isinstance(time_str, str):
@@ -635,9 +750,10 @@ def merge_events(*event_lists):
                         "electronic": 6,
                         "rock": 7,
                         "festival": 8,
+                        "other": 9,
                     }
-                    first_priority = genre_priority.get(first_genre, 7)
-                    later_priority = genre_priority.get(later_genre, 7)
+                    first_priority = genre_priority.get(first_genre, 9)
+                    later_priority = genre_priority.get(later_genre, 9)
                     
                     # Use the genre with lower priority number (more specific)
                     if later_priority < first_priority:

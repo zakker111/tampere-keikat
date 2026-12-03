@@ -17,7 +17,7 @@ from bs4 import BeautifulSoup
 
 from .common import (
     EXCLUDE_KEYWORDS, KNOWN_VENUES_SORTED, HEADERS, PLAYWRIGHT_AVAILABLE,
-    guess_genre, is_suspicious_heading, parse_date, parse_date_with_year,
+    guess_genre, is_suspicious_heading, display_venue, parse_date, parse_date_with_year,
     parse_time, fetch_with_retries, fetch_with_playwright_generic,
 )
 
@@ -355,8 +355,13 @@ def parse_month_page(html, year, month):
             # just a lazy fallback that produces useless listings (city name
             # isn't a venue). Skip the event entirely rather than polluting
             # the dataset with unactionable entries.
+            # Kohokohdat's location text is sometimes only a district
+            # ("Nekala") or a street address, and its venue headings match
+            # the whitelist loosely — clean it and skip what isn't a venue
+            # rather than printing a district on a card.
+            venue = display_venue(venue)
             if not venue:
-                print(f"[parse_month_page] skipping anchor without venue: title={title!r} url={url}", file=sys.stderr)
+                print(f"[parse_month_page] skipping anchor without a usable venue: title={title!r} url={url}", file=sys.stderr)
                 continue
             events.append({
                 "date": date_str,

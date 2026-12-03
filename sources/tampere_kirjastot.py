@@ -13,7 +13,7 @@ from urllib.parse import urljoin
 
 from .common import (
     EXCLUDE_KEYWORDS, HEADERS, PLAYWRIGHT_AVAILABLE, cloudscraper,
-    guess_genre, fetch_with_retries, log_http_error, _print_event_lines,
+    guess_genre, display_venue, fetch_with_retries, log_http_error, _print_event_lines,
 )
 
 TAMPERE_KIRJASTOT_BASE = "https://www.tampere.fi"
@@ -71,8 +71,9 @@ def parse_library_event(event_data):
     except ValueError:
         return None
     
-    # Clean venue name
-    venue_clean = venue.replace(", Tampere", "").strip() if venue else ""
+    # The API's venue tag is usually the branch with its full postal address
+    # ("Pääkirjasto Metso, Pirkankatu 2, 33210 Tampere"); keep the name only.
+    venue_clean = display_venue(venue)
     
     # Determine genre - libraries host diverse events
     genre = guess_genre(heading, venue_clean)
