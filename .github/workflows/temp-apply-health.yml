@@ -1,0 +1,58 @@
+# TEMPORARY: applies the source-health change set to feat/source-health, then is deleted.
+name: TEMP apply source-health
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feat/source-health
+      - name: Apply patch and push
+        run: |
+          cat > /tmp/change.patch.gz.b64 <<'B64'
+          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
+          B64
+          base64 -d /tmp/change.patch.gz.b64 | gunzip > /tmp/change.patch
+          echo "69397fe36cbdbe0c94a0781791e110f63f3cf4c71c437581d6e6aedec82867ee  /tmp/change.patch" | sha256sum -c -
+          git apply --stat /tmp/change.patch
+          git apply /tmp/change.patch
+          git config user.name "zakker"
+          git config user.email "2182664+zakker111@users.noreply.github.com"
+          git add -A
+          git commit -m "Surface per-source health and fail the run when a source goes silent"
+          git push origin HEAD:feat/source-health
