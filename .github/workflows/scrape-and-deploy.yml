@@ -3,7 +3,14 @@ name: Update Tampere gig data and deploy
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 5 * * *' # Every day at 05:00 UTC
+    # GitHub frequently starts scheduled jobs hours late (a 05:00 UTC cron has
+    # been observed starting anywhere from 13:00 to 05:00) and sometimes skips
+    # a day outright — that is how the site ended up a day stale. A second
+    # attempt in the afternoon means a skipped or delayed morning run still
+    # gets picked up the same day. The concurrency group below stops the two
+    # from running over each other.
+    - cron: '0 5 * * *'   # morning attempt (UTC)
+    - cron: '0 17 * * *'  # afternoon fallback (UTC)
 
 permissions:
   contents: write
@@ -26,7 +33,7 @@ jobs:
     timeout-minutes: 40
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy_retry.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -46,10 +53,21 @@ jobs:
           python -m playwright install --with-deps
 
       - name: Run scraper
+        # set -o pipefail matters here: without it the pipeline's status is
+        # tee's, so scrape.py could die and the job would still look healthy.
+        # A crashed scrape is usually a source timing out, so give it one more
+        # go before failing the run (scrape.py itself handles per-source
+        # failures and only writes data.json when it has results).
         run: |
-          python scrape.py 2>&1 | tee scrape.log
-          # tee keeps the log visible live in the Actions console AND
-          # saves it to a file below, for the artifact upload step.
+          set -o pipefail
+          : > scrape.log
+          run_scrape() { python scrape.py 2>&1 | tee -a scrape.log; }
+          if run_scrape; then
+            exit 0
+          fi
+          echo "::warning::scrape.py failed — retrying once in 60 s"
+          sleep 60
+          run_scrape
 
       - name: Upload scraper log as artifact
         if: always()
@@ -80,13 +98,37 @@ jobs:
 
       - name: Commit data.json (if changed)
         if: steps.check_changes.outputs.changed == 'true'
-        uses: EndBug/add-and-commit@v9
-        with:
-          author_name: 'github-actions[bot]'
-          author_email: '41898282+github-actions[bot]@users.noreply.github.com'
-          message: 'chore: update data.json (scraped)'
-          add: 'data.json'
-          push: true
+        # The freshly scraped data.json is already in the working tree and the
+        # deploy below publishes from there, so a commit/push that cannot get
+        # through must not throw away the update. Push is retried a few times
+        # (a concurrent commit on main is the usual cause); if every attempt
+        # fails the step is marked failed but the run still deploys, and the
+        # next scheduled run commits the data.
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          git add data.json
+          if git diff --cached --quiet; then
+            echo "data.json has no staged changes — nothing to commit"
+            exit 0
+          fi
+          git commit -m "chore: update data.json (scraped)"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              echo "pushed on attempt ${attempt}"
+              exit 0
+            fi
+            echo "::warning::push attempt ${attempt} failed — rebasing on origin/main and retrying"
+            sleep $((attempt * 10))
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              echo "::error::could not rebase the update onto origin/main"
+              exit 1
+            fi
+          done
+          echo "::error::could not push data.json after 3 attempts — deploying anyway, next run will commit it"
+          exit 1
 
       - name: Prepare Pages content
         run: |
@@ -106,4 +148,17 @@ jobs:
 
       - name: Deploy to GitHub Pages
         id: deploy
+        # Pages occasionally rejects a deployment ("Deployment failed, try
+        # again later") while the previous one is still settling. Losing the
+        # whole update to that is pointless: retry once after a short pause.
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      - name: Wait before retrying the deploy
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+
+      - name: Deploy to GitHub Pages (retry)
+        id: deploy_retry
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v5
