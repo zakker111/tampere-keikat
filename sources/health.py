@@ -35,12 +35,17 @@ def load(path=HISTORY_PATH):
         return {}
 
 
-def save(history, path=HISTORY_PATH):
+def save(history, path=HISTORY_PATH, summary=None, today=None):
+    payload = {
+        "updated": (today or datetime.date.today()).isoformat(),
+        "sources": history,
+    }
+    if summary is not None:
+        # The gate and the page read this run's verdict from here, because a
+        # total outage leaves data.json untouched.
+        payload["last_run"] = {"date": payload["updated"], **summary}
     with open(path, "w", encoding="utf-8") as f:
-        json.dump(
-            {"updated": datetime.date.today().isoformat(), "sources": history},
-            f, ensure_ascii=False, indent=1, sort_keys=True,
-        )
+        json.dump(payload, f, ensure_ascii=False, indent=1, sort_keys=True)
 
 
 def _in_season(name, today):
@@ -85,8 +90,17 @@ def record_and_assess(counts, today=None, path=HISTORY_PATH):
     today = today or datetime.date.today()
     history = load(path)
     states = {name: assess(name, count, history, today) for name, count in counts.items()}
-    save(record(history, counts, today), path)
+    save(record(history, counts, today), path, summarise(states, counts), today)
     return states
+
+
+def last_run(path=HISTORY_PATH):
+    """This run's verdict as written by record_and_assess, or {}."""
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f).get("last_run") or {}
+    except (OSError, ValueError):
+        return {}
 
 
 def summarise(states, counts):

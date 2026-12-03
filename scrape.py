@@ -169,6 +169,19 @@ def main():
         vastavirta_events,
     )
 
+    # Assessed before the "nothing at all" exit below: a total outage must
+    # still record which sources went quiet, and still tell --check-health
+    # which ones they were.
+    counts = {name: len(source_events[name]) for name in jobs}
+    health_summary = health.summarise(health.record_and_assess(counts, today), counts)
+    for problem in health_summary["problems"]:
+        # GitHub turns these into annotations on the run; elsewhere they are
+        # just another stderr line. Only a regression is an error — a source
+        # silent for months is reported, not failed night after night.
+        level = "error" if problem["state"] == "regression" else "warning"
+        print(f"::{level} title={problem['source']}::{problem['detail']}", file=sys.stderr)
+        logger.warning("[health] %s — %s (%s)", problem["source"], problem["detail"], problem["state"])
+
     if not all_events:
         print("No events parsed from any source — leaving existing data.json untouched.", file=sys.stderr)
         sys.exit(1)
@@ -217,16 +230,6 @@ def main():
             print(f"[filter] dropping heading-like title: {title!r}", file=sys.stderr)
             continue
         filtered.append(e)
-
-    counts = {name: len(source_events[name]) for name in jobs}
-    health_summary = health.summarise(health.record_and_assess(counts, today), counts)
-    for problem in health_summary["problems"]:
-        # GitHub turns these into annotations on the run; elsewhere they are
-        # just another stderr line. Only a regression is an error — a source
-        # silent for months is reported, not failed night after night.
-        level = "error" if problem["state"] == "regression" else "warning"
-        print(f"::{level} title={problem['source']}::{problem['detail']}", file=sys.stderr)
-        logger.warning("[health] %s — %s (%s)", problem["source"], problem["detail"], problem["state"])
 
     output = {
         "generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
@@ -287,12 +290,16 @@ def check_health(path="data.json"):
     Runs as its own workflow step after the deploy, so a broken source still
     lets fresh data reach the site while the run itself goes red.
     """
-    try:
-        with open(path, encoding="utf-8") as f:
-            summary = json.load(f).get("source_health") or {}
-    except (OSError, ValueError) as exc:
-        print(f"::error title=source health::cannot read {path}: {exc}", file=sys.stderr)
-        return 1
+    # Prefer the verdict the scrape just recorded; fall back to data.json for
+    # a checkout that predates source_health.json.
+    summary = health.last_run()
+    if not summary:
+        try:
+            with open(path, encoding="utf-8") as f:
+                summary = json.load(f).get("source_health") or {}
+        except (OSError, ValueError) as exc:
+            print(f"::error title=source health::cannot read {path}: {exc}", file=sys.stderr)
+            return 1
 
     problems = summary.get("problems", [])
     broken = [p for p in problems if p["state"] == "regression"]
