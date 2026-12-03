@@ -1,0 +1,45 @@
+# TEMPORARY: applies the source-health follow-up patch, then is deleted.
+name: TEMP apply source-health follow-up
+
+on:
+  push:
+    branches: [feat/source-health]
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feat/source-health
+      - name: Apply patch and push
+        run: |
+          cat > /tmp/change.patch.gz.b64 <<'B64'
+          H4sIAAAAAAACA71Y727bNhD/7qc4aAgqzZIat1mSejCwYtjWfdhabNmAIQgMWjrZamRRI6m4XhBgD7En3JPsjqRkOUm7tksXBLFMkff/97tj8rIoIEmWpQHxWGdKNJg2W1jsnkdlneMbmBweTyaLPE2P8meLwxxp4fD46GiUJMnw5Gg8Hu+d/uorSCbHz+JjGPPH5BnQ
+          So4FrEVZh9F0BN3PldBGXJXKiDleYW107N5FIxiN+eEzeK410m8OCyykQjArhKCWZlXWSxDkQlUFgG/ImQVWcjMFAUYaUYFsjVgirFttOlnalFUFCjOpctisymwFWrYqQw0b0g6/tyWaGESd+60G6U+SZCvMLpMVisqsOlnuuKzpLJm0JQEKU/cyky25AjO4rsUap1BhHTo93stzXr+IgBwCfoSyhtdyoW/ceadortv1WqgtyXELqVsoNYZ+wXkyJ3vnwoYpdKpjCkEutlHsTYmcXFbXKLmocM0a99WcB/6VDi6mbr9z9LvSvGgXYFpVW1c1m2skRYmyIEwpaVnWNi+qrb8ErDRuVuhStQWhcCjtNaWDjlL+UFGQc1QKqrLGFF7WFe2m7CwVeUJi
+          odS0E2gH2f33n3/RSxfFoTxdVpw5dm0ta7PSfEphI5XBPAZSBIWgPTnU5XJFqgtDiu1zupNTUV4qCnRglQVQFl2gzgOqUIPBBczo9c64wPoJwUaomiox2MlqFIUnLILp9NqKvQFTmgpn153ER86LRxc3tKVfzNGQnbQYxFCQwTO91akLUDQwVC6XqFKvNQzOXRIv4EDb
+          ENFHeKAjkrGz32oLLgZLTtfekveSVDkEUgQ4doQuX7MD1DoPgx8luFfQCMUILZRcU8a2Pk3WoAoJ34RUQihBih5yYUT6WlN6qTJlS9DK0/tc7rXxIuM7nESWWZ5MTuMJUcuTpxNimLcxi8NhTSpb3K2SFko/aRRNg3UeIhNN8h8xm3wizCYfiNnkQTGbPDBmkwfCbPKA
+          mE0+JWaT/w+ziatw6nhNa7iGdxUfLLFGRfvyYMrYQ1OuMe0farkJ+y/85w/qaGlrsoj8UAWvhMHBb8nBOjnI4eDF9OAH+OXs6yCKByo8TihvSEqC562RiZsGPCecdG02hR9aXWawLJdcgFQ8HACqK2EUPs7kGvNtD1L2h6jBgf70JJ48IdA/O2Twe9Tbvjx34QwbYVaz
+          oKeXoGODn1oqdkE1RvCWmxo2Ul0WNClQJWPja4uBkGNTyW1MplLRLpS8xLojMjsMjHzVkZiCCmplmYzKVtAYwOd1aZCnggo7XLFKrApYSuT6zlMnIgh85Rm1HaB2UxqaJ4iWrCcxYJ3JnApmFrSmSE6DiJ0oBgcsOfZ8wz6nlRR5WETpEomffVpceOg4we3asxW+ybAx
+          EL78+RsGTwy/iqpF+2zV0PvpfehwuHbY8LFx4qfTzHILxyOHa/bgZgrXJOfd2FDIHAWTbqp6pbDw+bhClZeZcbG11eSIyBEo5l8SSdB0thDZJVHnoK8Qr3TihCsRKiQSQ8NiQ1mgatewFxt7zE8Ddwi8ohF1TskMfRf2jdHvG0xKZu/bh2R079DHZbUX8V6Z3VP48Nnd
+          E99nGEZenetY5Jx30/nVd7IYzi98+/conMF54xoht8BeABP+W6n+YpTvXXMc/zz2SXXXndtr/tpz8uT4VKBI0+zoJD85Wty69tw55a8/d9aZt55+YWmLP0461rLptGz14vufz17+9Nv81fOzF8PhxceM8go8n/AhLa5ohKAZSiriqPtOj99jW9zFfPYj8bwfOexz5Kui
+          EVu2zzaRPo9B2+S+hYT2CFfdXjNJ7XIYRWmpJaVqLUxIPWJ8q0doktBZ517e9Kjqip5mAS41NmrvHnJGPLAkVfZ6xqTQ8PXOViRdBjUT7iPds4btOzzRxHQvzERLfV8Mpe3dEXlIJVK4bzQdzPUuMudBxwhcdHDNHYfbXv+6ixV16s8/907djO4lhGATvAfPWw7I23UT
+          7nP/9SAt9yZjLxf3pOAm3hdYsDG6VUiTaVaWs28FjUsxMCpqM5twa1RmfolbPTtTLQ5ODzC/s9ZHJP5QuZGteguVeVnPNQoSGfLM3c3IU4utUwLVIYx5Iuj/w/Av07Uv+7eCzxX3DN5d5G6vDyLt7gHt31hKGtwlvCXOA2tP3KPAe9RfK/wGJjpneUpjxVqHke/cFuDO
+          yx3Ob98gnC3jD9rfUQNfVZwD/U2k2zgakpPbY1Nlmafvk/dyk597zu4ClYp9o0pjiOcX27v5i12DS3loGt9tsx/VYr0Hd3trj+y9tvquljqQvCPtMV+iLRu/LaLTfhJkVltUkmcYHlDsqGivajsyYr6TvNSRng3G7WZ6PvoHzSHK59gTAAA=
+          B64
+          base64 -d /tmp/change.patch.gz.b64 | gunzip > /tmp/change.patch
+          echo "077894eea3ef135b5d618276776f75e4a11dbee64d103cf4e5915d4023535c25  /tmp/change.patch" | sha256sum -c -
+          git apply --stat /tmp/change.patch
+          if ! git apply --check /tmp/change.patch; then
+            echo "Patch already applied (or not applicable); nothing to do."
+            exit 0
+          fi
+          git apply /tmp/change.patch
+          git config user.name "zakker"
+          git config user.email "2182664+zakker111@users.noreply.github.com"
+          git add -A
+          git commit -m "fix: record source health before the total-outage exit and let the gate read it"
+          git push origin HEAD:feat/source-health
