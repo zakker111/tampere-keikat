@@ -84,8 +84,8 @@ jobs:
         with:
           author_name: 'github-actions[bot]'
           author_email: '41898282+github-actions[bot]@users.noreply.github.com'
-          message: 'chore: update data.json (scraped)'
-          add: 'data.json'
+          message: 'chore: update data.json + source_health.json (scraped)'
+          add: 'data.json source_health.json'
           push: true
 
       - name: Prepare Pages content
@@ -107,3 +107,9 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deploy
         uses: actions/deploy-pages@v5
+
+      - name: Fail if a source that normally reports went silent
+        # Deliberately after the deploy: one broken source must not keep good
+        # data off the site. The data still updates; the run goes red and the
+        # annotation names the source.
+        run: python scrape.py --check-health
