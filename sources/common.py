@@ -7,7 +7,6 @@ lives in sources/<name>.py.
 import re
 import sys
 import time
-import random
 import datetime
 from urllib.parse import urljoin
 
@@ -376,47 +375,6 @@ def fetch_with_retries(method, url, *, headers=None, params=None, timeout=20, re
     raise last_exc
 
 
-def fetch_with_playwright_content(url, timeout=25000):
-    if not PLAYWRIGHT_AVAILABLE:
-        raise RuntimeError("playwright not available")
-    with sync_playwright() as p:
-        time.sleep(1 + random.random())
-        browser = p.chromium.launch(args=["--no-sandbox", "--disable-blink-features=AutomationControlled"], headless=True)
-        context = browser.new_context(
-            user_agent=HEADERS.get("User-Agent"),
-            locale="fi-FI",
-            extra_http_headers={"Accept-Language": HEADERS.get("Accept-Language", "fi-FI,fi;q=0.9")}
-        )
-        try:
-            context.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined});")
-        except Exception:
-            pass
-        page = context.new_page()
-        try:
-            # Apply stealth if available to bypass Cloudflare bot detection
-            if PLAYWRIGHT_STEALTH_AVAILABLE:
-                stealth_sync(page)
-            # networkidle never fires on a Cloudflare "Just a moment..."
-            # challenge page — it has persistent background JS activity by
-            # design, so networkidle guarantees a timeout every time the
-            # challenge appears rather than just occasionally. domcontentloaded
-            # fires immediately regardless; the actual gate we care about is
-            # real event links showing up, which the selector wait below checks.
-            page.goto(url, wait_until="domcontentloaded", timeout=timeout)
-            try:
-                page.wait_for_selector('a[href*="/tapahtuma/"]', timeout=25000)
-            except Exception:
-                pass  # checked explicitly below instead of assuming success
-            content = page.content()
-        finally:
-            context.close()
-            browser.close()
-
-    if "Just a moment" in content or "/tapahtuma/" not in content:
-        raise RuntimeError("playwright fetch returned a challenge/empty page, not real content")
-    return content
-
-
 # Cloudflare's interstitial runs its own JavaScript for an unpredictable time
 # (a few seconds usually, occasionally much longer) and then reloads into the
 # real page, so the fetch has to watch it go away instead of sleeping a fixed
@@ -473,15 +431,18 @@ def _wait_for_interstitial(page, wait_selector, timeout_ms=CF_CHALLENGE_TIMEOUT_
         page.wait_for_timeout(500)
 
 
-def fetch_with_playwright_generic(url, timeout=25000, wait_selector=None):
-    """Render a page with Playwright, waiting out any Cloudflare interstitial."""
+def _render_page(url, timeout, wait_selector=None, settle_ms=0):
+    """Load a page in the shared Chromium and wait out any Cloudflare
+    interstitial, then return its HTML.
+
+    One launch path for every Playwright fetch: the full Chromium build (see
+    _launch_chromium), no spoofed user agent, and _wait_for_interstitial to
+    watch a challenge go away instead of sleeping a fixed time.
+    """
     if not PLAYWRIGHT_AVAILABLE:
         raise RuntimeError("playwright not available")
     with sync_playwright() as p:
         browser = _launch_chromium(p)
-        # No user_agent override: the browser's own Chrome UA matches the
-        # Linux platform it really runs on, while a spoofed Windows UA under
-        # Linux is exactly the kind of mismatch the challenge looks for.
         context = browser.new_context(
             locale="fi-FI",
             timezone_id="Europe/Helsinki",
@@ -489,25 +450,47 @@ def fetch_with_playwright_generic(url, timeout=25000, wait_selector=None):
             extra_http_headers={"Accept-Language": HEADERS.get("Accept-Language", "fi-FI,fi;q=0.9")},
         )
         try:
-            context.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined});")
-        except Exception:
-            pass
-        page = context.new_page()
-        try:
-            # Apply stealth if available to bypass Cloudflare bot detection
+            try:
+                context.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined});")
+            except Exception:
+                pass
+            page = context.new_page()
             if PLAYWRIGHT_STEALTH_AVAILABLE:
                 stealth_sync(page)
             page.goto(url, wait_until="domcontentloaded", timeout=timeout)
             _wait_for_interstitial(page, wait_selector)
-            content = page.content()
+            if settle_ms:
+                page.wait_for_timeout(settle_ms)
+            return page.content()
         finally:
             context.close()
             browser.close()
+
+
+def _reject_block_page(content, min_bytes=1000):
     lowered = content.lower()
-    if "just a moment" in lowered or "cf-chl-" in lowered:
+    if "just a moment" in lowered or "attention required" in lowered or "cf-chl-" in lowered:
         raise RuntimeError("playwright fetch returned a Cloudflare challenge")
-    if len(content) < 1000:
+    if len(content) < min_bytes:
         raise RuntimeError("playwright fetch returned an empty/very small page")
+
+
+def fetch_with_playwright_content(url, timeout=25000):
+    """Render a page for the sources whose plain fetch was blocked (meteli,
+    vastavirta) and raise if what came back is still a block page.
+
+    The caller's parser decides what is usable, so this only rejects the
+    challenge; the 1.5 s settle keeps their JS-rendered lists on the page.
+    """
+    content = _render_page(url, timeout, settle_ms=1500)
+    _reject_block_page(content)
+    return content
+
+
+def fetch_with_playwright_generic(url, timeout=25000, wait_selector=None):
+    """Render a page, waiting for wait_selector or for the challenge to clear."""
+    content = _render_page(url, timeout, wait_selector=wait_selector)
+    _reject_block_page(content)
     return content
 
 
