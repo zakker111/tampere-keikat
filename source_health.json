@@ -1,0 +1,16 @@
+{
+ "note": "Seeded from the 2026-09-10 bundled snapshot (index.html FALLBACK_RAW): meteli 151, keikat.org 12 events. scrape.py rewrites this file on every run.",
+ "updated": "2026-09-10",
+ "sources": {
+  "keikat_org": {
+   "last_count": 0,
+   "last_nonzero": "2026-09-10",
+   "last_nonzero_count": 12
+  },
+  "meteli": {
+   "last_count": 0,
+   "last_nonzero": "2026-09-10",
+   "last_nonzero_count": 151
+  }
+ }
+}
