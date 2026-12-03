@@ -231,8 +231,8 @@ def display_venue(venue):
     Sources hand us prices ("Ilmainen"), districts ("Nekala"), full postal
     addresses ("Pääkirjasto Metso, Pirkankatu 2, 33210 Tampere") and street
     addresses ("Uramonkatu"). A price word or an area is not a venue, and an
-    address is a location: the event is dropped rather than labelled with it,
-    the same way a bare city name already was.
+    address is where the gig is: it is kept and shown as the card's location
+    line ("@ Pellavatehtaankatu 4") rather than dropped.
     """
     if not venue or not isinstance(venue, str):
         return ""
@@ -258,7 +258,10 @@ def display_venue(venue):
     if low in NOT_A_VENUE or low in AREA_ONLY or low in GENERIC_PLACE_WORDS:
         return ""
     if _STREET_ONLY.match(v):
-        return ""
+        # A location line, not a venue name: the card renders it as
+        # "@ Pellavatehtaankatu 4". Postcodes and a trailing ", Tampere" are
+        # already stripped above.
+        return v
     if len(v) > 40:
         v = v[:40].rsplit(" ", 1)[0].strip(" -–:,")
     if len(v) < 2 or v[0].isdigit():
@@ -268,8 +271,9 @@ def display_venue(venue):
 
 def venue_looks_valid(venue):
     """Rejects garbled or non-venue values (e.g. '00 Tampereen Messu...' from
-    a mis-parsed time like '20:00', a price word, a bare district, a street
-    address) that individual parsers might still let through. Applied as a
+    a mis-parsed time like '20:00', a price word, a bare district) that
+    individual parsers might still let through. A street address passes: it is
+    kept as the card's location when no venue name is available. Applied as a
     last line of defense in main()'s post-filter too."""
     return bool(display_venue(venue))
 
@@ -665,8 +669,8 @@ def sanitize_events(events):
         raw_venue = venue
         venue = display_venue(venue)
         if not venue:
-            # A price word, a bare district or a street address is not a
-            # venue name — a card labelled "Ilmainen" is worse than no card.
+            # A price word or a bare district is not a venue name — a card
+            # labelled "Ilmainen" is worse than no card.
             print(f"[sanitize] dropping event with no usable venue ({raw_venue!r}): title={title!r}", file=sys.stderr)
             dropped += 1
             continue
