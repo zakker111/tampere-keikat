@@ -25,7 +25,6 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from sources.common import merge_events, venue_looks_valid, _print_final_events, log_possible_duplicates, sanitize_events
 from sources.kohokohdat import fetch_month
 from sources.meteli import fetch_meteli
-from sources.keikat_org import fetch_keikat_org
 from sources.puistokonsertit import fetch_puistokonsertit
 from sources.keikat_live import fetch_keikat_live
 from sources.tamperefilharmonia import fetch_tampere_filharmonia
@@ -94,7 +93,6 @@ def main():
     source_events = {
         "meteli": [],
         "kohokohdat": [],
-        "keikat_org": [],
         "puistokonsertit": [],
         "keikat_live": [],
         "tampere_filharmonia": [],
@@ -119,10 +117,11 @@ def main():
 
     # These sources are independent. Run them concurrently so a slow/blocked
     # source cannot make the whole scraper wait behind it.
+    # keikat.org is parked, not silently broken: a Cloudflare challenge still
+    # returns zero events, so it is out of this list (see sources/keikat_org.py).
     jobs = {
         "kohokohdat": lambda: _fetch_kohokohdat_months(months_to_fetch),
         "meteli": fetch_meteli,
-        "keikat_org": fetch_keikat_org,
         "puistokonsertit": fetch_puistokonsertit,
         "keikat_live": fetch_keikat_live,
         "tampere_filharmonia": fetch_tampere_filharmonia,
@@ -145,7 +144,6 @@ def main():
 
     kohokohdat_events = source_events["kohokohdat"]
     meteli_events = source_events["meteli"]
-    keikat_org_events = source_events["keikat_org"]
     puistokonsertit_events = source_events["puistokonsertit"]
     keikat_live_events = source_events["keikat_live"]
     tampere_filharmonia_events = source_events["tampere_filharmonia"]
@@ -163,7 +161,6 @@ def main():
         tampere_kirjastot_events,
         meteli_events,
         kohokohdat_events,
-        keikat_org_events,
         keikat_live_events,
         vastavirta_events,
     )

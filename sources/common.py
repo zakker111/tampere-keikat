@@ -193,32 +193,6 @@ def split_title_venue(rest):
     return None, None
 
 
-def _recover_leaked_time(title, venue, time_str):
-    """A venue starting with 1-2 bare digits is never real (no venue name
-    starts with a number) — it's leaked time debris from wherever the real
-    corruption happens (couldn't pin down the exact cause without real HTML
-    access to keikat.org, see chat). If the title also ends in 1-2 bare
-    digits right where it got cut, these are almost certainly the two
-    halves of a HH:MM time that lost its separator during text extraction.
-    Reassemble them instead of just discarding the event."""
-    if not venue or not title:
-        return title, venue, time_str
-    m_venue = re.match(r'^(\d{1,2})\s+(\S.*)$', venue)
-    if not m_venue:
-        return title, venue, time_str
-    m_title = re.search(r'(\d{1,2})\s*$', title)
-    if m_title:
-        hh, mm = m_title.group(1), m_venue.group(1)
-        if len(mm) == 2:
-            recovered_time = f"{int(hh):02d}:{mm}"
-            new_title = title[:m_title.start()].strip(" -–:")
-            new_venue = m_venue.group(2).strip()
-            return new_title, new_venue, time_str or recovered_time
-    # Couldn't pair it with a title-side fragment — still strip the leaked
-    # digits from venue so a recoverable event isn't dropped over noise.
-    return title, m_venue.group(2).strip(), time_str
-
-
 # ---------------------------------------------------------------------------
 # Date / time parsing
 # ---------------------------------------------------------------------------
