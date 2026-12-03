@@ -330,18 +330,75 @@ def fetch_with_playwright_content(url, timeout=25000):
     return content
 
 
+# Cloudflare's interstitial runs its own JavaScript for an unpredictable time
+# (a few seconds usually, occasionally much longer) and then reloads into the
+# real page, so the fetch has to watch it go away instead of sleeping a fixed
+# amount and hoping. 45 s is well under the workflow's per-job timeout.
+CF_CHALLENGE_TIMEOUT_MS = 45000
+CF_CHALLENGE_JS = """() => {
+  const title = (document.title || '').toLowerCase();
+  return title.includes('just a moment')
+      || title.includes('attention required')
+      || !!document.querySelector(
+           '#challenge-form, #challenge-stage, #cf-challenge-running, .cf-browser-verification');
+}"""
+
+
+def _launch_chromium(p):
+    """Launch the full Chromium build rather than the headless shell.
+
+    Playwright's headless=True runs the stripped chromium-headless-shell
+    binary, which Cloudflare fingerprints and blocks; channel="chromium"
+    runs the same binary as a headed browser on Chrome's new headless mode.
+    """
+    args = ["--no-sandbox", "--disable-blink-features=AutomationControlled"]
+    try:
+        return p.chromium.launch(
+            channel="chromium", headless=True, args=args,
+            ignore_default_args=["--enable-automation"],
+        )
+    except Exception as exc:
+        # channel="chromium" needs Playwright >= 1.49; older versions only
+        # ship the headless shell for headless launches.
+        print(f"[playwright] full Chromium unavailable ({exc}) — using the headless shell", file=sys.stderr)
+        return p.chromium.launch(headless=True, args=args)
+
+
+def _on_cloudflare_challenge(page):
+    try:
+        return bool(page.evaluate(CF_CHALLENGE_JS))
+    except Exception:
+        return False
+
+
+def _wait_for_interstitial(page, wait_selector, timeout_ms=CF_CHALLENGE_TIMEOUT_MS):
+    """Block until the challenge is gone and the expected content has loaded."""
+    deadline = time.monotonic() + timeout_ms / 1000
+    while True:
+        try:
+            ready = wait_selector is None or page.query_selector(wait_selector) is not None
+            if ready and not _on_cloudflare_challenge(page):
+                return
+        except Exception:
+            pass  # the challenge reloads the page, which detaches it mid-poll
+        if time.monotonic() >= deadline:
+            return
+        page.wait_for_timeout(500)
+
+
 def fetch_with_playwright_generic(url, timeout=25000, wait_selector=None):
-    """Render a page with Playwright without assuming a specific event URL pattern."""
+    """Render a page with Playwright, waiting out any Cloudflare interstitial."""
     if not PLAYWRIGHT_AVAILABLE:
         raise RuntimeError("playwright not available")
     with sync_playwright() as p:
-        browser = p.chromium.launch(
-            args=["--no-sandbox", "--disable-blink-features=AutomationControlled"],
-            headless=True,
-        )
+        browser = _launch_chromium(p)
+        # No user_agent override: the browser's own Chrome UA matches the
+        # Linux platform it really runs on, while a spoofed Windows UA under
+        # Linux is exactly the kind of mismatch the challenge looks for.
         context = browser.new_context(
-            user_agent=HEADERS.get("User-Agent"),
             locale="fi-FI",
+            timezone_id="Europe/Helsinki",
+            viewport={"width": 1366, "height": 768},
             extra_http_headers={"Accept-Language": HEADERS.get("Accept-Language", "fi-FI,fi;q=0.9")},
         )
         try:
@@ -354,12 +411,7 @@ def fetch_with_playwright_generic(url, timeout=25000, wait_selector=None):
             if PLAYWRIGHT_STEALTH_AVAILABLE:
                 stealth_sync(page)
             page.goto(url, wait_until="domcontentloaded", timeout=timeout)
-            if wait_selector:
-                try:
-                    page.wait_for_selector(wait_selector, timeout=12000)
-                except Exception:
-                    pass
-            page.wait_for_timeout(1500)
+            _wait_for_interstitial(page, wait_selector)
             content = page.content()
         finally:
             context.close()
@@ -495,10 +547,10 @@ def normalize_genre_string(genre_text):
     """
     if not genre_text:
         return ""
-    
+
     # Remove whitespace
     genre_text = str(genre_text).strip()
-    
+
     # If it looks like a python list string (e.g., "['r', 'o', 'c', 'k']"), try to recover
     if genre_text.startswith("[") and genre_text.endswith("]"):
         try:
@@ -510,7 +562,7 @@ def normalize_genre_string(genre_text):
                 return word
         except (ValueError, SyntaxError):
             pass
-    
+
     # Standard cleanup - lowercase
     return genre_text.lower()
 
@@ -596,7 +648,7 @@ def merge_events(*event_lists):
     """Merge sources in order; first matching event keeps most data,
     but genre is compared across duplicates and the most specific/useful
     genre is selected.
-    
+
     Duplicate decisions are logged so the user can see exactly which URL won.
     When duplicates have different genres, the more specific genre wins
     (classical > folk > jazz > hiphop > electronic > metal > rock > festival).
@@ -618,11 +670,11 @@ def merge_events(*event_lists):
             if key in seen:
                 duplicate_count += 1
                 first = seen[key]
-                
+
                 # Check if the later event has a different genre
                 first_genre = first.get("genre", DEFAULT_GENRE)
                 later_genre = event.get("genre", DEFAULT_GENRE)
-                
+
                 if first_genre != later_genre:
                     # Prefer more specific genres over generic ones
                     # Priority: classical > folk > jazz > hiphop > metal > electronic > rock > festival
@@ -638,7 +690,7 @@ def merge_events(*event_lists):
                     }
                     first_priority = genre_priority.get(first_genre, 7)
                     later_priority = genre_priority.get(later_genre, 7)
-                    
+
                     # Use the genre with lower priority number (more specific)
                     if later_priority < first_priority:
                         print(
