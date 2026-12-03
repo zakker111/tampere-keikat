@@ -97,7 +97,10 @@ jobs:
           fi
 
       - name: Commit data.json (if changed)
-        if: steps.check_changes.outputs.changed == 'true'
+        # Only ever commit from main: this step pushes to main, and a
+        # workflow_dispatch run from a feature branch would otherwise
+        # fast-forward main onto that unmerged branch.
+        if: steps.check_changes.outputs.changed == 'true' && github.ref == 'refs/heads/main'
         # The freshly scraped data.json is already in the working tree and the
         # deploy below publishes from there, so a commit/push that cannot get
         # through must not throw away the update. Push is retried a few times
