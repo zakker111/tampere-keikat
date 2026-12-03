@@ -35,7 +35,6 @@ from .common import (
 )
 
 KEIKAT_ORG_URL = "https://keikat.org/tampere"
-PARKED = True  # see the module docstring; not wired into scrape.py
 PARKED_REASON = "Cloudflare challenge — parses 0 events"
 KEIKAT_DATE_HEAD_RE = re.compile(r"^[a-zäöå]{2}\s+(\d{1,2})\.(\d{1,2})\.(\d{4})", re.IGNORECASE)
 
