@@ -60,19 +60,19 @@ _GENRE_PATTERNS = {
     for genre, kws in GENRE_KEYWORDS.items()
 }
 
-# Tags as the sources spell them (keikat.live genre-tags, mostly Finnish).
+# Tags as the sources spell them, kept only where the tag says something
+# guess_genre() would get wrong: Finnish spellings ("metalli"), tags whose
+# word points at another genre ("iskelmä" contains "pop"; "blues" is listed
+# under jazz), and tags with no keyword at all ("elektro", "electronic",
+# "festari"). "rock", "hip hop", "elektro / dj", "klassinen" and the rest fall
+# through to genre_from_tag()'s keyword guess and land on the same genre, so
+# they are not listed twice.
 TAG_GENRES = {
-    "rock": "rock", "indie": "rock", "alternative": "rock", "suomirock": "rock",
-    "metal": "metal", "heavy": "metal", "metalli": "metal",
-    "punk": "punk", "hardcore": "punk",
-    "jazz": "jazz", "blues": "blues", "soul": "jazz",
+    "metalli": "metal",
+    "blues": "blues",
     "iskelmä": "iskelma", "iskelma": "iskelma", "schlager": "iskelma",
-    "hip hop": "hiphop", "hiphop": "hiphop", "rap": "hiphop",
-    "elektro / dj": "electronic", "elektro": "electronic", "electronic": "electronic",
-    "dj": "electronic", "techno": "electronic", "house": "electronic",
-    "pop": "pop", "folk": "folk", "reggae": "folk", "country": "folk", "world": "folk",
-    "klassinen": "classical", "classical": "classical", "ooppera": "classical",
-    "festari": "festival", "festivaali": "festival", "festival": "festival",
+    "elektro": "electronic", "electronic": "electronic",
+    "festari": "festival",
 }
 
 EXCLUDE_KEYWORDS = [
@@ -201,27 +201,29 @@ def genre_from_tag(text):
     return "" if guessed == DEFAULT_GENRE else guessed
 
 
-# Words that are never a venue, however they ended up in the venue field.
-NOT_A_VENUE = {
-    "ilmainen", "ilmainen sisäänpääsy", "maksuton", "vapaa pääsy", "free",
-    "free entry", "liput", "0 €", "0€", "ikärajaton", "k-18",
-}
+# A price word is not a place at all. "ilmainen" is the only one the committed
+# data has ever contained (67 events across 91 snapshots); the other two are
+# how the same sources say it, and puistokonsertit already looks for
+# "maksuton" in its page text.
+NOT_A_VENUE = {"ilmainen", "maksuton", "vapaa pääsy"}
 
-# Bare districts/areas: real places, but not a venue a card can name.
-AREA_ONLY = {
-    "keskusta", "nekala", "tammela", "kaleva", "hervanta", "pispala",
-    "pyynikki", "ratina", "lielahti", "tesoma", "kaukajärvi", "härmä",
-    "ylöjärvi", "nokia", "kangasala", "pirkkala", "vesilahti",
-    "lempäälä", "valkeakoski", "orivesi", "sastamala", "tampere",
+# A bare district or a lone place noun ("Nekala", "aukio") names an area or a
+# kind of place, not a venue. The generic nouns are a closed, tiny class, but
+# the district list used to enumerate 22 Tampere neighbourhoods and only
+# "nekala" ever appeared in 20k events — so only that and puistokonsertit's
+# own "tampere" fallback are listed. "pyynikki" is deliberately absent: it is
+# in KNOWN_VENUES, so the parsers can legitimately extract it.
+NOT_A_PLACE = {
+    "nekala", "tampere",
+    "aukio", "katu", "tori", "puisto", "ranta", "asema", "kirkko", "kirjasto", "sali",
 }
-
-# A generic noun alone ("aukio") names a kind of place, not a place.
-GENERIC_PLACE_WORDS = {"aukio", "katu", "tori", "puisto", "ranta", "asema", "kirkko", "kirjasto", "sali"}
 
 # Street suffixes are matched without a leading boundary on purpose:
-# "Uramonkatu" and "Pirkankatu 2" carry theirs inside the word.
-_STREET_SUFFIX = re.compile(r"(?:katu|kuja|tie|polku|väylä|rinne|raitio)\b", re.I)
-_STREET_ONLY = re.compile(r"^[^,]{0,40}(?:katu|kuja|tie|polku|väylä|rinne|raitio)\b\s*\d{0,4}\s*[a-z]?$", re.I)
+# "Uramonkatu" and "Pirkankatu 2" carry theirs inside the word. katu/kuja/tie
+# are the only ones that occur in the 1,961 address parts the data contains.
+_STREET_WORD = r"(?:katu|kuja|tie)"
+_STREET_SUFFIX = re.compile(rf"{_STREET_WORD}\b", re.I)
+_STREET_ONLY = re.compile(rf"^[^,]{{0,40}}{_STREET_WORD}\b\s*\d{{0,4}}\s*[a-z]?$", re.I)
 _POSTCODE = re.compile(r"\b\d{5}\b")
 
 
@@ -255,7 +257,7 @@ def display_venue(venue):
         v = ", ".join(keep).strip(" -–:,")
 
     low = v.lower().strip(" .")
-    if low in NOT_A_VENUE or low in AREA_ONLY or low in GENERIC_PLACE_WORDS:
+    if low in NOT_A_VENUE or low in NOT_A_PLACE:
         return ""
     if _STREET_ONLY.match(v):
         # A location line, not a venue name: the card renders it as
