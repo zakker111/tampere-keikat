@@ -815,7 +815,7 @@ const FALLBACK_RAW = [
 
 
 let EVENTS = [];
-let dataMeta = {generated: null, source_note: ""};
+let dataMeta = {generated: null, source_note: "", health: null};
 
 function toEvents(raw){
   return raw.map((r,i)=>{
@@ -1105,14 +1105,17 @@ async function loadData(){
     EVENTS = toEvents(data.events);
     dataMeta.generated = data.generated;
     dataMeta.source_note = data.source_note;
+    dataMeta.health = data.source_health || null;
     console.log('Loaded live data.json (' + EVENTS.length + ' events)');
   } catch(err) {
     // Fallback to bundled data if fetch fails (e.g. local file:// page)
     console.log('Fetch failed, using bundled fallback (' + FALLBACK_RAW.length + ' events):', err.message);
     EVENTS = toEvents(FALLBACK_RAW);
     dataMeta.generated = null;
+    dataMeta.health = null;
   }
   renderUpdatedBadge();
+  renderSourceHealth();
   renderAll();
 }
 
@@ -1143,10 +1146,31 @@ function renderUpdatedBadge(){
   }
 }
 
+// Per-source health from data.json: how many of the configured sources
+// actually returned events on the last run, and why the silent ones are
+// silent (blocked, broken, or simply out of season).
+function renderSourceHealth(){
+  const el = document.getElementById('sourceHealth');
+  if(!el) return;
+  const health = dataMeta.health;
+  if(!health || !health.total){ el.hidden = true; return; }
+  const problems = health.problems || [];
+  const base = health.reporting + "/" + health.total + " sources reporting";
+  if(!problems.length){
+    el.textContent = base;
+    el.title = "Every configured source returned events on the last run.";
+  } else {
+    el.textContent = base + " \u00b7 silent: " + problems.map(p => p.source).join(", ");
+    el.title = problems.map(p => p.source + ": " + p.state + " \u2014 " + p.detail).join("\n");
+  }
+  el.hidden = false;
+}
+
 document.addEventListener('DOMContentLoaded', loadData);
 </script>
 <footer>
   <span id="footerNote">Tampere Keikat</span>
+  <span id="sourceHealth" hidden></span>
   <button class="linklike" id="cookiePrefsLink">Cookie preferences</button>
 </footer>
 

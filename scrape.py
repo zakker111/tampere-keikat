@@ -31,6 +31,7 @@ from sources.keikat_live import fetch_keikat_live
 from sources.tamperefilharmonia import fetch_tampere_filharmonia
 from sources.tampere_kirjastot import fetch_tampere_kirjastot
 from sources.vastavirta import fetch_vastavirta
+from sources import health
 from utils.dedup import deduplicate_events
 
 # Set up logging to file
@@ -168,6 +169,19 @@ def main():
         vastavirta_events,
     )
 
+    # Assessed before the "nothing at all" exit below: a total outage must
+    # still record which sources went quiet, and still tell --check-health
+    # which ones they were.
+    counts = {name: len(source_events[name]) for name in jobs}
+    health_summary = health.summarise(health.record_and_assess(counts, today), counts)
+    for problem in health_summary["problems"]:
+        # GitHub turns these into annotations on the run; elsewhere they are
+        # just another stderr line. Only a regression is an error — a source
+        # silent for months is reported, not failed night after night.
+        level = "error" if problem["state"] == "regression" else "warning"
+        print(f"::{level} title={problem['source']}::{problem['detail']}", file=sys.stderr)
+        logger.warning("[health] %s — %s (%s)", problem["source"], problem["detail"], problem["state"])
+
     if not all_events:
         print("No events parsed from any source — leaving existing data.json untouched.", file=sys.stderr)
         sys.exit(1)
@@ -217,12 +231,12 @@ def main():
             continue
         filtered.append(e)
 
-    counts = {name: len(source_events[name]) for name in jobs}
     output = {
         "generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "source_note": "Auto-scraped from 7 sources. Music gigs only — theatre/comedy filtered out.",
         "errors": errors,
         "source_status": source_status,
+        "source_health": health_summary,
         "events": filtered,
     }
 
@@ -245,6 +259,12 @@ def main():
         f"  Parsed before final filter: {len(all_events):4d}",
         f"  Final events in JSON:       {len(filtered):4d}",
         f"  Sources parsed: {sum(1 for name in jobs if counts[name] > 0)}/{len(jobs)}",
+        f"  Sources reporting: {health_summary['reporting']}/{health_summary['total']}"
+        + (
+            ""
+            if not health_summary["problems"]
+            else "  (silent: " + ", ".join(p["source"] for p in health_summary["problems"]) + ")"
+        ),
         f"  Total runtime: {total_elapsed:.1f}s",
         "  Output: data.json"
     ]
@@ -264,5 +284,43 @@ def main():
             f.write(line + "\n")
 
 
+def check_health(path="data.json"):
+    """Exit non-zero when a source that normally reports has gone silent.
+
+    Runs as its own workflow step after the deploy, so a broken source still
+    lets fresh data reach the site while the run itself goes red.
+    """
+    # Prefer the verdict the scrape just recorded; fall back to data.json for
+    # a checkout that predates source_health.json.
+    summary = health.last_run()
+    if not summary:
+        try:
+            with open(path, encoding="utf-8") as f:
+                summary = json.load(f).get("source_health") or {}
+        except (OSError, ValueError) as exc:
+            print(f"::error title=source health::cannot read {path}: {exc}", file=sys.stderr)
+            return 1
+
+    problems = summary.get("problems", [])
+    broken = [p for p in problems if p["state"] == "regression"]
+    quiet = [p for p in problems if p["state"] != "regression"]
+    for problem in broken:
+        print(f"::error title={problem['source']}::{problem['detail']}", file=sys.stderr)
+    for problem in quiet:
+        print(
+            f"::warning title={problem['source']}::{problem['state']} — {problem['detail']}",
+            file=sys.stderr,
+        )
+
+    print(
+        f"source health: {summary.get('reporting')}/{summary.get('total')} reporting, "
+        f"{len(broken)} regression(s), {len(quiet)} flagged",
+        file=sys.stderr,
+    )
+    return 1 if broken else 0
+
+
 if __name__ == "__main__":
+    if "--check-health" in sys.argv:
+        sys.exit(check_health())
     main()
