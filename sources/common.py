@@ -35,6 +35,23 @@ except Exception:
     PLAYWRIGHT_STEALTH_AVAILABLE = False
 
 
+# A source that returns 0 events cannot say why through its return value, and
+# scrape.py used to report every empty result as "NO_EVENTS_OR_PARSE_FAILURE".
+# That made puistokonsertit's six off-season months look like a broken parser.
+# A source can leave a one-line reason here and _run_source prefers it.
+_STATUS_REASONS = {}
+
+
+def note_status(name, reason):
+    """Record why a source produced no events (overrides the default status)."""
+    _STATUS_REASONS[name] = reason
+
+
+def take_status_reason(name):
+    """Pop the recorded reason for a source, if one was set this run."""
+    return _STATUS_REASONS.pop(name, None)
+
+
 # Most specific first. A genre is only assigned when a keyword really
 # appears in the title/venue; anything else stays DEFAULT_GENRE. Guessing
 # used to fall back to "rock", which is why half the wall claimed to be rock
@@ -89,6 +106,9 @@ HEADERS = {
 }
 
 KNOWN_VENUES = [
+    # Park-concert venues print "Tammelantori, Tampere" with no postal code, so
+    # the street-address fallback cannot recover them; they have to be listed.
+    "Tammelantori",
     "Näsinpuiston laululava", "Niihaman siirtolapuutarha", "Laikunlava",
     "Nekalan siirtolapuutarha", "Haiharan taidekeskus",
     "G Livelab Tampere", "Vastavirta-Klubi", "Vastavirta-klubi", "Paapan Kapakka",

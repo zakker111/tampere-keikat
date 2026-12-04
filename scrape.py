@@ -22,7 +22,7 @@ import datetime
 import logging
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-from sources.common import merge_events, venue_looks_valid, _print_final_events, log_possible_duplicates, sanitize_events
+from sources.common import merge_events, venue_looks_valid, _print_final_events, log_possible_duplicates, sanitize_events, take_status_reason
 from sources.kohokohdat import fetch_month
 from sources.meteli import fetch_meteli
 from sources.puistokonsertit import fetch_puistokonsertit
@@ -48,7 +48,9 @@ def _run_source(name, func):
     try:
         events = func()
         elapsed = time.monotonic() - started
-        status = "OK" if events else "NO_EVENTS_OR_PARSE_FAILURE"
+        # A source can say why it came back empty (off-season, blocked) instead
+        # of every empty result being reported as a parse failure.
+        status = "OK" if events else (take_status_reason(name) or "NO_EVENTS_OR_PARSE_FAILURE")
         msg = f"[{name}] COMPLETE — {len(events)} events in {elapsed:.1f}s — {status}"
         print(msg, file=sys.stderr)
         logger.info(msg)

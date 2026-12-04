@@ -17,9 +17,15 @@ from .common import (
     HEADERS, PLAYWRIGHT_AVAILABLE, KNOWN_VENUES_SORTED,
     guess_genre, is_suspicious_heading, fetch_with_retries,
     fetch_with_playwright_generic, _looks_like_block_page, log_http_error,
+    note_status,
 )
 
 PUISTOKONSERTIT_URL = "https://puistokonsertit.tampere.fi/ohjelma/"
+
+# Event links look like /tapahtuma/?event-id=...&date=...&time=... and the 2025
+# season used /tapahtuma-2/. Matching the exact "/tapahtuma/" string dropped
+# every card that year, so match the slug and an optional numeric suffix.
+_EVENT_HREF_RE = re.compile(r"/tapahtuma(?:-\d+)?/")
 
 
 def parse_puistokonsertit_page(html):
@@ -29,7 +35,7 @@ def parse_puistokonsertit_page(html):
 
     for a in soup.find_all("a", href=True):
         href = a["href"]
-        if "/tapahtuma/" not in href or "event-id=" not in href:
+        if not _EVENT_HREF_RE.search(href) or "event-id=" not in href:
             continue
         if href in seen:
             continue
@@ -92,19 +98,33 @@ def parse_puistokonsertit_page(html):
 
 def fetch_puistokonsertit(url=PUISTOKONSERTIT_URL):
     events = []
+    html = ""
     try:
         resp = fetch_with_retries("GET", url, headers=HEADERS, timeout=20, retries=3, backoff=1)
         if _looks_like_block_page(resp.text, getattr(resp, "status_code", None)):
             print("[puistokonsertit] BLOCKED/challenge page detected — not parsing it", file=sys.stderr)
+            note_status("puistokonsertit", "BLOCKED")
             return events
-        events = parse_puistokonsertit_page(resp.text)
+        html = resp.text
+        events = parse_puistokonsertit_page(html)
     except Exception as exc:
         log_http_error("puistokonsertit", exc)
         if PLAYWRIGHT_AVAILABLE:
             try:
-                html = fetch_with_playwright_generic(url, wait_selector='a[href*="/tapahtuma/"]')
+                html = fetch_with_playwright_generic(url, wait_selector='a[href*="/tapahtuma"]')
                 events = parse_puistokonsertit_page(html)
             except Exception as exc2:
                 log_http_error("puistokonsertit playwright", exc2)
     print(f"[puistokonsertit] parsed {len(events)} events", file=sys.stderr)
+    if not events:
+        # Two very different zeroes. Either the page lists nothing — the season
+        # runs May-August, so that is normal from September to April — or it
+        # lists events the parser failed to read. Say which one it was instead
+        # of reporting both as a parse failure.
+        if "event-id=" in html:
+            note_status("puistokonsertit", "PARSE_FAILURE")
+            print("[puistokonsertit] page has event links but none parsed — parser needs checking", file=sys.stderr)
+        else:
+            note_status("puistokonsertit", "NO_UPCOMING_EVENTS")
+            print("[puistokonsertit] page lists no upcoming concerts (season runs May-August)", file=sys.stderr)
     return events
