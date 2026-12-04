@@ -125,7 +125,7 @@ You can hand-edit `data.json` directly (array of `[date, time, title, venue, gen
 4. Push changes
 
 **Known Issues:**
-- **meteli.net**: Blocked by Cloudflare protection. To fix: install playwright browsers (`playwright install`) and ensure browser binaries are available in the GitHub Actions environment.
+- **meteli.net**: Blocked by Cloudflare protection. To fix: install playwright browsers (`playwright install`) and ensure browser binaries are available in the GitHub Actions environment. When a run is refused outright, the previous run's upcoming meteli gigs are carried over and reported as `STALE_BLOCKED` rather than dropped.
 - **puistokonsertit.tampere.fi**: Seasonal source (May-August only). Returns 0 events during off-season (September-April) - this is expected behavior, and is reported as `NO_UPCOMING_EVENTS` rather than a parse failure. If the page lists concerts that the parser cannot read, the status is `PARSE_FAILURE`.
 
 ### Adding a New Source
