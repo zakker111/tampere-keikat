@@ -4,6 +4,11 @@ meteli.net source scraper.
 Highest-confidence source of the five — its parser was unit-tested against
 real sample listings before shipping. Sits behind Cloudflare, so every
 fetch tries plain requests first and falls back to Playwright.
+
+cloudscraper used to run ahead of both. Every one of its four attempts came
+back 403 "Just a moment..." — on a working CI day and on a blocked one, and
+with every browser profile tried locally — so it only ever spent ~7 s of
+backoff per page before the browser that can actually pass got a turn.
 """
 import re
 import sys
@@ -13,10 +18,10 @@ from urllib.parse import urljoin
 from bs4 import BeautifulSoup
 
 from .common import (
-    EXCLUDE_KEYWORDS, HEADERS, PLAYWRIGHT_AVAILABLE, cloudscraper,
+    EXCLUDE_KEYWORDS, HEADERS, PLAYWRIGHT_AVAILABLE,
     guess_genre, split_title_venue, fetch_with_retries,
     fetch_with_playwright_retries, _looks_like_block_page,
-    log_http_error, _print_event_lines,
+    log_http_error, _print_event_lines, note_status,
 )
 
 METELI_BASE = "https://www.meteli.net"
@@ -64,17 +69,18 @@ def parse_meteli_anchor_text(text, year_hint, today):
 def fetch_meteli():
     events = []
     today = datetime.date.today()
-    use_scraper = cloudscraper is not None
+    blocked = False
     seen_page_signatures = set()
     page_num = 1
 
     while True:
         url = METELI_TAMPERE_URL if page_num == 1 else f"{METELI_TAMPERE_URL}/page/{page_num}"
         try:
-            resp = fetch_with_retries("GET", url, headers=HEADERS, timeout=20, retries=4, backoff=1, use_scraper=use_scraper)
+            resp = fetch_with_retries("GET", url, headers=HEADERS, timeout=20, retries=4, backoff=1)
             html = resp.text
             if _looks_like_block_page(html, getattr(resp, "status_code", None)):
                 print(f"[meteli page {page_num}] BLOCKED/challenge page detected — not parsing it", file=sys.stderr)
+                blocked = True
                 break
         except Exception as exc:
             log_http_error(f"meteli page {page_num}", exc)
@@ -83,11 +89,14 @@ def fetch_meteli():
                     html = fetch_with_playwright_retries(url)
                     if _looks_like_block_page(html):
                         print(f"[meteli page {page_num}] BLOCKED/challenge page detected in Playwright fallback — not parsing it", file=sys.stderr)
+                        blocked = True
                         break
                 except Exception as exc2:
                     log_http_error(f"meteli playwright page {page_num}", exc2)
+                    blocked = True
                     break
             else:
+                blocked = True
                 break
 
         soup = BeautifulSoup(html, "html.parser")
@@ -130,6 +139,14 @@ def fetch_meteli():
 
         page_num += 1
 
+    if not events:
+        # A blocked fetch and a readable-but-empty page are different problems:
+        # the orchestrator carries the last good copy over for the first one, so
+        # it has to know which of the two this was.
+        if blocked:
+            note_status("meteli", "BLOCKED")
+        else:
+            note_status("meteli", "PARSE_FAILURE")
     return events
 
 
