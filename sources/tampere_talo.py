@@ -2,6 +2,8 @@ import requests
 from datetime import datetime
 import re
 
+from .common import guess_genre
+
 API_URL = "https://www.tampere-talo.fi/wp-json/wp/v2/events"
 
 def scrape():
@@ -50,12 +52,16 @@ def scrape():
             # Get venue
             venue = "Tampere-talo"
             
-            # Genre guessing
-            genre = "classical"
+            # Genre guessing. Starts as a keyword guess ("other" when
+            # unsure) instead of defaulting every event to classical, which
+            # is how this source alone accounted for dozens of wrong cards.
+            genre = guess_genre(title, venue)
             title_lower = title.lower()
             if "jazz" in title_lower:
                 genre = "jazz"
-            elif "rock" in title_lower or "pop" in title_lower:
+            elif "pop" in title_lower:
+                genre = "pop"
+            elif "rock" in title_lower:
                 genre = "rock"
             elif "electro" in title_lower or "techno" in title_lower:
                 genre = "electronic"

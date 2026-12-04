@@ -4,6 +4,8 @@ from datetime import datetime
 import re
 import urllib3
 
+from .common import guess_genre
+
 # Disable SSL warnings for certificate mismatch
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
@@ -70,8 +72,11 @@ def scrape():
                         price = line
                         break
                 
-                # Genre guessing
-                genre = "rock"
+                # Genre guessing. Starts as whatever the text actually says
+                # (and "other" when unsure) instead of calling every
+                # unmatched gig rock — that default is what made half the
+                # wall claim to be rock.
+                genre = guess_genre(f"{title} {description}", "")
                 title_lower = (title + " " + description).lower()
                 if "jazz" in title_lower:
                     genre = "jazz"

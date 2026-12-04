@@ -183,7 +183,7 @@ def main():
     log_possible_duplicates(all_events)
 
     all_events.sort(key=lambda e: (e["date"], e["time"] or "99:99"))
-    raw = [[e["date"], e["time"], e["title"], e["venue"], e.get("genre", "rock"), e.get("free", 0), e.get("url", "")] for e in all_events]
+    raw = [[e["date"], e["time"], e["title"], e["venue"], e.get("genre", "other"), e.get("free", 0), e.get("url", "")] for e in all_events]
 
     filtered = []
     # Only publish gigs happening today or later — past gigs aren't useful
