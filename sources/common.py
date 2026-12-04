@@ -7,7 +7,6 @@ lives in sources/<name>.py.
 import re
 import sys
 import time
-import random
 import datetime
 from urllib.parse import urljoin
 
@@ -376,86 +375,150 @@ def fetch_with_retries(method, url, *, headers=None, params=None, timeout=20, re
     raise last_exc
 
 
-def fetch_with_playwright_content(url, timeout=25000):
+# Cloudflare's interstitial runs its own JavaScript for an unpredictable time
+# (a few seconds usually, occasionally much longer) and then reloads into the
+# real page, so the fetch has to watch it go away instead of sleeping a fixed
+# amount and hoping. 45 s is well under the workflow's per-job timeout.
+CF_CHALLENGE_TIMEOUT_MS = 45000
+CF_CHALLENGE_JS = """() => {
+  const title = (document.title || '').toLowerCase();
+  return title.includes('just a moment')
+      || title.includes('attention required')
+      || !!document.querySelector(
+           '#challenge-form, #challenge-stage, #cf-challenge-running, .cf-browser-verification');
+}"""
+
+
+def _launch_chromium(p):
+    """Launch the full Chromium build rather than the headless shell.
+
+    Playwright's headless=True runs the stripped chromium-headless-shell
+    binary, which Cloudflare fingerprints and blocks; channel="chromium"
+    runs the same binary as a headed browser on Chrome's new headless mode.
+    """
+    args = ["--no-sandbox", "--disable-blink-features=AutomationControlled"]
+    try:
+        return p.chromium.launch(
+            channel="chromium", headless=True, args=args,
+            ignore_default_args=["--enable-automation"],
+        )
+    except Exception as exc:
+        # channel="chromium" needs Playwright >= 1.49; older versions only
+        # ship the headless shell for headless launches.
+        print(f"[playwright] full Chromium unavailable ({exc}) — using the headless shell", file=sys.stderr)
+        return p.chromium.launch(headless=True, args=args)
+
+
+def _on_cloudflare_challenge(page):
+    try:
+        return bool(page.evaluate(CF_CHALLENGE_JS))
+    except Exception:
+        return False
+
+
+def _wait_for_interstitial(page, wait_selector, timeout_ms=CF_CHALLENGE_TIMEOUT_MS):
+    """Block until the challenge is gone and the expected content has loaded."""
+    deadline = time.monotonic() + timeout_ms / 1000
+    while True:
+        try:
+            ready = wait_selector is None or page.query_selector(wait_selector) is not None
+            if ready and not _on_cloudflare_challenge(page):
+                return
+        except Exception:
+            pass  # the challenge reloads the page, which detaches it mid-poll
+        if time.monotonic() >= deadline:
+            return
+        page.wait_for_timeout(500)
+
+
+def _render_page(url, timeout, wait_selector=None, settle_ms=0):
+    """Load a page in the shared Chromium and wait out any Cloudflare
+    interstitial, then return (html, status, title).
+
+    One launch path for every Playwright fetch: the full Chromium build (see
+    _launch_chromium), no spoofed user agent, and _wait_for_interstitial to
+    watch a challenge go away instead of sleeping a fixed time. The response
+    status and document title come back with the HTML so a rejection can say
+    what the page actually was instead of guessing from its size.
+    """
     if not PLAYWRIGHT_AVAILABLE:
         raise RuntimeError("playwright not available")
     with sync_playwright() as p:
-        time.sleep(1 + random.random())
-        browser = p.chromium.launch(args=["--no-sandbox", "--disable-blink-features=AutomationControlled"], headless=True)
+        browser = _launch_chromium(p)
         context = browser.new_context(
-            user_agent=HEADERS.get("User-Agent"),
             locale="fi-FI",
-            extra_http_headers={"Accept-Language": HEADERS.get("Accept-Language", "fi-FI,fi;q=0.9")}
+            timezone_id="Europe/Helsinki",
+            viewport={"width": 1366, "height": 768},
+            extra_http_headers={"Accept-Language": HEADERS.get("Accept-Language", "fi-FI,fi;q=0.9")},
         )
         try:
-            context.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined});")
-        except Exception:
-            pass
-        page = context.new_page()
-        try:
-            # Apply stealth if available to bypass Cloudflare bot detection
+            try:
+                context.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined});")
+            except Exception:
+                pass
+            page = context.new_page()
             if PLAYWRIGHT_STEALTH_AVAILABLE:
                 stealth_sync(page)
-            # networkidle never fires on a Cloudflare "Just a moment..."
-            # challenge page — it has persistent background JS activity by
-            # design, so networkidle guarantees a timeout every time the
-            # challenge appears rather than just occasionally. domcontentloaded
-            # fires immediately regardless; the actual gate we care about is
-            # real event links showing up, which the selector wait below checks.
-            page.goto(url, wait_until="domcontentloaded", timeout=timeout)
+            response = page.goto(url, wait_until="domcontentloaded", timeout=timeout)
+            _wait_for_interstitial(page, wait_selector)
+            if settle_ms:
+                page.wait_for_timeout(settle_ms)
+            status = getattr(response, "status", None)
             try:
-                page.wait_for_selector('a[href*="/tapahtuma/"]', timeout=25000)
+                title = page.title()
             except Exception:
-                pass  # checked explicitly below instead of assuming success
-            content = page.content()
+                title = None  # the challenge reloads the page, detaching it
+            return page.content(), status, title
         finally:
             context.close()
             browser.close()
 
-    if "Just a moment" in content or "/tapahtuma/" not in content:
-        raise RuntimeError("playwright fetch returned a challenge/empty page, not real content")
+
+def _page_description(status, title):
+    """HTTP status and document title, for a rejection message."""
+    parts = []
+    if status is not None:
+        parts.append(f"HTTP {status}")
+    title = (title or "").strip()
+    if title:
+        parts.append(f"title {title[:80]!r}")
+    return ", ".join(parts)
+
+
+def _reject_block_page(content, status=None, title=None, min_bytes=1000):
+    """Raise when a rendered page is a bot wall or too small to be content.
+
+    Status and title go into the message on purpose: meteli answers with a
+    102-byte "Error 403 Forbidden" page, which is a flat deny, and calling that
+    an "empty/very small page" hides the actual reason.
+    """
+    described = _page_description(status, title)
+    suffix = f" ({described})" if described else ""
+    lowered = content.lower()
+    if "just a moment" in lowered or "attention required" in lowered or "cf-chl-" in lowered:
+        raise RuntimeError(f"playwright fetch hit a Cloudflare challenge{suffix}")
+    if len(content) < min_bytes:
+        raise RuntimeError(
+            f"playwright fetch returned a {len(content)}-byte page, not usable content{suffix}"
+        )
+
+
+def fetch_with_playwright_content(url, timeout=25000):
+    """Render a page for the sources whose plain fetch was blocked (meteli,
+    vastavirta) and raise if what came back is still a block page.
+
+    The caller's parser decides what is usable, so this only rejects the
+    challenge; the 1.5 s settle keeps their JS-rendered lists on the page.
+    """
+    content, status, title = _render_page(url, timeout, settle_ms=1500)
+    _reject_block_page(content, status, title)
     return content
 
 
 def fetch_with_playwright_generic(url, timeout=25000, wait_selector=None):
-    """Render a page with Playwright without assuming a specific event URL pattern."""
-    if not PLAYWRIGHT_AVAILABLE:
-        raise RuntimeError("playwright not available")
-    with sync_playwright() as p:
-        browser = p.chromium.launch(
-            args=["--no-sandbox", "--disable-blink-features=AutomationControlled"],
-            headless=True,
-        )
-        context = browser.new_context(
-            user_agent=HEADERS.get("User-Agent"),
-            locale="fi-FI",
-            extra_http_headers={"Accept-Language": HEADERS.get("Accept-Language", "fi-FI,fi;q=0.9")},
-        )
-        try:
-            context.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined});")
-        except Exception:
-            pass
-        page = context.new_page()
-        try:
-            # Apply stealth if available to bypass Cloudflare bot detection
-            if PLAYWRIGHT_STEALTH_AVAILABLE:
-                stealth_sync(page)
-            page.goto(url, wait_until="domcontentloaded", timeout=timeout)
-            if wait_selector:
-                try:
-                    page.wait_for_selector(wait_selector, timeout=12000)
-                except Exception:
-                    pass
-            page.wait_for_timeout(1500)
-            content = page.content()
-        finally:
-            context.close()
-            browser.close()
-    lowered = content.lower()
-    if "just a moment" in lowered or "cf-chl-" in lowered:
-        raise RuntimeError("playwright fetch returned a Cloudflare challenge")
-    if len(content) < 1000:
-        raise RuntimeError("playwright fetch returned an empty/very small page")
+    """Render a page, waiting for wait_selector or for the challenge to clear."""
+    content, status, title = _render_page(url, timeout, wait_selector=wait_selector)
+    _reject_block_page(content, status, title)
     return content
 
 
