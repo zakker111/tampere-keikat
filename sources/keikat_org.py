@@ -1,10 +1,26 @@
 """
-keikat.org source scraper.
+keikat.org source scraper — PARKED (known blocked).
 
-Lowest confidence of the original sources — built from search-snippet text
-rather than inspected real HTML. _recover_leaked_time (in common.py) exists
-specifically because this site's time values were splitting apart and
-leaking digits into the venue field; see that function's docstring.
+Status: parked 2026-12-03. The site answers every request with a Cloudflare
+interstitial ("Just a moment..."), so a scrape returns 0 events no matter how
+good the parser is. It is deliberately NOT in scrape.py's source list: a source
+that runs, returns nothing and logs nothing is indistinguishable from a broken
+one, and it was costing a request (and previously a browser render) every run.
+
+Already tried, without success:
+  * a structural parser instead of the original search-snippet heuristics;
+  * a Playwright fallback using the full Chromium build, a realistic
+    Linux/Chrome fingerprint and a wait for the interstitial to clear.
+Cloudflare still blocked the CI runner either way.
+
+To unblock: call fetch_keikat_org() by hand from a network Cloudflare does not
+challenge (e.g. a residential IP), or get an official feed/calendar from the
+site. Then re-add it to scrape.py's jobs dict, verify the columns against real
+HTML, and delete this note.
+
+The old _recover_leaked_time workaround in common.py was deleted together with
+this parking — nothing else used it. The parser below still came from search
+snippets rather than inspected HTML, so treat its output as unverified.
 """
 import re
 import sys
@@ -14,11 +30,12 @@ from bs4 import BeautifulSoup
 
 from .common import (
     EXCLUDE_KEYWORDS, HEADERS,
-    guess_genre, split_title_venue, parse_time, _recover_leaked_time,
+    guess_genre, split_title_venue, parse_time,
     venue_looks_valid, fetch_with_retries, log_http_error,
 )
 
 KEIKAT_ORG_URL = "https://keikat.org/tampere"
+PARKED_REASON = "Cloudflare challenge — parses 0 events"
 KEIKAT_DATE_HEAD_RE = re.compile(r"^[a-zäöå]{2}\s+(\d{1,2})\.(\d{1,2})\.(\d{4})", re.IGNORECASE)
 
 
@@ -42,6 +59,7 @@ def parse_keikat_org_anchor_text(text):
 
 
 def fetch_keikat_org(url=KEIKAT_ORG_URL):
+    print(f"[keikat.org] PARKED ({PARKED_REASON}) — fetching anyway for a probe", file=sys.stderr)
     events = []
     try:
         resp = fetch_with_retries("GET", url, headers=HEADERS, timeout=20, retries=3, backoff=1)
@@ -81,7 +99,6 @@ def fetch_keikat_org(url=KEIKAT_ORG_URL):
         else:
             continue
 
-        title, venue, time_str = _recover_leaked_time(title, venue, time_str)
         if not venue_looks_valid(venue):
             print(f"[keikat.org] dropping unrecoverable venue: {venue!r} title={title!r}", file=sys.stderr)
             continue
