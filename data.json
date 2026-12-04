@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-03 04:39 UTC",
+ "generated": "2026-12-04 05:51 UTC",
  "source_note": "Auto-scraped from 7 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
   "keikat_live": "OK",
-  "vastavirta": "OK",
   "puistokonsertit": "NO_EVENTS_OR_PARSE_FAILURE",
+  "vastavirta": "OK",
   "keikat_org": "NO_EVENTS_OR_PARSE_FAILURE",
   "tampere_filharmonia": "OK",
   "tampere_kirjastot": "OK",
@@ -13,69 +13,6 @@
   "kohokohdat": "OK"
  },
  "events": [
-  [
-   "2026-12-03",
-   "03:12",
-   "Ilta – Joulukonsertti: Hyvää joulua",
-   "Tampereen tuomiokirkko",
-   "rock",
-   0,
-   "https://kohokohdat.fi/tampere/tapahtuma/ilta-joulukonserttikiertue/"
-  ],
-  [
-   "2026-12-03",
-   "16:00",
-   "Sointula-juhla Sointula-juhla Väinö Linnan",
-   "aukio",
-   "rock",
-   0,
-   "https://keikat.live/keikka/10222-sointula-juhla"
-  ],
-  [
-   "2026-12-03",
-   "18:30",
-   "Aatulove, Jemina -tuplalevynjulkaisukeikka Rock Hip hop Aatulove, Jemina -tuplalevynjulkaisukeikka Tullikamarin",
-   "Klubi",
-   "rock",
-   0,
-   "https://keikat.live/keikka/5833-aatulove-jemina-tuplalevynjulkaisukeikka"
-  ],
-  [
-   "2026-12-03",
-   "19:00",
-   "Uusien klubi - Pieni pyöreä pöytä Uusien klubi - Pieni pyöreä pöytä Tampereen",
-   "Ylioppilasteatteri",
-   "rock",
-   0,
-   "https://keikat.live/keikka/9532-uusien-klubi-pieni-pyorea-poyta"
-  ],
-  [
-   "2026-12-03",
-   "19:00",
-   "Kotirauha (19.30), Sumu (20.15), Säädöt (21.00)  + kikkerikisat",
-   "Terassi Pub Yläkerta",
-   "rock",
-   1,
-   "https://www.vastavirta.net"
-  ],
-  [
-   "2026-12-03",
-   "20:00",
-   "JadaJada Improv Show JadaJada Improv Show Irish Bar O’Connell’s",
-   "Ilmainen",
-   "rock",
-   0,
-   "https://keikat.live/keikka/1824-jadajada-improv-show"
-  ],
-  [
-   "2026-12-03",
-   "20:00",
-   "Skandinavian Hanks Skandinavian Hanks Vanha",
-   "Monttu",
-   "rock",
-   0,
-   "https://keikat.live/keikka/11086-skandinavian-hanks"
-  ],
   [
    "2026-12-04",
    "04:12",
@@ -267,6 +204,33 @@
   ],
   [
    "2026-12-05",
+   "16:00",
+   "Pizza e Birra: Karhunen & Oravuo Pizza e Birra: Karhunen & Oravuo Vuolteenkatu 1",
+   "Ilmainen",
+   "rock",
+   0,
+   "https://keikat.live/keikka/9305-pizza-e-birra-karhunen-oravuo"
+  ],
+  [
+   "2026-12-05",
+   "17:30",
+   "Portion Boys Portion Boys Nokia",
+   "Arena",
+   "rock",
+   0,
+   "https://keikat.live/keikka/2093-portion-boys"
+  ],
+  [
+   "2026-12-05",
+   "17:30",
+   "Antti Autio - Haahuillen Antti Autio - Haahuillen Tullikamarin",
+   "Klubi",
+   "rock",
+   0,
+   "https://keikat.live/keikka/2109-antti-autio-haahuillen"
+  ],
+  [
+   "2026-12-05",
    "17:30",
    "BACK TO PLAN A : A Solidarity show : Hautaustoimisto (20.30), Loppuromahdus (19.45), ’áháchí (19.00)",
    "Terassi Pub Yläkerta",
@@ -276,12 +240,93 @@
   ],
   [
    "2026-12-05",
+   "18:00",
+   "Kartanon komediaklubi! Jazz Kartanon komediaklubi!",
+   "Hiedanranta",
+   "jazz",
+   0,
+   "https://keikat.live/keikka/5539-kartanon-komediaklubi"
+  ],
+  [
+   "2026-12-05",
+   "19:00",
+   "Itsenäisyyspäivän aatto Itsenäisyyspäivän aatto Tampereen yliopiston",
+   "juhlasali",
+   "rock",
+   0,
+   "https://keikat.live/keikka/7094-itsenaisyyspaivan-aatto"
+  ],
+  [
+   "2026-12-05",
+   "20:00",
+   "Ilveksen iloinen itsenäisyys K-18 Iskelmä Ilveksen iloinen itsenäisyys K-18 Original Sokos Hotel",
+   "Ilves",
+   "folk",
+   0,
+   "https://keikat.live/keikka/2066-ilveksen-iloinen-itsenaisyys-k-18"
+  ],
+  [
+   "2026-12-05",
+   "20:00",
+   "BÄMÄ + Jumiset muijat ry BÄMÄ + Jumiset muijat ry Tullikamarin",
+   "Klubi",
+   "rock",
+   0,
+   "https://keikat.live/keikka/2104-bama-jumiset-muijat-ry"
+  ],
+  [
+   "2026-12-05",
+   "20:00",
+   "Julma Henri: P O L A R I S LIVE 2026 + Steen1 Julma Henri: P O L A R I S LIVE 2026 + Steen1 G",
+   "Livelab",
+   "rock",
+   0,
+   "https://keikat.live/keikka/6366-julma-henri-p-o-l-a-r-i-s-live-2026-steen1"
+  ],
+  [
+   "2026-12-05",
+   "21:00",
+   "Pambikallio Pambikallio Kulttuuritalo",
+   "Telakka",
+   "rock",
+   0,
+   "https://keikat.live/keikka/6364-pambikallio"
+  ],
+  [
+   "2026-12-05",
+   "21:00",
+   "Sidi & Highway 61 Blues Sidi & Highway 61 Katubaari",
+   "Axu",
+   "jazz",
+   0,
+   "https://keikat.live/keikka/10033-sidi-highway-61"
+  ],
+  [
+   "2026-12-05",
+   "21:00",
+   "Skeleton Shortage, Miscreantics, Metal Skeleton Shortage, Miscreantics, Kulttuurikeskus",
+   "Maanalainen",
+   "metal",
+   0,
+   "https://keikat.live/keikka/10397-skeleton-shortage-miscreantics"
+  ],
+  [
+   "2026-12-05",
    "21:00",
    "Vacuous (uk) (00.05), Dome Runner (23.10), Throat (22.20), Sisar (21.30)",
    "Vastavirta-Klubi",
    "rock",
    0,
    "https://www.vastavirta.net"
+  ],
+  [
+   "2026-12-05",
+   "22:00",
+   "ORION – Homecoming 2026 ORION – Homecoming 2026",
+   "Tavara-asema",
+   "rock",
+   0,
+   "https://keikat.live/keikka/2112-orion-homecoming-2026"
   ],
   [
    "2026-12-05",
