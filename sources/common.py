@@ -433,11 +433,13 @@ def _wait_for_interstitial(page, wait_selector, timeout_ms=CF_CHALLENGE_TIMEOUT_
 
 def _render_page(url, timeout, wait_selector=None, settle_ms=0):
     """Load a page in the shared Chromium and wait out any Cloudflare
-    interstitial, then return its HTML.
+    interstitial, then return (html, status, title).
 
     One launch path for every Playwright fetch: the full Chromium build (see
     _launch_chromium), no spoofed user agent, and _wait_for_interstitial to
-    watch a challenge go away instead of sleeping a fixed time.
+    watch a challenge go away instead of sleeping a fixed time. The response
+    status and document title come back with the HTML so a rejection can say
+    what the page actually was instead of guessing from its size.
     """
     if not PLAYWRIGHT_AVAILABLE:
         raise RuntimeError("playwright not available")
@@ -457,22 +459,48 @@ def _render_page(url, timeout, wait_selector=None, settle_ms=0):
             page = context.new_page()
             if PLAYWRIGHT_STEALTH_AVAILABLE:
                 stealth_sync(page)
-            page.goto(url, wait_until="domcontentloaded", timeout=timeout)
+            response = page.goto(url, wait_until="domcontentloaded", timeout=timeout)
             _wait_for_interstitial(page, wait_selector)
             if settle_ms:
                 page.wait_for_timeout(settle_ms)
-            return page.content()
+            status = getattr(response, "status", None)
+            try:
+                title = page.title()
+            except Exception:
+                title = None  # the challenge reloads the page, detaching it
+            return page.content(), status, title
         finally:
             context.close()
             browser.close()
 
 
-def _reject_block_page(content, min_bytes=1000):
+def _page_description(status, title):
+    """HTTP status and document title, for a rejection message."""
+    parts = []
+    if status is not None:
+        parts.append(f"HTTP {status}")
+    title = (title or "").strip()
+    if title:
+        parts.append(f"title {title[:80]!r}")
+    return ", ".join(parts)
+
+
+def _reject_block_page(content, status=None, title=None, min_bytes=1000):
+    """Raise when a rendered page is a bot wall or too small to be content.
+
+    Status and title go into the message on purpose: meteli answers with a
+    102-byte "Error 403 Forbidden" page, which is a flat deny, and calling that
+    an "empty/very small page" hides the actual reason.
+    """
+    described = _page_description(status, title)
+    suffix = f" ({described})" if described else ""
     lowered = content.lower()
     if "just a moment" in lowered or "attention required" in lowered or "cf-chl-" in lowered:
-        raise RuntimeError("playwright fetch returned a Cloudflare challenge")
+        raise RuntimeError(f"playwright fetch hit a Cloudflare challenge{suffix}")
     if len(content) < min_bytes:
-        raise RuntimeError("playwright fetch returned an empty/very small page")
+        raise RuntimeError(
+            f"playwright fetch returned a {len(content)}-byte page, not usable content{suffix}"
+        )
 
 
 def fetch_with_playwright_content(url, timeout=25000):
@@ -482,15 +510,15 @@ def fetch_with_playwright_content(url, timeout=25000):
     The caller's parser decides what is usable, so this only rejects the
     challenge; the 1.5 s settle keeps their JS-rendered lists on the page.
     """
-    content = _render_page(url, timeout, settle_ms=1500)
-    _reject_block_page(content)
+    content, status, title = _render_page(url, timeout, settle_ms=1500)
+    _reject_block_page(content, status, title)
     return content
 
 
 def fetch_with_playwright_generic(url, timeout=25000, wait_selector=None):
     """Render a page, waiting for wait_selector or for the challenge to clear."""
-    content = _render_page(url, timeout, wait_selector=wait_selector)
-    _reject_block_page(content)
+    content, status, title = _render_page(url, timeout, wait_selector=wait_selector)
+    _reject_block_page(content, status, title)
     return content
 
 
