@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-05 13:53 UTC",
+ "generated": "2026-12-05 14:04 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
-  "pakkahuone": "OK",
   "puistokonsertit": "NO_UPCOMING_EVENTS",
+  "pakkahuone": "OK",
   "keikat_live": "OK",
   "vastavirta": "OK",
   "tampere_filharmonia": "OK",
+  "meteli": "OK",
   "tampere_talo": "OK",
   "tampere_kirjastot": "OK",
-  "meteli": "OK",
   "kohokohdat": "OK"
  },
  "carried_over": {},
@@ -890,15 +890,6 @@
   ],
   [
    "2026-12-19",
-   "18:00",
-   "Rakkaudella – Tampereen konservatorio",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/rakkaudella-tampereen-konservatorio/"
-  ],
-  [
-   "2026-12-19",
    "19:00",
    "Jaakko & Jay (21.00), Afternoon Omens (20.00), Kirjakerho (21.00)",
    "Terassi Pub Yläkerta",
@@ -1664,21 +1655,21 @@
   ],
   [
    "2027-03-06",
-   "15:00",
-   "Puccini: Turandot",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-4/"
-  ],
-  [
-   "2027-03-06",
    "",
    "Mikael Gabriel + support: Mikael Laurent: Loputon yö -albumikiertue",
    "Pakkahuone",
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/mikael-gabriel-support-mikael-laurent-06-03-2027/"
+  ],
+  [
+   "2027-03-09",
+   "17:00",
+   "Puccini: Turandot",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-5/"
   ],
   [
    "2027-03-09",
