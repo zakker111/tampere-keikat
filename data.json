@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-05 11:54 UTC",
- "source_note": "Auto-scraped from 8 sources. Music gigs only — theatre/comedy filtered out.",
+ "generated": "2026-12-05 12:55 UTC",
+ "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
   "puistokonsertit": "NO_UPCOMING_EVENTS",
@@ -8,6 +8,7 @@
   "keikat_live": "OK",
   "vastavirta": "OK",
   "tampere_filharmonia": "OK",
+  "tampere_talo": "OK",
   "tampere_kirjastot": "OK",
   "meteli": "BLOCKED",
   "kohokohdat": "OK"
@@ -49,6 +50,24 @@
    "punk",
    1,
    "https://tapahtumat.tampere.fi/fi-FI/page/6ac616eca2441800072e5bf5"
+  ],
+  [
+   "2026-12-05",
+   "15:00",
+   "Lasten lauantai: Aarne Alligaattori & Viidakkorumpu – Aarnen joulu",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/aarne-alligaattori-viidakkorumpu-aarnen-joulu/"
+  ],
+  [
+   "2026-12-05",
+   "16:00",
+   "Oopperagaala",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/oopperagaala-2-2/"
   ],
   [
    "2026-12-05",
@@ -103,6 +122,15 @@
    "other",
    0,
    "https://keikat.live/keikka/7094-itsenaisyyspaivan-aatto"
+  ],
+  [
+   "2026-12-05",
+   "19:30",
+   "Mika Räinä & Ilari Johansson: Miesflunssa",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/mika-raina-ilari-johansson-miesflunssa/"
   ],
   [
    "2026-12-05",
@@ -223,12 +251,39 @@
   ],
   [
    "2026-12-06",
+   "15:00",
+   "Lasten itsenäisyyspäivän tanssiaiset 2026",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/lasten-itsenaisyyspaivan-tanssiaiset-2026-2/"
+  ],
+  [
+   "2026-12-06",
    "19:00",
    "PADA KULTTUURII! : Are, Mimosa & Pada, Kotidisko Risto & Erkki Käsimerkki, Nuori Ilves, Putkireiska, J Kvalia, Kape, Uto Epilä, Ayno, Lama J, Breiska, Palone, Ben Hillo, Bluna-O, DJ Meskaliini (rap…",
    "Vastavirta-Klubi",
    "electronic",
    1,
    "https://www.vastavirta.net"
+  ],
+  [
+   "2026-12-07",
+   "14:00",
+   "Joulukuun Teetanssit",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/joulukuun-teetanssit/"
+  ],
+  [
+   "2026-12-07",
+   "18:00",
+   "Mika Kares: Jouluiset yhteislaulut",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/mika-kares-jouluiset-yhteislaulut/"
   ],
   [
    "2026-12-08",
@@ -238,6 +293,15 @@
    "other",
    1,
    "https://www.vastavirta.net"
+  ],
+  [
+   "2026-12-09",
+   "18:00",
+   "Sami Hedberg – Lupa Nauraa (K18)",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/sami-hedberg-lupa-nauraa-k18/"
   ],
   [
    "2026-12-09",
@@ -295,21 +359,21 @@
   ],
   [
    "2026-12-11",
-   "11:12",
-   "Waltteri Torikka & Tampere Filharmonia: Joulukonsertti",
+   "18:30",
+   "Uusi SHOW MUST GO ON – Music by Queen",
    "Tampere-talo",
-   "classical",
+   "other",
    0,
-   "https://kohokohdat.fi/tampere/tapahtuma/waltteri-torikka-tampere-filharmonia-joulukonsertti/"
+   "https://www.tampere-talo.fi/tapahtuma/uusi-show-must-go-on-music-by-queen/"
   ],
   [
    "2026-12-11",
    "19:00",
-   "Waltteri Torikka & Tampere Philharmonic: Christmas Concert",
+   "Waltteri Torikka & Tampere Filharmonia: Joulukonsertti",
    "Tampere-talo",
    "classical",
    0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/waltteri-torikka-tampere-philharmonic-christmas-concert/"
+   "https://www.tampere-talo.fi/tapahtuma/waltteri-torikka-tampere-filharmonia-joulukonsertti/"
   ],
   [
    "2026-12-11",
@@ -403,6 +467,15 @@
   ],
   [
    "2026-12-12",
+   "19:30",
+   "ANI: Tuhlaajapoika-konserttisalikiertue",
+   "Tampere-talo",
+   "pop",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/ani-tuhlaajapoika-konserttisalikiertue/"
+  ],
+  [
+   "2026-12-12",
    "20:30",
    "Rock Siltanen Group (22.00), Taikakaulin (21.00)",
    "Vastavirta-Klubi",
@@ -458,11 +531,20 @@
   [
    "2026-12-13",
    "15:00",
-   "Afternoon of Fauns: A Dancing Enchanted Forest",
+   "Faunien iltapäivä: Tanssiva taikametsä",
    "Tampere-talo",
    "classical",
    0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/afternoon-of-fauns-a-dancing-enchanted-forest/"
+   "https://www.tampere-talo.fi/tapahtuma/faunien-iltapaiva-tanssiva-taikametsa/"
+  ],
+  [
+   "2026-12-13",
+   "19:00",
+   "VESALA – Laulumailla-konserttisalikiertue 2026",
+   "Tampere-talo",
+   "pop",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/vesala-laulumailla-konserttisalikiertue-2026/"
   ],
   [
    "2026-12-15",
@@ -472,6 +554,15 @@
    "classical",
    0,
    "https://kohokohdat.fi/tampere/tapahtuma/leavings-orkesteri-solistinaan-timo-rautiainen-varasteleva-joulupukki-joulukonsertti/"
+  ],
+  [
+   "2026-12-15",
+   "19:00",
+   "Leavings-orkesteri solistinaan Timo Rautiainen: Varasteleva joulupukki",
+   "Tampere-talo",
+   "iskelma",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/leavings-orkesteri-solistinaan-timo-rautiainen-varasteleva-joulupukki/"
   ],
   [
    "2026-12-15",
@@ -490,6 +581,24 @@
    "other",
    1,
    "https://www.vastavirta.net"
+  ],
+  [
+   "2026-12-16",
+   "19:00",
+   "Töyssy & Konttinen: Let’s Vits Again",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/toyssy-konttinen-lets-vits-again/"
+  ],
+  [
+   "2026-12-16",
+   "19:00",
+   "Club For Five: Jouluna 2026",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/club-for-five-jouluna-2026/"
   ],
   [
    "2026-12-16",
@@ -520,12 +629,12 @@
   ],
   [
    "2026-12-17",
-   "19:00",
-   "Tampere Philharmonic Orchestra: Santtu-Matias Rouvali & Alena Baeva",
+   "19:30",
+   "Ida Elinan Joulu",
    "Tampere-talo",
-   "classical",
+   "other",
    0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/santtu-matias-rouvali-alena-baeva/"
+   "https://www.tampere-talo.fi/tapahtuma/ida-elinan-joulu/"
   ],
   [
    "2026-12-17",
@@ -544,6 +653,24 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/pojat-vandaalit-vaavi-17-12-2026/"
+  ],
+  [
+   "2026-12-18",
+   "19:00",
+   "Erja Lyytinen & Friends: Blue Christmas 2026",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/erja-lyytinen-friends-blue-christmas-2026/"
+  ],
+  [
+   "2026-12-18",
+   "19:00",
+   "Santtu-Matias Rouvali & Alena Baeva",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/santtu-matias-rouvali-alena-baeva-2/"
   ],
   [
    "2026-12-18",
@@ -589,6 +716,24 @@
    "electronic",
    0,
    "https://tullikamari.fi/tapahtumat/dj-arttu-seppanen-18-12-2026/"
+  ],
+  [
+   "2026-12-19",
+   "15:00",
+   "Jepa Lambert – Soulful Christmas",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/jepa-lambert-soulful-christmas-2/"
+  ],
+  [
+   "2026-12-19",
+   "18:00",
+   "Rakkaudella – Tampereen konservatorio",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/rakkaudella-tampereen-konservatorio/"
   ],
   [
    "2026-12-19",
@@ -645,6 +790,15 @@
    "https://tullikamari.fi/tapahtumat/djt-serial-kitty-riku-19-12-2026/"
   ],
   [
+   "2026-12-20",
+   "19:30",
+   "The Joulukalenteri -juhlanäytös",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/the-joulukalenteri-juhlanaytos-2/"
+  ],
+  [
    "2026-12-21",
    "17:00",
    "Vinyyli-illat",
@@ -652,6 +806,24 @@
    "electronic",
    1,
    "https://tapahtumat.tampere.fi/fi-FI/page/6a74881751d559000726da7f"
+  ],
+  [
+   "2026-12-21",
+   "18:00",
+   "Rajaton Joulu 2026",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/rajaton-joulu-2026/"
+  ],
+  [
+   "2026-12-22",
+   "19:00",
+   "Konstan joulu",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/konstan-joulu/"
   ],
   [
    "2026-12-22",
@@ -736,6 +908,15 @@
   ],
   [
    "2027-01-08",
+   "19:00",
+   "Uudenvuoden Wieniläiskonsertti: Schönnbrunnin Linnanorkesteri",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/uudenvuoden-wienilaiskonsertti-schonnbrunnin-linnanorkesteri/"
+  ],
+  [
+   "2027-01-08",
    "",
    "Fleshgod Apocalypse (ITA), Assemble The Chariots, Whispered, Fear Of Domination, Kneel Before The Death: Talvihelvetti 2027",
    "Pakkahuone",
@@ -746,11 +927,11 @@
   [
    "2027-01-09",
    "15:00",
-   "New Year's Concert: Beethoven 5",
+   "Uudenvuodenkonsertti: Beethoven 5",
    "Tampere-talo",
    "classical",
    0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/new-years-concert-beethoven-5/"
+   "https://www.tampere-talo.fi/tapahtuma/uudenvuodenkonsertti-beethoven-5/"
   ],
   [
    "2027-01-09",
@@ -771,13 +952,31 @@
    "https://tullikamari.fi/tapahtumat/never-obey-again-ita-balance-breach-silence-the-echo-lastout-13-01-2027/"
   ],
   [
-   "2027-01-15",
+   "2027-01-14",
    "19:00",
-   "Tampere Philharmonic Orchestra: Messages Across Worlds",
+   "K-POP FOREVER!",
+   "Tampere-talo",
+   "pop",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/kpop-forever/"
+  ],
+  [
+   "2027-01-15",
+   "14:00",
+   "Sevillasta Cherbourgiin – Angelika Klas, Seppo Hovi ja Hannu Rantanen",
    "Tampere-talo",
    "classical",
    0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/messages-across-worlds/"
+   "https://www.tampere-talo.fi/tapahtuma/sevillasta-cherbourgiin-angelika-klas-seppo-hovi-ja-hannu-rantanen/"
+  ],
+  [
+   "2027-01-15",
+   "19:00",
+   "Viestejä toisista maailmoista",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/viesteja-toisista-maailmoista/"
   ],
   [
    "2027-01-15",
@@ -790,12 +989,57 @@
   ],
   [
    "2027-01-16",
+   "15:00",
+   "Mauri Kunnas: Pieni tunteiden kirja",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/mauri-kunnas-pieni-tunteiden-kirja-3/"
+  ],
+  [
+   "2027-01-16",
+   "18:30",
+   "Maagikot 6 – The Art of Illusion",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/maagikot-6-the-art-of-illusion/"
+  ],
+  [
+   "2027-01-16",
    "",
    "Timo Kotipelto & Robustik: Rock the Acoustic Metal!",
    "Klubi",
    "metal",
    0,
    "https://tullikamari.fi/tapahtumat/timo-kotipelto-robustik-16-01-2027/"
+  ],
+  [
+   "2027-01-17",
+   "15:00",
+   "Magic Symphony",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/magic-symphony/"
+  ],
+  [
+   "2027-01-17",
+   "19:00",
+   "Lords Of The Sound – The Music Of Hans Zimmer",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/lords-of-the-sound-the-music-of-hans-zimmer/"
+  ],
+  [
+   "2027-01-17",
+   "19:00",
+   "Keiski & ENO – Entisten Nuorten konsertti",
+   "Tampere-talo",
+   "iskelma",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/keiski-eno-entisten-nuorten-konsertti/"
   ],
   [
    "2027-01-19",
@@ -805,6 +1049,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/tino-ahlgren-duo-19-01-2027/"
+  ],
+  [
+   "2027-01-21",
+   "19:00",
+   "Arttu Wiskari Suomi Finland PRKL -konserttisalikiertue",
+   "Tampere-talo",
+   "pop",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/arttu-wiskari-suomi-finland-prkl-konserttisalikiertue/"
   ],
   [
    "2027-01-21",
@@ -818,11 +1071,11 @@
   [
    "2027-01-22",
    "19:00",
-   "Blockbuster Movie Hits",
+   "Suuret leffahitit",
    "Tampere-talo",
-   "classical",
+   "other",
    0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/blockbuster-movie-hits/"
+   "https://www.tampere-talo.fi/tapahtuma/suuret-leffahitit/"
   ],
   [
    "2027-01-22",
@@ -841,6 +1094,15 @@
    "electronic",
    0,
    "https://tullikamari.fi/tapahtumat/graveyard-johnnys-uk-dry-tortugas-ger-dead-shout-uk-rockin-paradox-fin-dj-paha-seta-23-01-2027/"
+  ],
+  [
+   "2027-01-24",
+   "19:00",
+   "Pjotr Tšaikovski – Joutsenlampi",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/pjotr-tsaikovski-joutsenlampi/"
   ],
   [
    "2027-01-26",
@@ -862,6 +1124,15 @@
   ],
   [
    "2027-01-28",
+   "19:00",
+   "Tampere Chamber Music: Avajaiskonsertti – Beethovenin sonaatit 1–3",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/tampere-chamber-music-avajaiskonsertti-beethovenin-sonaatit-1-3/"
+  ],
+  [
+   "2027-01-28",
    "",
    "Pekka Laine & The Enchanted, Tinyhawk & Bizzarro",
    "Klubi",
@@ -880,12 +1151,21 @@
   ],
   [
    "2027-01-29",
-   "19:00",
-   "Tampere Philharmonic Orchestra: Sibelius & Elgar",
+   "17:00",
+   "Tampere Chamber Music: Beethovenin sonaatit 4–5",
    "Tampere-talo",
    "classical",
    0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/sibelius-elgar-en/"
+   "https://www.tampere-talo.fi/tapahtuma/tampere-chamber-music-beethovenin-sonaatit-4-ja-5/"
+  ],
+  [
+   "2027-01-29",
+   "19:00",
+   "Sibelius & Elgar",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/sibelius-elgar/"
   ],
   [
    "2027-01-29",
@@ -898,12 +1178,30 @@
   ],
   [
    "2027-01-30",
+   "18:00",
+   "Kiitos Katri Helena -konsertti",
+   "Tampere-talo",
+   "iskelma",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/kiitos-katri-helena-konsertti/"
+  ],
+  [
+   "2027-01-30",
    "",
    "Sara, Ainoa",
    "Pakkahuone",
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/sara-ainoa-30-01-2027/"
+  ],
+  [
+   "2027-02-01",
+   "14:00",
+   "Teetanssit 2027",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/teetanssit-18/"
   ],
   [
    "2027-02-02",
@@ -926,11 +1224,29 @@
   [
    "2027-02-05",
    "19:00",
-   "Tampere Philharmonic Orchestra: Kalevala Reimagined",
+   "Kalevalan uudet kasvot",
    "Tampere-talo",
    "classical",
    0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/kalevala-reimagined/"
+   "https://www.tampere-talo.fi/tapahtuma/kalevalan-uudet-kasvot/"
+  ],
+  [
+   "2027-02-05",
+   "19:00",
+   "Iskelmä Gaala 2027",
+   "Tampere-talo",
+   "iskelma",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/iskelma-gaala-2027/"
+  ],
+  [
+   "2027-02-05",
+   "19:30",
+   "Chris Kläfford: The Kitchen Session Tour",
+   "Tampere-talo",
+   "pop",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/chris-klafford-the-kitchen-session-tour/"
   ],
   [
    "2027-02-05",
@@ -952,12 +1268,30 @@
   ],
   [
    "2027-02-06",
+   "18:30",
+   "Pirkanmaan Saksofonifestivaali: Cannonball Lives!",
+   "Tampere-talo",
+   "jazz",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/pirkanmaan-saksofonifestivaali-cannonball-lives/"
+  ],
+  [
+   "2027-02-06",
    "",
    "Turmion Kätilöt",
    "Pakkahuone",
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/turmion-katilot-06-02-2027/"
+  ],
+  [
+   "2027-02-07",
+   "20:00",
+   "NIGHT OF FAMOUS MUSICALS",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/night-of-famous-musicals/"
   ],
   [
    "2027-02-10",
@@ -971,11 +1305,11 @@
   [
    "2027-02-12",
    "19:00",
-   "Tampere Philharmonic Orchestra: From Bach to Hypermelody",
+   "Bachista hypermelodiaan",
    "Tampere-talo",
    "classical",
    0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/from-bach-to-hypermelody/"
+   "https://www.tampere-talo.fi/tapahtuma/bachista-hypermelodiaan/"
   ],
   [
    "2027-02-12",
@@ -1041,13 +1375,22 @@
    "https://tullikamari.fi/tapahtumat/lytta-tohtori-getto-levynjulkaisukeikka-19-02-2027/"
   ],
   [
+   "2027-02-20",
+   "15:30",
+   "The 69 Eyes – Tour Acustica 2027",
+   "Tampere-talo",
+   "pop",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/the-69-eyes-tour-acustica-2027-2/"
+  ],
+  [
    "2027-02-21",
    "15:00",
-   "Afternoon of Fauns: The Dark Train",
+   "Faunien iltapäivä: The Dark Train",
    "Tampere-talo",
    "classical",
    0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/afternoon-of-fauns-the-dark-train/"
+   "https://www.tampere-talo.fi/tapahtuma/faunien-iltapaiva-the-dark-train/"
   ],
   [
    "2027-02-23",
@@ -1087,6 +1430,15 @@
   ],
   [
    "2027-02-27",
+   "15:00",
+   "Puccini: Turandot",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot/"
+  ],
+  [
+   "2027-02-27",
    "",
    "Mikko Alatalo & Brothers Band / Coitus Int 50 Revival, Alwari Tuohitorvi Revisited, Nolo & Rähjä, Sidi & Hermottomat: Suuri Manserock-spektaakkeli:",
    "Pakkahuone",
@@ -1123,6 +1475,15 @@
   ],
   [
    "2027-03-05",
+   "19:00",
+   "Teleks: Siivet 25-vuotiskiertue",
+   "Tampere-talo",
+   "pop",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/teleks-siivet-25-vuotiskiertue/"
+  ],
+  [
+   "2027-03-05",
    "",
    "Kaunis Kuolematon, The Man Eating Tree",
    "Klubi",
@@ -1138,6 +1499,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/huora-lahiobotox-05-03-2027/"
+  ],
+  [
+   "2027-03-06",
+   "10:00",
+   "Tampere Kuplii 2027",
+   "Tampere-talo",
+   "festival",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/tampere-kuplii-2027-2/"
   ],
   [
    "2027-03-06",
@@ -1168,6 +1538,15 @@
   ],
   [
    "2027-03-16",
+   "19:00",
+   "emma & matilda – Akustinen Konserttisalikiertue 2027",
+   "Tampere-talo",
+   "pop",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/emma-matilda-akustinen-konserttisalikiertue-2027/"
+  ],
+  [
+   "2027-03-16",
    "",
    "Johanna Debreczeni & Pekka Juntunen: Päivähypyt",
    "Pakkahuone",
@@ -1177,12 +1556,39 @@
   ],
   [
    "2027-03-17",
+   "19:00",
+   "Saimaa – Kevät 2027",
+   "Tampere-talo",
+   "pop",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/saimaa-kevat-2027/"
+  ],
+  [
+   "2027-03-17",
    "20:00",
    "Robert Finley (USA)",
    "Klubi",
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/robert-finley-usa-17-03-2027/"
+  ],
+  [
+   "2027-03-18",
+   "18:30",
+   "Ajattomat polut – Eino Leino",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/ajattomat-polut-eino-leino/"
+  ],
+  [
+   "2027-03-18",
+   "19:00",
+   "Elämäni Biisi -konsertti",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/elamani-biisi-konsertti/"
   ],
   [
    "2027-03-18",
@@ -1196,11 +1602,11 @@
   [
    "2027-03-19",
    "19:00",
-   "Musical Theatre Concert: Do It Like Liza",
+   "Musikaalikonsertti: Do It Like Liza",
    "Tampere-talo",
-   "classical",
+   "other",
    0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/musical-theatre-concert-do-it-like-liza/"
+   "https://www.tampere-talo.fi/tapahtuma/musikaalikonsertti-do-it-like-liza/"
   ],
   [
    "2027-03-19",
@@ -1212,13 +1618,31 @@
    "https://tullikamari.fi/tapahtumat/lasten-hautausmaa-19-03-2027/"
   ],
   [
+   "2027-03-20",
+   "14:00",
+   "RAPARPERITAIVAS – Ilta Göstä Sundqvistin kanssa",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/raparperitaivas-ilta-gosta-sundqvistin-kanssa/"
+  ],
+  [
+   "2027-03-20",
+   "19:00",
+   "Black Swan",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/black-swan-joutsenlammen-katketty-tarina/"
+  ],
+  [
    "2027-03-21",
    "15:00",
-   "Afternoon of Fauns: Il tramonto (Sunset)",
+   "Faunien iltapäivä: Il tramonto – Auringonlasku",
    "Tampere-talo",
    "classical",
    0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/afternoon-of-fauns-il-tramonto-sunset/"
+   "https://www.tampere-talo.fi/tapahtuma/faunien-iltapaiva-il-tramonto-auringonlasku/"
   ],
   [
    "2027-03-24",
@@ -1241,11 +1665,29 @@
   [
    "2027-03-25",
    "19:00",
-   "Tampere Philharmonic Orchestra: Celestial Beauty",
+   "Taivaallisen kaunista",
    "Tampere-talo",
    "classical",
    0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/celestial-beauty/"
+   "https://www.tampere-talo.fi/tapahtuma/taivaallisen-kaunista/"
+  ],
+  [
+   "2027-03-26",
+   "19:00",
+   "Haloo Helsinki! – 20-vuotisjuhlakiertue 2027",
+   "Tampere-talo",
+   "pop",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/haloo-helsinki-20-vuotisjuhlakiertue-2027-2/"
+  ],
+  [
+   "2027-03-27",
+   "13:00",
+   "Kate & Pasi: Kulinaarikaaos",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/kate-pasi-kulinaarikaaos/"
   ],
   [
    "2027-03-27",
@@ -1257,6 +1699,24 @@
    "https://tullikamari.fi/tapahtumat/miljoonasade-27-03-2027/"
   ],
   [
+   "2027-03-28",
+   "18:00",
+   "Rakkaudella Rauli",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/rakkaudella-rauli/"
+  ],
+  [
+   "2027-03-29",
+   "20:00",
+   "The Rock Orchestra by Candlelight",
+   "Tampere-talo",
+   "pop",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/the-rock-orchestra-by-candlelight-5/"
+  ],
+  [
    "2027-03-30",
    "",
    "Tenho Keväänranta: Päivähypyt",
@@ -1264,6 +1724,51 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/tenho-kevaanranta-30-03-2027/"
+  ],
+  [
+   "2027-03-31",
+   "18:30",
+   "Puolangan pessimistien Tarpeeton Show",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/puolangan-pessimistien-tarpeeton-show/"
+  ],
+  [
+   "2027-04-01",
+   "19:00",
+   "Yölintu ja RNO – Isoissa Valoissa",
+   "Tampere-talo",
+   "iskelma",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/yolintu-ja-rno-isoissa-valoissa/"
+  ],
+  [
+   "2027-04-03",
+   "19:00",
+   "Niko Kivelä: SANANVAPAUS (K16)",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/niko-kivela-sananvapaus-k16/"
+  ],
+  [
+   "2027-04-03",
+   "19:30",
+   "Antti Paalanen",
+   "Tampere-talo",
+   "pop",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/antti-paalanen/"
+  ],
+  [
+   "2027-04-06",
+   "19:00",
+   "Club For Five ja Ilmavoimien Big Band: Pave!",
+   "Tampere-talo",
+   "pop",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/club-for-five-ja-ilmavoimien-big-band-pave/"
   ],
   [
    "2027-04-06",
@@ -1294,12 +1799,30 @@
   ],
   [
    "2027-04-10",
+   "14:00",
+   "ABBA – Dancing Queen Show",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/abba-dancing-queen-show/"
+  ],
+  [
+   "2027-04-10",
    "",
    "Vesala",
    "Pakkahuone",
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/vesala-10-04-2027/"
+  ],
+  [
+   "2027-04-11",
+   "15:00",
+   "Blind Symphony",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/blind-symphony/"
   ],
   [
    "2027-04-11",
@@ -1311,6 +1834,15 @@
    "https://www.tamperefilharmonia.fi/en/dynamic-event/afternoon-of-fauns-humourist-activist/"
   ],
   [
+   "2027-04-11",
+   "19:00",
+   "Rammstein Symphonic Tribute – Herzfeur",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/rammstein-symphonic-tribute-herzfeur/"
+  ],
+  [
    "2027-04-13",
    "",
    "tba: Päivähypyt",
@@ -1320,13 +1852,58 @@
    "https://tullikamari.fi/tapahtumat/tba-13-04-2027/"
   ],
   [
-   "2027-04-16",
-   "19:00",
-   "Tampere Philharmonic Orchestra: Mozart and the Mermaid",
+   "2027-04-14",
+   "18:00",
+   "Mika Kares: Yhteislauluilta",
    "Tampere-talo",
    "classical",
    0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/mozart-and-the-mermaid/"
+   "https://www.tampere-talo.fi/tapahtuma/mika-kares-yhteislauluilta-3/"
+  ],
+  [
+   "2027-04-14",
+   "19:00",
+   "Timo Kotipelto & Jarkko Ahola – Voices Unleashed",
+   "Tampere-talo",
+   "pop",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/timo-kotipelto-jarkko-ahola-voices-unleashed/"
+  ],
+  [
+   "2027-04-15",
+   "18:00",
+   "Paula Koivuniemi 80 vuotta",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/paula-koivuniemi-80-vuotta/"
+  ],
+  [
+   "2027-04-16",
+   "19:00",
+   "Mozart ja merenneito",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/mozart-ja-merenneito/"
+  ],
+  [
+   "2027-04-17",
+   "11:00",
+   "Lasten Oopperafestivaali 2027",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/lasten-oopperafestivaali-2027/"
+  ],
+  [
+   "2027-04-17",
+   "19:00",
+   "Sgt. Pepper’s 60 Years: The Beatles Tribute",
+   "Tampere-talo",
+   "pop",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/sgt-peppers-60-years-the-beatles-tribute/"
   ],
   [
    "2027-04-17",
@@ -1338,6 +1915,24 @@
    "https://tullikamari.fi/tapahtumat/good-boys-17-04-2027/"
   ],
   [
+   "2027-04-18",
+   "18:00",
+   "Komiat 10 vuotta -konserttikiertue",
+   "Tampere-talo",
+   "iskelma",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/komiat-10-vuotta-konserttikiertue/"
+  ],
+  [
+   "2027-04-19",
+   "20:00",
+   "Suzi Quatro – ROCKIN’ ON!",
+   "Tampere-talo",
+   "pop",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/suzi-quatro-rockin-on/"
+  ],
+  [
    "2027-04-20",
    "",
    "Kyösti Lindeman: Päivähypyt",
@@ -1347,6 +1942,15 @@
    "https://tullikamari.fi/tapahtumat/kyosti-lindeman-20-04-2027/"
   ],
   [
+   "2027-04-21",
+   "19:00",
+   "Storgårds & Avanti! – Weill & Berg",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/storgards-avanti-weill-berg/"
+  ],
+  [
    "2027-04-22",
    "18:00",
    "Tangokuningatar 2026 Raija Mäntyniemi & Tanssinopetus: Tanssit",
@@ -1354,6 +1958,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/tangokuningatar-2026-raija-mantyniemi-22-04-2027/"
+  ],
+  [
+   "2027-04-22",
+   "18:30",
+   "LATTARIFIESTA!",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/lattarifiesta/"
   ],
   [
    "2027-04-22",
@@ -1367,11 +1980,11 @@
   [
    "2027-04-23",
    "19:00",
-   "Tampere Philharmonic Orchestra: Bruckner’s Cathedral",
+   "Soiva katedraali",
    "Tampere-talo",
    "classical",
    0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/bruckners-cathedral/"
+   "https://www.tampere-talo.fi/tapahtuma/soiva-katedraali/"
   ],
   [
    "2027-04-23",
@@ -1381,6 +1994,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/amorphis-borderland-finland-2027-23-04-2027/"
+  ],
+  [
+   "2027-04-24",
+   "19:00",
+   "Maustetytöt: MT Unplugged",
+   "Tampere-talo",
+   "pop",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/maustetytot-mt-unplugged/"
   ],
   [
    "2027-04-24",
@@ -1394,38 +2016,47 @@
   [
    "2027-04-25",
    "15:00",
-   "Afternoon of Fauns: Vibrations!",
+   "Faunien iltapäivä: Värähtelyä!",
    "Tampere-talo",
    "classical",
    0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/afternoon-of-fauns-vibrations/"
+   "https://www.tampere-talo.fi/tapahtuma/faunien-iltapaiva-varahtelya/"
+  ],
+  [
+   "2027-04-27",
+   "20:00",
+   "FROZEN 1 & 2 – MUSIIKKISHOW JÄÄLLÄ",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/frozen-1-2-musiikkishow-jaalla/"
   ],
   [
    "2027-05-01",
    "15:00",
-   "May Day Concert: The Soundtrack of Finnish Cinema",
+   "Vappukonsertti: Myrskyluodolta napapiirille",
    "Tampere-talo",
-   "classical",
+   "other",
    0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/may-day-concert-the-soundtrack-of-finnish-cinema/"
+   "https://www.tampere-talo.fi/tapahtuma/vappukonsertti-myrskyluodolta-napapiirille/"
   ],
   [
    "2027-05-14",
    "19:00",
-   "Tampere Philharmonic Orchestra: From Pastoral to Mandarin",
+   "Pastoraali ja mandariini",
    "Tampere-talo",
    "classical",
    0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/from-pastoral-to-mandarin/"
+   "https://www.tampere-talo.fi/tapahtuma/pastoraali-ja-mandariini/"
   ],
   [
    "2027-05-16",
    "15:00",
-   "Afternoon of Fauns: Familiar Works, Fresh Perspectives",
+   "Faunien iltapäivä: Tutut teokset, uudet ilmeet",
    "Tampere-talo",
    "classical",
    0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/afternoon-of-fauns-familiar-works-fresh-perspectives/"
+   "https://www.tampere-talo.fi/tapahtuma/faunien-iltapaiva-tutut-teokset-uudet-ilmeet/"
   ],
   [
    "2027-05-20",
@@ -1439,11 +2070,20 @@
   [
    "2027-05-21",
    "19:00",
-   "Tampere Philharmonic Orchestra: Between Light and Shadow",
+   "Valon ja varjon tango",
    "Tampere-talo",
    "classical",
    0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/between-light-and-shadow/"
+   "https://www.tampere-talo.fi/tapahtuma/valon-ja-varjon-tango/"
+  ],
+  [
+   "2027-05-22",
+   "19:00",
+   "Semmarit – Dosetit sekasin konserttitaloissa",
+   "Tampere-talo",
+   "pop",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/semmarit-dosetit-sekasin-konserttitaloissa/"
   ],
   [
    "2027-05-22",
@@ -1457,11 +2097,20 @@
   [
    "2027-05-28",
    "19:00",
-   "Tampere Philharmonic Orchestra: Mahler III",
+   "Kauden päätös: Mahler III",
    "Tampere-talo",
    "classical",
    0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/mahler-iii/"
+   "https://www.tampere-talo.fi/tapahtuma/kauden-paatos-mahler-iii/"
+  ],
+  [
+   "2027-05-29",
+   "19:00",
+   "Arppa & Vantaan Viihdeorkesteri Ensemble",
+   "Tampere-talo",
+   "pop",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/arppa-vantaan-viihdeorkesteri-ensemble/"
   ],
   [
    "2027-06-05",
@@ -1471,6 +2120,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/olga-05-06-2027/"
+  ],
+  [
+   "2027-06-12",
+   "19:00",
+   "KANSAS: European Tour 2027",
+   "Tampere-talo",
+   "pop",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/kansas-european-tour-2027/"
   ]
  ]
 }
