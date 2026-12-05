@@ -1,11 +1,12 @@
 {
- "generated": "2026-12-05 11:15 UTC",
- "source_note": "Auto-scraped from 7 sources. Music gigs only — theatre/comedy filtered out.",
+ "generated": "2026-12-05 11:54 UTC",
+ "source_note": "Auto-scraped from 8 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
+  "puistokonsertit": "NO_UPCOMING_EVENTS",
+  "pakkahuone": "OK",
   "keikat_live": "OK",
   "vastavirta": "OK",
-  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "tampere_filharmonia": "OK",
   "tampere_kirjastot": "OK",
   "meteli": "BLOCKED",
@@ -88,6 +89,15 @@
   [
    "2026-12-05",
    "19:00",
+   "Antti Autio: Haahuillen -konserttisalikiertue",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/antti-autio-05-12-2026/"
+  ],
+  [
+   "2026-12-05",
+   "19:00",
    "Itsenäisyyspäivän aatto",
    "Tampereen yliopiston juhlasali",
    "other",
@@ -120,6 +130,15 @@
    "other",
    0,
    "https://keikat.live/keikka/6366-julma-henri-p-o-l-a-r-i-s-live-2026-steen1"
+  ],
+  [
+   "2026-12-05",
+   "20:45",
+   "BÄMÄ & Jumiset Muijat ry",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/bama-levynjulkaisu-jumiset-muijat-ry-05-12-2026/"
   ],
   [
    "2026-12-05",
@@ -187,6 +206,15 @@
   [
    "2026-12-05",
    "",
+   "DJ:t Antti H & Sami: Hang The DJ",
+   "Klubi",
+   "electronic",
+   0,
+   "https://tullikamari.fi/tapahtumat/djt-antti-h-sami-05-12-2026/"
+  ],
+  [
+   "2026-12-05",
+   "",
    "Pianomusiikkia Astorissa",
    "Ravintola Astor",
    "other",
@@ -239,6 +267,24 @@
    "https://www.vastavirta.net"
   ],
   [
+   "2026-12-10",
+   "19:00",
+   "SAMI & JORMA: Keikarit ensimmäinen jäähyväiskiertue",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/sami-jorma-keikarit-ensimmainen-jaahyvaiskiertue-10-12-2026/"
+  ],
+  [
+   "2026-12-10",
+   "19:30",
+   "Liisa Akimof & Yökerho & Amuri",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/liisa-akimof-yokerho-amuri-10-12-2026/"
+  ],
+  [
    "2026-12-11",
    "11:12",
    "ONEVIOLIN -joulukonsertti Tampereella",
@@ -268,6 +314,15 @@
   [
    "2026-12-11",
    "20:00",
+   "ONEVIOLIN -joulukonsertti",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/oneviolin-joulukonsertti-11-12-2026/"
+  ],
+  [
+   "2026-12-11",
+   "20:00",
    "Haexler (ger) (22.50), Suitsuke (22.15), Dehumanisaatio (21.30), Mielivalta (21.00), Älyämpäri (20.30)",
    "Vastavirta-Klubi",
    "other",
@@ -285,12 +340,30 @@
   ],
   [
    "2026-12-11",
+   "20:30",
+   "D1DANI, koira, ROSLUV, nonexx, internet soulja: D1VARI TOUR",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/d1dani-koira-rosluv-nonexx-internet-soulja-11-12-2026/"
+  ],
+  [
+   "2026-12-11",
    "23:00",
    "VASTAVIRTA NIGHTS : DJ MÄNTY, NIKO IKON, SIN-KAL-ZÓN",
    "Vastavirta-Klubi",
    "electronic",
    1,
    "https://www.facebook.com/events/1520898466523488/"
+  ],
+  [
+   "2026-12-11",
+   "",
+   "DJ:t Rony Rex, Rico Tubbs, Cream: Bass Station",
+   "Klubi",
+   "electronic",
+   0,
+   "https://tullikamari.fi/tapahtumat/djt-rony-rex-rico-tubbs-cream-11-12-2026/"
   ],
   [
    "2026-12-12",
@@ -321,6 +394,15 @@
   ],
   [
    "2026-12-12",
+   "19:00",
+   "A.W. Yrjänä",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/a-w-yrjana-12-12-2026/"
+  ],
+  [
+   "2026-12-12",
    "20:30",
    "Rock Siltanen Group (22.00), Taikakaulin (21.00)",
    "Vastavirta-Klubi",
@@ -330,12 +412,30 @@
   ],
   [
    "2026-12-12",
+   "21:00",
+   "Erika Vikman",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/erika-vikman-12-12-2026/"
+  ],
+  [
+   "2026-12-12",
    "23:59",
    "Pikkuäcidjoulut",
    "Vastavirta-Klubi",
    "other",
    1,
    "https://www.vastavirta.net"
+  ],
+  [
+   "2026-12-12",
+   "",
+   "Dj Sara-Maaria: DOG HUSTLERS + Talviklubi",
+   "Klubi",
+   "electronic",
+   0,
+   "https://tullikamari.fi/tapahtumat/dj-sara-maaria-12-12-2026/"
   ],
   [
    "2026-12-13",
@@ -392,6 +492,15 @@
    "https://www.vastavirta.net"
   ],
   [
+   "2026-12-16",
+   "21:00",
+   "Asa: Terveisiä kaaoksesta 20v",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/asa-16-12-2026/"
+  ],
+  [
    "2026-12-17",
    "17:12",
    "Linda Lampenius ja Perttu Kivilaakso joulukonsertissa Tampereella",
@@ -428,6 +537,15 @@
    "https://www.vastavirta.net"
   ],
   [
+   "2026-12-17",
+   "",
+   "Pojat, Vandaalit, Vaavi",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/pojat-vandaalit-vaavi-17-12-2026/"
+  ],
+  [
    "2026-12-18",
    "19:00",
    "Moppi, Topi Korhonen Kerho, Oudot Ajat",
@@ -438,12 +556,39 @@
   ],
   [
    "2026-12-18",
+   "19:45",
+   "Cledos & Dw: Closed Rooms Tour:",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/cledos-with-support-from-dw-18-12-2026/"
+  ],
+  [
+   "2026-12-18",
    "21:00",
    "Sewer Altar, Tunkio, Bolt Cross, Dross",
    "Vastavirta-Klubi",
    "other",
    0,
    "https://www.vastavirta.net"
+  ],
+  [
+   "2026-12-18",
+   "22:00",
+   "Horsepower",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/horsepower-40-vuotisjuhlakeikka-18-12-2026/"
+  ],
+  [
+   "2026-12-18",
+   "",
+   "DJ Arttu Seppänen: Jytää ja iskelmää",
+   "Klubi",
+   "electronic",
+   0,
+   "https://tullikamari.fi/tapahtumat/dj-arttu-seppanen-18-12-2026/"
   ],
   [
    "2026-12-19",
@@ -473,6 +618,33 @@
    "https://kohokohdat.fi/tampere/tapahtuma/raskasta-joulua-tampereella/"
   ],
   [
+   "2026-12-19",
+   "22:00",
+   "Nenerchy",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/nenerchy-19-12-2026/"
+  ],
+  [
+   "2026-12-19",
+   "",
+   "Popeda + DJ Juissi",
+   "Pakkahuone",
+   "electronic",
+   0,
+   "https://tullikamari.fi/tapahtumat/popeda-dj-juissi-19-12-2026/"
+  ],
+  [
+   "2026-12-19",
+   "",
+   "DJ:t Serial Kitty & Riku: Meininkidisko x Club Lame",
+   "Klubi",
+   "electronic",
+   0,
+   "https://tullikamari.fi/tapahtumat/djt-serial-kitty-riku-19-12-2026/"
+  ],
+  [
    "2026-12-21",
    "17:00",
    "Vinyyli-illat",
@@ -489,6 +661,15 @@
    "other",
    0,
    "https://kohokohdat.fi/tampere/tapahtuma/myllareiden-perinteinen-joululounas-joulupoydasta/"
+  ],
+  [
+   "2026-12-26",
+   "",
+   "DJ:t Sara-Maaria & Riku: Tapsan tanssit",
+   "Klubi",
+   "electronic",
+   0,
+   "https://tullikamari.fi/tapahtumat/djt-sara-maaria-riku-26-12-2026/"
   ],
   [
    "2026-12-27",
@@ -536,6 +717,33 @@
    "https://facebook.com/events/s/new-years-invasion-2027-skyjog/1130592909577305/"
   ],
   [
+   "2026-12-31",
+   "",
+   "DJ:t Antti H & Sami: Hang The DJ – New Year Party!",
+   "Klubi",
+   "electronic",
+   0,
+   "https://tullikamari.fi/tapahtumat/djt-antti-h-sami-31-12-2026/"
+  ],
+  [
+   "2027-01-07",
+   "",
+   "The Beat From Palookaville (SWE), Donna and the Dynamiters",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/the-beat-from-palookaville-swe-donna-and-the-dynamiters-07-01-2027/"
+  ],
+  [
+   "2027-01-08",
+   "",
+   "Fleshgod Apocalypse (ITA), Assemble The Chariots, Whispered, Fear Of Domination, Kneel Before The Death: Talvihelvetti 2027",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/fleshgod-apocalypse-ita-assemble-the-chariots-whispered-fear-of-domination-kneel-before-the-death-08-01-2027/"
+  ],
+  [
    "2027-01-09",
    "15:00",
    "New Year's Concert: Beethoven 5",
@@ -543,6 +751,24 @@
    "classical",
    0,
    "https://www.tamperefilharmonia.fi/en/dynamic-event/new-years-concert-beethoven-5/"
+  ],
+  [
+   "2027-01-09",
+   "21:00",
+   "Jukka Nousiainen & Sini Suvanto",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/jukka-nousiainen-sini-suvanto-levynjulkaisukeikka-ville-pirinen-combat-school-09-01-2027/"
+  ],
+  [
+   "2027-01-13",
+   "",
+   "Never Obey Again (ITA), Balance Breach, Silence The Echo, Lastout: Afterlight Modern Metal Evening",
+   "Klubi",
+   "metal",
+   0,
+   "https://tullikamari.fi/tapahtumat/never-obey-again-ita-balance-breach-silence-the-echo-lastout-13-01-2027/"
   ],
   [
    "2027-01-15",
@@ -554,6 +780,42 @@
    "https://www.tamperefilharmonia.fi/en/dynamic-event/messages-across-worlds/"
   ],
   [
+   "2027-01-15",
+   "",
+   "Clash of Dance & Metal: Manse Mayhem:",
+   "Klubi",
+   "metal",
+   0,
+   "https://tullikamari.fi/tapahtumat/clash-of-dance-metal-15-01-2027/"
+  ],
+  [
+   "2027-01-16",
+   "",
+   "Timo Kotipelto & Robustik: Rock the Acoustic Metal!",
+   "Klubi",
+   "metal",
+   0,
+   "https://tullikamari.fi/tapahtumat/timo-kotipelto-robustik-16-01-2027/"
+  ],
+  [
+   "2027-01-19",
+   "",
+   "Tino Ahlgren Duo: Päivähypyt: Kauden avaus",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/tino-ahlgren-duo-19-01-2027/"
+  ],
+  [
+   "2027-01-21",
+   "",
+   "WOLFRAM + support: Pretty",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/wolfram-support-pretty-21-01-2027/"
+  ],
+  [
    "2027-01-22",
    "19:00",
    "Blockbuster Movie Hits",
@@ -561,6 +823,51 @@
    "classical",
    0,
    "https://www.tamperefilharmonia.fi/en/dynamic-event/blockbuster-movie-hits/"
+  ],
+  [
+   "2027-01-22",
+   "",
+   "Krypta, Flippipuisto, Grillijono K.O.",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/krypta-flippipuisto-grillijono-k-o-22-01-2027/"
+  ],
+  [
+   "2027-01-23",
+   "",
+   "Graveyard Johnnys (UK), Dry Tortugas (Ger), Dead Shout (UK), Rockin’ Paradox (Fin) + DJ Paha Setä: Blackbird Stomp",
+   "Klubi",
+   "electronic",
+   0,
+   "https://tullikamari.fi/tapahtumat/graveyard-johnnys-uk-dry-tortugas-ger-dead-shout-uk-rockin-paradox-fin-dj-paha-seta-23-01-2027/"
+  ],
+  [
+   "2027-01-26",
+   "",
+   "Jere Toivonen & Pekka Juntunen: Päivähypyt",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/jere-toivonen-pekka-juntunen-26-01-2027/"
+  ],
+  [
+   "2027-01-28",
+   "18:00",
+   "Antti Ahopelto & Etiketti & Tanssinopetus: Tanssit",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/antti-ahopelto-etiketti-28-01-2027/"
+  ],
+  [
+   "2027-01-28",
+   "",
+   "Pekka Laine & The Enchanted, Tinyhawk & Bizzarro",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/pekka-laine-the-enchanted-tinyhawk-bizzarro-28-01-2027/"
   ],
   [
    "2027-01-29",
@@ -581,6 +888,42 @@
    "https://www.tamperefilharmonia.fi/en/dynamic-event/sibelius-elgar-en/"
   ],
   [
+   "2027-01-29",
+   "",
+   "Block of Flats",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/block-of-flats-29-01-2027/"
+  ],
+  [
+   "2027-01-30",
+   "",
+   "Sara, Ainoa",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/sara-ainoa-30-01-2027/"
+  ],
+  [
+   "2027-02-02",
+   "",
+   "Anu Keronen & Saturnus: Päivähypyt",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/anu-keronen-saturnus-02-02-2027/"
+  ],
+  [
+   "2027-02-04",
+   "",
+   "Waltari",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/waltari-04-02-2027/"
+  ],
+  [
    "2027-02-05",
    "19:00",
    "Tampere Philharmonic Orchestra: Kalevala Reimagined",
@@ -588,6 +931,42 @@
    "classical",
    0,
    "https://www.tamperefilharmonia.fi/en/dynamic-event/kalevala-reimagined/"
+  ],
+  [
+   "2027-02-05",
+   "",
+   "Von Hertzen Brothers, Moon Shot",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/von-hertzen-brothers-moon-shot-05-02-2027/"
+  ],
+  [
+   "2027-02-05",
+   "",
+   "jambo: Yinjambo -albumijulkkarikeikka",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/jambo-05-02-2027/"
+  ],
+  [
+   "2027-02-06",
+   "",
+   "Turmion Kätilöt",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/turmion-katilot-06-02-2027/"
+  ],
+  [
+   "2027-02-10",
+   "20:00",
+   "Trickbag (SWE)",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/trickbag-swe-10-02-2027/"
   ],
   [
    "2027-02-12",
@@ -599,6 +978,15 @@
    "https://www.tamperefilharmonia.fi/en/dynamic-event/from-bach-to-hypermelody/"
   ],
   [
+   "2027-02-12",
+   "",
+   "DJ’s Koolla, Victoria Line & Slaya Bit: [KVÄÄR] 23–04:",
+   "Klubi",
+   "electronic",
+   0,
+   "https://tullikamari.fi/tapahtumat/djs-koolla-victoria-line-slaya-bit-12-02-2027/"
+  ],
+  [
    "2027-02-13",
    "14:00",
    "Tampere Philharmonic Orchestra presents: Jazz Club Vibes",
@@ -606,6 +994,51 @@
    "classical",
    0,
    "https://www.tamperefilharmonia.fi/en/dynamic-event/tampere-philharmonic-orchestra-presents-jazz-club-vibes/"
+  ],
+  [
+   "2027-02-13",
+   "20:00",
+   "Kaseva",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/kaseva-starck-13-02-2027/"
+  ],
+  [
+   "2027-02-16",
+   "",
+   "Esko Koivuluoma Duo: Päivähypyt",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/esko-koivuluoma-duo-16-02-2027/"
+  ],
+  [
+   "2027-02-17",
+   "",
+   "Melrose Avenue (AUS)",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/melrose-avenue-aus-17-02-2027/"
+  ],
+  [
+   "2027-02-18",
+   "",
+   "louna0nline: starseed album tour",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/louna0nline-18-02-2027/"
+  ],
+  [
+   "2027-02-19",
+   "",
+   "Lyttä & Tohtori Getto -levynjulkaisukeikka",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/lytta-tohtori-getto-levynjulkaisukeikka-19-02-2027/"
   ],
   [
    "2027-02-21",
@@ -617,6 +1050,150 @@
    "https://www.tamperefilharmonia.fi/en/dynamic-event/afternoon-of-fauns-the-dark-train/"
   ],
   [
+   "2027-02-23",
+   "19:00",
+   "Tarja: Frisson Live 2027",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/tarja-turunen-support-lily-lowe-nor-symphonity-cze-23-02-2027/"
+  ],
+  [
+   "2027-02-25",
+   "18:00",
+   "Finlanders & Tanssinopetus: Tanssit",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/finlanders-25-02-2027/"
+  ],
+  [
+   "2027-02-25",
+   "",
+   "Dynazty (SWE)",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/dynazty-swe-25-02-2027/"
+  ],
+  [
+   "2027-02-26",
+   "",
+   "Mouhous: ALLES SUPA TOUR",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/mouhous-26-02-2027/"
+  ],
+  [
+   "2027-02-27",
+   "",
+   "Mikko Alatalo & Brothers Band / Coitus Int 50 Revival, Alwari Tuohitorvi Revisited, Nolo & Rähjä, Sidi & Hermottomat: Suuri Manserock-spektaakkeli:",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/mikko-alatalo-brothers-band-coitus-int-50-revival-alwari-tuohitorvi-revisited-nolo-rahja-sidi-hermottomat-27-02-2027/"
+  ],
+  [
+   "2027-03-02",
+   "",
+   "Risto Nevala Duo: Päivähypyt",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/risto-nevala-duo-02-03-2027/"
+  ],
+  [
+   "2027-03-04",
+   "",
+   "Mikkey Dee & Friends",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/mikkey-dee-friends-04-03-2027/"
+  ],
+  [
+   "2027-03-04",
+   "",
+   "keiju, Efka Crush",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/keiju-efka-crush-04-03-2027/"
+  ],
+  [
+   "2027-03-05",
+   "",
+   "Kaunis Kuolematon, The Man Eating Tree",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/kaunis-kuolematon-the-man-eating-tree-05-03-2027/"
+  ],
+  [
+   "2027-03-05",
+   "",
+   "Huora, Lähiöbotox",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/huora-lahiobotox-05-03-2027/"
+  ],
+  [
+   "2027-03-06",
+   "",
+   "Mikael Gabriel + support: Mikael Laurent: Loputon yö -albumikiertue",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/mikael-gabriel-support-mikael-laurent-06-03-2027/"
+  ],
+  [
+   "2027-03-09",
+   "",
+   "Sakke Kotilainen & Focus: Päivähypyt",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/sakke-kotilainen-focus-09-03-2027/"
+  ],
+  [
+   "2027-03-12",
+   "",
+   "KUUMAA",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/kuumaa-12-03-2027/"
+  ],
+  [
+   "2027-03-16",
+   "",
+   "Johanna Debreczeni & Pekka Juntunen: Päivähypyt",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/johanna-debreczeni-pekka-juntunen-16-03-2027/"
+  ],
+  [
+   "2027-03-17",
+   "20:00",
+   "Robert Finley (USA)",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/robert-finley-usa-17-03-2027/"
+  ],
+  [
+   "2027-03-18",
+   "",
+   "The Halo Effect (SWE) + Lacuna Coil (ITA), Omnium Gatherum",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/the-halo-effect-swe-lacuna-coil-ita-omnium-gatherum-18-03-2027/"
+  ],
+  [
    "2027-03-19",
    "19:00",
    "Musical Theatre Concert: Do It Like Liza",
@@ -624,6 +1201,15 @@
    "classical",
    0,
    "https://www.tamperefilharmonia.fi/en/dynamic-event/musical-theatre-concert-do-it-like-liza/"
+  ],
+  [
+   "2027-03-19",
+   "",
+   "Lasten Hautausmaa",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/lasten-hautausmaa-19-03-2027/"
   ],
   [
    "2027-03-21",
@@ -635,6 +1221,24 @@
    "https://www.tamperefilharmonia.fi/en/dynamic-event/afternoon-of-fauns-il-tramonto-sunset/"
   ],
   [
+   "2027-03-24",
+   "",
+   "Sofie Birch (DEN)",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/sofie-birch-den-24-03-2027/"
+  ],
+  [
+   "2027-03-25",
+   "18:00",
+   "Kyösti Mäkimattila & Ajaton Sointu & Tanssinopetus: Tanssit",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/kyosti-makimattila-ajaton-sointu-25-03-2027/"
+  ],
+  [
    "2027-03-25",
    "19:00",
    "Tampere Philharmonic Orchestra: Celestial Beauty",
@@ -642,6 +1246,60 @@
    "classical",
    0,
    "https://www.tamperefilharmonia.fi/en/dynamic-event/celestial-beauty/"
+  ],
+  [
+   "2027-03-27",
+   "21:00",
+   "Miljoonasade",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/miljoonasade-27-03-2027/"
+  ],
+  [
+   "2027-03-30",
+   "",
+   "Tenho Keväänranta: Päivähypyt",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/tenho-kevaanranta-30-03-2027/"
+  ],
+  [
+   "2027-04-06",
+   "",
+   "Helena Lerkkanen & Jani Helenius: Päivähypyt",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/helena-lerkkanen-jani-helenius-06-04-2027/"
+  ],
+  [
+   "2027-04-09",
+   "21:00",
+   "Vesterinen Yhtyeineen: Paluu Pakkahuoneelle",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/vesterinen-yhtyeineen-09-04-2027/"
+  ],
+  [
+   "2027-04-09",
+   "",
+   "Nössö Nova",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/nosso-nova-09-04-2027/"
+  ],
+  [
+   "2027-04-10",
+   "",
+   "Vesala",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/vesala-10-04-2027/"
   ],
   [
    "2027-04-11",
@@ -653,6 +1311,15 @@
    "https://www.tamperefilharmonia.fi/en/dynamic-event/afternoon-of-fauns-humourist-activist/"
   ],
   [
+   "2027-04-13",
+   "",
+   "tba: Päivähypyt",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/tba-13-04-2027/"
+  ],
+  [
    "2027-04-16",
    "19:00",
    "Tampere Philharmonic Orchestra: Mozart and the Mermaid",
@@ -662,6 +1329,42 @@
    "https://www.tamperefilharmonia.fi/en/dynamic-event/mozart-and-the-mermaid/"
   ],
   [
+   "2027-04-17",
+   "",
+   "good boys: VEACE-TOUR",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/good-boys-17-04-2027/"
+  ],
+  [
+   "2027-04-20",
+   "",
+   "Kyösti Lindeman: Päivähypyt",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/kyosti-lindeman-20-04-2027/"
+  ],
+  [
+   "2027-04-22",
+   "18:00",
+   "Tangokuningatar 2026 Raija Mäntyniemi & Tanssinopetus: Tanssit",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/tangokuningatar-2026-raija-mantyniemi-22-04-2027/"
+  ],
+  [
+   "2027-04-22",
+   "",
+   "Litku Klemetti",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/litku-klemetti-22-04-2027/"
+  ],
+  [
    "2027-04-23",
    "19:00",
    "Tampere Philharmonic Orchestra: Bruckner’s Cathedral",
@@ -669,6 +1372,24 @@
    "classical",
    0,
    "https://www.tamperefilharmonia.fi/en/dynamic-event/bruckners-cathedral/"
+  ],
+  [
+   "2027-04-23",
+   "",
+   "AMORPHIS – Borderland Finland 2027",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/amorphis-borderland-finland-2027-23-04-2027/"
+  ],
+  [
+   "2027-04-24",
+   "",
+   "Siamese (DEN): Love Is Dissolution Nordic Tour 2027",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/siamese-den-24-04-2027/"
   ],
   [
    "2027-04-25",
@@ -707,6 +1428,15 @@
    "https://www.tamperefilharmonia.fi/en/dynamic-event/afternoon-of-fauns-familiar-works-fresh-perspectives/"
   ],
   [
+   "2027-05-20",
+   "18:00",
+   "Keiski & ENO & Tanssinopetus: Tanssit",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/keiski-eno-20-05-2027/"
+  ],
+  [
    "2027-05-21",
    "19:00",
    "Tampere Philharmonic Orchestra: Between Light and Shadow",
@@ -716,6 +1446,15 @@
    "https://www.tamperefilharmonia.fi/en/dynamic-event/between-light-and-shadow/"
   ],
   [
+   "2027-05-22",
+   "",
+   "Endstand, Foreseen, Gray State, Kovaa Rasvaa, Ecotage, Plasma, Armoton: Never Fall Into Silence",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/endstand-foreseen-gray-state-kovaa-rasvaa-ecotage-plasma-armoton-22-05-2027/"
+  ],
+  [
    "2027-05-28",
    "19:00",
    "Tampere Philharmonic Orchestra: Mahler III",
@@ -723,6 +1462,15 @@
    "classical",
    0,
    "https://www.tamperefilharmonia.fi/en/dynamic-event/mahler-iii/"
+  ],
+  [
+   "2027-06-05",
+   "",
+   "OLGA: School’s Out",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/olga-05-06-2027/"
   ]
  ]
 }
