@@ -101,6 +101,12 @@
   .status-dot{width:7px; height:7px; border-radius:50%; background:var(--paper-dim); flex:none;}
   .status-pill.live .status-dot{background:var(--olive); box-shadow:0 0 6px var(--olive);}
   .status-pill.stale .status-dot{background:var(--amber); box-shadow:0 0 6px var(--amber);}
+  .stale-note{
+    margin:8px auto 0; max-width:460px;
+    font-family:'IBM Plex Mono',monospace; font-size:11px; line-height:1.5;
+    color:var(--amber);
+  }
+  .stale-note[hidden]{display:none;}
 
   /* ---------- footer ---------- */
   footer{
@@ -332,6 +338,7 @@
   <h1>TAMPERE<br><span>KEIKAT</span></h1>
   <p class="tagline">Every gig from every bar, club and stage in town — <b>on one wall.</b> Filter by genre, or just see what's on tonight.</p>
   <div id="updatedBadge" class="status-pill"><span class="status-dot"></span><span class="status-text">Loading data…</span></div>
+  <div id="staleNote" class="stale-note" hidden></div>
 </header>
 
 <div class="controls">
@@ -817,7 +824,7 @@ const FALLBACK_RAW = [
 
 
 let EVENTS = [];
-let dataMeta = {generated: null, source_note: ""};
+let dataMeta = {generated: null, source_note: "", carriedOver: null};
 
 function toEvents(raw){
   return raw.map((r,i)=>{
@@ -1107,12 +1114,14 @@ async function loadData(){
     EVENTS = toEvents(data.events);
     dataMeta.generated = data.generated;
     dataMeta.source_note = data.source_note;
+    dataMeta.carriedOver = data.carried_over || null;
     console.log('Loaded live data.json (' + EVENTS.length + ' events)');
   } catch(err) {
     // Fallback to bundled data if fetch fails (e.g. local file:// page)
     console.log('Fetch failed, using bundled fallback (' + FALLBACK_RAW.length + ' events):', err.message);
     EVENTS = toEvents(FALLBACK_RAW);
     dataMeta.generated = null;
+    dataMeta.carriedOver = null;
   }
   renderUpdatedBadge();
   renderAll();
@@ -1143,6 +1152,25 @@ function renderUpdatedBadge(){
     el.classList.add('stale');
     dot.textContent = "Showing bundled snapshot \u2014 live data.json unavailable";
   }
+  renderStaleNote();
+}
+
+function renderStaleNote(){
+  // scrape.py names a source in data.carried_over when it had to republish
+  // that source's previous events instead of fetching fresh ones. Say so, so
+  // nobody reads the stale rows as today's listing. Only the named source is
+  // mentioned; the full source_status map stays out of the page.
+  const el = document.getElementById('staleNote');
+  if(!el) return;
+  const copy = dataMeta.carriedOver && dataMeta.carriedOver.meteli;
+  if(copy === undefined || copy === null || !dataMeta.generated){
+    el.hidden = true;
+    el.textContent = "";
+    return;
+  }
+  const when = copy ? " from " + formatGeneratedTimestamp(copy) : "";
+  el.hidden = false;
+  el.textContent = "Meteli couldn't be refreshed \u2014 its gigs are the last good copy" + when + " (not a fresh listing).";
 }
 
 document.addEventListener('DOMContentLoaded', loadData);
