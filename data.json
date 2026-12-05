@@ -1,177 +1,24 @@
 {
- "generated": "2026-12-04 05:51 UTC",
+ "generated": "2026-12-05 11:15 UTC",
  "source_note": "Auto-scraped from 7 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
   "keikat_live": "OK",
-  "puistokonsertit": "NO_EVENTS_OR_PARSE_FAILURE",
   "vastavirta": "OK",
-  "keikat_org": "NO_EVENTS_OR_PARSE_FAILURE",
+  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "tampere_filharmonia": "OK",
   "tampere_kirjastot": "OK",
-  "meteli": "NO_EVENTS_OR_PARSE_FAILURE",
+  "meteli": "BLOCKED",
   "kohokohdat": "OK"
  },
+ "carried_over": {},
  "events": [
-  [
-   "2026-12-04",
-   "04:12",
-   "Eino Järvelin",
-   "Nekala",
-   "rock",
-   0,
-   "https://kohokohdat.fi/tampere/tapahtuma/eino-jarvelin/"
-  ],
-  [
-   "2026-12-04",
-   "12:00",
-   "Kirjastokaraoke",
-   "Tesoman kirjasto, Tesomankatu 4, 33310 Tampere",
-   "pop",
-   1,
-   "https://tapahtumat.tampere.fi/fi-FI/page/6a240d53187d2f000740bb1e"
-  ],
-  [
-   "2026-12-04",
-   "18:30",
-   "Keikka Joulunkello ja Kajahtaneet Klassinen Keikka Joulunkello ja Kajahtaneet",
-   "Uramonkatu",
-   "classical",
-   0,
-   "https://keikat.live/keikka/10129-keikka-joulunkello-ja-kajahtaneet"
-  ],
-  [
-   "2026-12-04",
-   "18:30",
-   "TALVIPUUTARHA : Hulda Huima duo (18,30), Ingrid Yö (19.15), Unta (20.00)",
-   "Terassi Pub Yläkerta",
-   "rock",
-   1,
-   "https://www.facebook.com/events/3015423552151974/"
-  ],
-  [
-   "2026-12-04",
-   "19:00",
-   "Opera Gala",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/opera-gala/"
-  ],
-  [
-   "2026-12-04",
-   "19:00",
-   "Peer Günt 50-vuotisjuhlakeikka Rock Peer Günt 50-vuotisjuhlakeikka Tullikamarin",
-   "Klubi",
-   "rock",
-   0,
-   "https://keikat.live/keikka/2105-peer-gunt-50-vuotisjuhlakeikka"
-  ],
-  [
-   "2026-12-04",
-   "19:00",
-   "Blues Pills & Graveyard Tour 2026 Blues Blues Pills & Graveyard Tour 2026",
-   "Tavara-asema",
-   "jazz",
-   0,
-   "https://keikat.live/keikka/3742-blues-pills-graveyard-tour-2026"
-  ],
-  [
-   "2026-12-04",
-   "19:00",
-   "Olli Siiki - Ei mua varten tarvi keittää -kenraaliharjoitus Olli Siiki - Ei mua varten tarvi keittää -kenraaliharjoitus Viinibaari",
-   "Vinni",
-   "rock",
-   0,
-   "https://keikat.live/keikka/9404-olli-siiki-ei-mua-varten-tarvi-keittaa-kenraaliharjoitus"
-  ],
-  [
-   "2026-12-04",
-   "19:30",
-   "Pikkujoulut Tampere-talossa (K18) Rock Pikkujoulut Tampere-talossa (K18)",
-   "Tampere-talo",
-   "rock",
-   0,
-   "https://keikat.live/keikka/2137-pikkujoulut-tampere-talossa-k18"
-  ],
-  [
-   "2026-12-04",
-   "20:00",
-   "Pihlaja: Koviksen kyyneleet -albumikiertue Pihlaja: Koviksen kyyneleet -albumikiertue G",
-   "Livelab",
-   "rock",
-   0,
-   "https://keikat.live/keikka/7336-pihlaja-koviksen-kyyneleet-albumikiertue"
-  ],
-  [
-   "2026-12-04",
-   "20:00",
-   "Winebistro Live - Blues n Jazz Jazz Winebistro Live - Blues n Jazz Winebistro1910 viiniravintola kaupungin ytimessä - international wine bistro in City Center",
-   "Ilmainen",
-   "jazz",
-   0,
-   "https://keikat.live/keikka/10274-winebistro-live-blues-n-jazz"
-  ],
-  [
-   "2026-12-04",
-   "20:30",
-   "Inariveljet (22.30), Ville Leinonen & Hot Heros (21.00)",
-   "Vastavirta-Klubi",
-   "rock",
-   0,
-   "https://www.vastavirta.net"
-  ],
-  [
-   "2026-12-04",
-   "21:00",
-   "HI/LO goes HI90s #8: Dream Pop, Indietronica & Neo-Psychedelia 1995–1999 Elektro / DJ HI/LO goes HI90s #8: Dream Pop, Indietronica & Neo-Psychedelia 1995–1999 Irish Bar",
-   "O’Connell’s",
-   "pop",
-   0,
-   "https://keikat.live/keikka/6091-hi-lo-goes-hi90s-8-dream-pop-indietronica-neo-psychedelia-1995-1999"
-  ],
-  [
-   "2026-12-04",
-   "21:00",
-   "Tohtori Karma & Komppiratio Klassinen Tohtori Karma & Komppiratio Katubaari",
-   "Axu",
-   "classical",
-   0,
-   "https://keikat.live/keikka/10034-tohtori-karma-komppiratio"
-  ],
-  [
-   "2026-12-04",
-   "21:30",
-   "Granfelt & Nikku Classic Guitar Rock Rock Granfelt & Nikku Classic Guitar Rock",
-   "TTT-klubi",
-   "rock",
-   0,
-   "https://keikat.live/keikka/2079-granfelt-nikku-classic-guitar-rock"
-  ],
-  [
-   "2026-12-04",
-   "23:59",
-   "Kaista Goes Vastavirta",
-   "Vastavirta-Klubi",
-   "rock",
-   1,
-   "https://facebook.com/events/s/kaista-goes-vv/1820633645855934/"
-  ],
-  [
-   "2026-12-04",
-   "",
-   "Puisto by Night: Puisto DJ:t",
-   "Puisto ravintola ja kahvila",
-   "electronic",
-   0,
-   "https://kohokohdat.fi/tampere/tapahtuma/puisto-by-night-puisto-djt-2026-12-04/"
-  ],
   [
    "2026-12-05",
    "05:12",
    "Ilveksen Iloinen Itsenäisyys 2026",
    "Ilves Bar & Night",
-   "rock",
+   "other",
    0,
    "https://kohokohdat.fi/tampere/tapahtuma/ilveksen-iloinen-itsenaisyys-2/"
   ],
@@ -180,7 +27,7 @@
    "05:12",
    "Portion Boys",
    "Nokia Arena",
-   "rock",
+   "other",
    0,
    "https://kohokohdat.fi/tampere/tapahtuma/portion-boys/"
   ],
@@ -188,8 +35,8 @@
    "2026-12-05",
    "05:12",
    "Anis Kiitu",
-   "Nekala",
-   "rock",
+   "Nekalab",
+   "other",
    0,
    "https://kohokohdat.fi/tampere/tapahtuma/anis-kiitu/"
   ],
@@ -197,35 +44,26 @@
    "2026-12-05",
    "14:00",
    "Kirjasto on punk #5: Abduktio ja SSCP",
-   "Pääkirjasto Metso, Pirkankatu 2, 33210 Tampere",
-   "metal",
+   "Pääkirjasto Metso",
+   "punk",
    1,
    "https://tapahtumat.tampere.fi/fi-FI/page/6ac616eca2441800072e5bf5"
   ],
   [
    "2026-12-05",
    "16:00",
-   "Pizza e Birra: Karhunen & Oravuo Pizza e Birra: Karhunen & Oravuo Vuolteenkatu 1",
-   "Ilmainen",
-   "rock",
+   "Pizza e Birra: Karhunen & Oravuo",
+   "Vuolteenkatu 1",
+   "other",
    0,
    "https://keikat.live/keikka/9305-pizza-e-birra-karhunen-oravuo"
   ],
   [
    "2026-12-05",
    "17:30",
-   "Portion Boys Portion Boys Nokia",
-   "Arena",
-   "rock",
-   0,
-   "https://keikat.live/keikka/2093-portion-boys"
-  ],
-  [
-   "2026-12-05",
-   "17:30",
-   "Antti Autio - Haahuillen Antti Autio - Haahuillen Tullikamarin",
-   "Klubi",
-   "rock",
+   "Antti Autio - Haahuillen",
+   "Tullikamarin Klubi",
+   "other",
    0,
    "https://keikat.live/keikka/2109-antti-autio-haahuillen"
   ],
@@ -234,14 +72,14 @@
    "17:30",
    "BACK TO PLAN A : A Solidarity show : Hautaustoimisto (20.30), Loppuromahdus (19.45), ’áháchí (19.00)",
    "Terassi Pub Yläkerta",
-   "rock",
+   "other",
    0,
    "https://www.facebook.com/events/1455435830095940/"
   ],
   [
    "2026-12-05",
    "18:00",
-   "Kartanon komediaklubi! Jazz Kartanon komediaklubi!",
+   "Kartanon komediaklubi!",
    "Hiedanranta",
    "jazz",
    0,
@@ -250,62 +88,71 @@
   [
    "2026-12-05",
    "19:00",
-   "Itsenäisyyspäivän aatto Itsenäisyyspäivän aatto Tampereen yliopiston",
-   "juhlasali",
-   "rock",
+   "Itsenäisyyspäivän aatto",
+   "Tampereen yliopiston juhlasali",
+   "other",
    0,
    "https://keikat.live/keikka/7094-itsenaisyyspaivan-aatto"
   ],
   [
    "2026-12-05",
    "20:00",
-   "Ilveksen iloinen itsenäisyys K-18 Iskelmä Ilveksen iloinen itsenäisyys K-18 Original Sokos Hotel",
-   "Ilves",
-   "folk",
+   "Ilveksen iloinen itsenäisyys K-18",
+   "Original Sokos Hotel Ilves",
+   "iskelma",
    0,
    "https://keikat.live/keikka/2066-ilveksen-iloinen-itsenaisyys-k-18"
   ],
   [
    "2026-12-05",
    "20:00",
-   "BÄMÄ + Jumiset muijat ry BÄMÄ + Jumiset muijat ry Tullikamarin",
-   "Klubi",
-   "rock",
+   "BÄMÄ + Jumiset muijat ry",
+   "Tullikamarin Klubi",
+   "other",
    0,
    "https://keikat.live/keikka/2104-bama-jumiset-muijat-ry"
   ],
   [
    "2026-12-05",
    "20:00",
-   "Julma Henri: P O L A R I S LIVE 2026 + Steen1 Julma Henri: P O L A R I S LIVE 2026 + Steen1 G",
-   "Livelab",
-   "rock",
+   "Julma Henri: P O L A R I S LIVE 2026 + Steen1",
+   "G Livelab",
+   "other",
    0,
    "https://keikat.live/keikka/6366-julma-henri-p-o-l-a-r-i-s-live-2026-steen1"
   ],
   [
    "2026-12-05",
+   "20:45",
+   "BÄMÄ",
+   "Tullikamarin Klubi",
+   "other",
+   0,
+   "https://keikat.live/keikka/9153-bama"
+  ],
+  [
+   "2026-12-05",
    "21:00",
-   "Pambikallio Pambikallio Kulttuuritalo",
-   "Telakka",
-   "rock",
+   "Pambikallio",
+   "Kulttuuritalo Telakka",
+   "other",
    0,
    "https://keikat.live/keikka/6364-pambikallio"
   ],
   [
    "2026-12-05",
    "21:00",
-   "Sidi & Highway 61 Blues Sidi & Highway 61 Katubaari",
-   "Axu",
-   "jazz",
+   "Sidi & Highway 61",
+   "Katubaari Axu",
+   "blues",
    0,
    "https://keikat.live/keikka/10033-sidi-highway-61"
   ],
   [
    "2026-12-05",
    "21:00",
-   "Skeleton Shortage, Miscreantics, Metal Skeleton Shortage, Miscreantics, Kulttuurikeskus",
-   "Maanalainen",
+   "Skeleton Shortage, Miscreantics,",
+   "Kulttuurikeskus Maanalainen",
    "metal",
    0,
    "https://keikat.live/keikka/10397-skeleton-shortage-miscreantics"
@@ -315,16 +162,25 @@
    "21:00",
    "Vacuous (uk) (00.05), Dome Runner (23.10), Throat (22.20), Sisar (21.30)",
    "Vastavirta-Klubi",
-   "rock",
+   "other",
    0,
    "https://www.vastavirta.net"
   ],
   [
    "2026-12-05",
+   "21:30",
+   "Valmistettu Suomessa - Erikoisvalikoima suomalaista musiikkia kaikille, DJ:t Jere Dangerous ja Rufus",
+   "Irish Bar O’Connell’s",
+   "electronic",
+   0,
+   "https://keikat.live/keikka/9645-valmistettu-suomessa-erikoisvalikoima-suomalaista-musiikkia-kaikille-dj-t-jere-dangerous-ja-rufus"
+  ],
+  [
+   "2026-12-05",
    "22:00",
-   "ORION – Homecoming 2026 ORION – Homecoming 2026",
+   "ORION – Homecoming 2026",
    "Tavara-asema",
-   "rock",
+   "other",
    0,
    "https://keikat.live/keikka/2112-orion-homecoming-2026"
   ],
@@ -333,7 +189,7 @@
    "",
    "Pianomusiikkia Astorissa",
    "Ravintola Astor",
-   "rock",
+   "other",
    0,
    "https://kohokohdat.fi/tampere/tapahtuma/pianomusiikkia-astorissa-2026-12-05/"
   ],
@@ -351,7 +207,7 @@
    "20:00",
    "Tietovisa",
    "Terassi Pub Yläkerta",
-   "rock",
+   "other",
    1,
    "https://www.vastavirta.net"
   ],
@@ -360,7 +216,7 @@
    "20:00",
    "MUSAVISA",
    "Terassi Pub Yläkerta",
-   "rock",
+   "other",
    1,
    "https://www.vastavirta.net"
   ],
@@ -369,7 +225,7 @@
    "10:12",
    "Aron -joulukonsertti Elvis-tulkitsijan seurassa",
    "Kangasalan kirkko",
-   "rock",
+   "other",
    0,
    "https://kohokohdat.fi/tampere/tapahtuma/aron-cool-company-joulukonsertti-2/"
   ],
@@ -378,7 +234,7 @@
    "17:00",
    "VOIMAILTA",
    "Vastavirta-Klubi",
-   "rock",
+   "other",
    1,
    "https://www.vastavirta.net"
   ],
@@ -387,7 +243,7 @@
    "11:12",
    "ONEVIOLIN -joulukonsertti Tampereella",
    "Tampereen Tullikamari KEIKAT",
-   "rock",
+   "other",
    0,
    "https://kohokohdat.fi/tampere/tapahtuma/oneviolin-joulukonsertti-tampereella/"
   ],
@@ -414,18 +270,18 @@
    "20:00",
    "Haexler (ger) (22.50), Suitsuke (22.15), Dehumanisaatio (21.30), Mielivalta (21.00), Älyämpäri (20.30)",
    "Vastavirta-Klubi",
-   "rock",
+   "other",
    0,
    "https://www.facebook.com/events/1085542334482215"
   ],
   [
    "2026-12-11",
    "20:00",
-   "Taneli Harma, KoKuFa (Konsta, Kusti & Faarao)",
+   "Taneli Harma, KoKuFa jama",
    "Terassi Pub Yläkerta",
-   "rock",
+   "other",
    1,
-   "https://www.vastavirta.net"
+   "https://facebook.com/events/s/taneli-harma-ja-kokufa-jama-va/4730841507195951/"
   ],
   [
    "2026-12-11",
@@ -440,7 +296,7 @@
    "2026-12-12",
    "11:00",
    "Reissu-Rulla: Palago-duon konsertti ja työpaja",
-   "Tesoman kirjasto, Tesomankatu 4, 33310 Tampere",
+   "Tesoman kirjasto",
    "classical",
    1,
    "https://tapahtumat.tampere.fi/fi-FI/page/6a918e98d1f6e50007be386e"
@@ -450,7 +306,7 @@
    "12:12",
    "Joululaulut Stadionilla",
    "Tammelan Stadion",
-   "rock",
+   "other",
    0,
    "https://kohokohdat.fi/tampere/tapahtuma/joululaulut-stadionilla/"
   ],
@@ -459,7 +315,7 @@
    "18:00",
    "SLUMMIJAZZ : Fredrik Ljungkvist & Jonathan Bäckström & Joonas Leppänen,  KLR, Hot Heros, MPH3",
    "Terassi Pub Yläkerta",
-   "jazz",
+   "other",
    0,
    "https://www.vastavirta.net"
   ],
@@ -477,7 +333,7 @@
    "23:59",
    "Pikkuäcidjoulut",
    "Vastavirta-Klubi",
-   "electronic",
+   "other",
    1,
    "https://www.vastavirta.net"
   ],
@@ -486,7 +342,7 @@
    "13:12",
    "Elvis Christmas -joulukonsertti: Aron",
    "Ylisen Kartano",
-   "rock",
+   "other",
    0,
    "https://kohokohdat.fi/tampere/tapahtuma/elvis-christmas-joulukonsertti-aron-three-decades/"
   ],
@@ -495,7 +351,7 @@
    "14:30",
    "931 ALL AGES MATINEA : Armoton, Vengeful Blood, Rääkkäys, Forced Humility",
    "Vastavirta-Klubi",
-   "rock",
+   "other",
    0,
    "https://www.facebook.com/events/1102799702758369/"
   ],
@@ -522,7 +378,7 @@
    "",
    "Salhojankadun Pubin jamit: House Band ja vierailijat",
    "Salhojankadun Pub",
-   "rock",
+   "electronic",
    0,
    "https://kohokohdat.fi/tampere/tapahtuma/salhojankadun-pubin-jamit-house-band-ja-vierailijat-2026-12-15/"
   ],
@@ -531,7 +387,7 @@
    "18:00",
    "PIKKUJOULUT",
    "Vastavirta-Klubi",
-   "rock",
+   "other",
    1,
    "https://www.vastavirta.net"
   ],
@@ -540,7 +396,7 @@
    "17:12",
    "Linda Lampenius ja Perttu Kivilaakso joulukonsertissa Tampereella",
    "Tampereen tuomiokirkko",
-   "rock",
+   "other",
    0,
    "https://kohokohdat.fi/tampere/tapahtuma/linda-lampenius-ja-perttu-kivilaakso-joulukonsertissa-tampereella/"
   ],
@@ -548,8 +404,8 @@
    "2026-12-17",
    "18:00",
    "Metso LIVE: Rebekka Holi",
-   "Pääkirjasto Metso, Pirkankatu 2, 33210 Tampere",
-   "rock",
+   "Pääkirjasto Metso",
+   "other",
    1,
    "https://tapahtumat.tampere.fi/fi-FI/page/6aaa77403e3e8f000747c048"
   ],
@@ -567,7 +423,7 @@
    "20:00",
    "Kikkerikisat",
    "Terassi Pub Yläkerta",
-   "rock",
+   "other",
    1,
    "https://www.vastavirta.net"
   ],
@@ -576,16 +432,16 @@
    "19:00",
    "Moppi, Topi Korhonen Kerho, Oudot Ajat",
    "Terassi Pub Yläkerta",
-   "rock",
+   "other",
    1,
-   "https://www.vastavirta.net"
+   "https://facebook.com/events/s/oudot-ajat-mopin-uusi-akustine/1599875615505115/"
   ],
   [
    "2026-12-18",
    "21:00",
    "Sewer Altar, Tunkio, Bolt Cross, Dross",
    "Vastavirta-Klubi",
-   "rock",
+   "other",
    0,
    "https://www.vastavirta.net"
   ],
@@ -594,7 +450,7 @@
    "19:00",
    "Jaakko & Jay (21.00), Afternoon Omens (20.00), Kirjakerho (21.00)",
    "Terassi Pub Yläkerta",
-   "rock",
+   "other",
    1,
    "https://www.vastavirta.net"
   ],
@@ -603,7 +459,7 @@
    "19:12",
    "Joululounas Scandic Rosendahl",
    "Ravintola Rosendahl",
-   "rock",
+   "other",
    0,
    "https://kohokohdat.fi/tampere/tapahtuma/joululounas-scandic-rosendahl-2/"
   ],
@@ -612,7 +468,7 @@
    "19:12",
    "Raskasta Joulua 2026 -metallijoulukonsertti Tampereella",
    "Nokia Arena",
-   "metal",
+   "other",
    0,
    "https://kohokohdat.fi/tampere/tapahtuma/raskasta-joulua-tampereella/"
   ],
@@ -620,7 +476,7 @@
    "2026-12-21",
    "17:00",
    "Vinyyli-illat",
-   "Pääkirjasto Metso, Pirkankatu 2, 33210 Tampere",
+   "Pääkirjasto Metso",
    "electronic",
    1,
    "https://tapahtumat.tampere.fi/fi-FI/page/6a74881751d559000726da7f"
@@ -630,7 +486,7 @@
    "22:12",
    "Mylläreiden perinteinen joululounas joulupöydästä",
    "Ravintola Myllärit",
-   "rock",
+   "other",
    0,
    "https://kohokohdat.fi/tampere/tapahtuma/myllareiden-perinteinen-joululounas-joulupoydasta/"
   ],
@@ -639,7 +495,7 @@
    "17:00",
    "Hullu!Klubi : Kuolema-duo, Vision 2000, Tähdet & Don, Sado Mode, Saara Heikkilä & Saki Yokayama",
    "Terassi Pub Yläkerta",
-   "rock",
+   "other",
    1,
    "https://www.vastavirta.net"
   ],
@@ -648,7 +504,7 @@
    "20:00",
    "R4VITY-bingo",
    "Terassi Pub Yläkerta",
-   "rock",
+   "other",
    1,
    "https://www.vastavirta.net"
   ],
@@ -666,7 +522,7 @@
    "",
    "Roamin Street Bandin Gumbo Club Huurteessa",
    "Public House Huurre",
-   "rock",
+   "electronic",
    0,
    "https://kohokohdat.fi/tampere/tapahtuma/roamin-street-bandin-gumbo-club-huurteessa-2-2026-12-30/"
   ],
@@ -675,7 +531,7 @@
    "21:30",
    "Skyjoggers, Pystyyn Kuolleet Hipit, Echolove (ee)",
    "Vastavirta-Klubi",
-   "rock",
+   "other",
    0,
    "https://facebook.com/events/s/new-years-invasion-2027-skyjog/1130592909577305/"
   ],
