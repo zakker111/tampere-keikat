@@ -155,24 +155,79 @@ def _venue_feed_supersedes(events):
         return int(match.group(1)) * 60 + int(match.group(2)) if match else None
 
     feed = {}
+    feed_words = {}
     for event in events:
         if event.get("source") != "tampere_talo":
             continue
+        key = (event.get("date"), normalize_venue(event.get("venue")))
+        feed_words.setdefault(key, set()).update(
+            word for word in re.findall(r"[a-z\u00e4\u00f6\u00e5]{6,}", (event.get("title") or "").casefold())
+        )
         start = minutes(event.get("time"))
         if start is None:
             continue
-        feed.setdefault((event.get("date"), normalize_venue(event.get("venue"))), []).append(start)
+        feed.setdefault(key, []).append(start)
 
     kept = []
     for event in events:
         if event.get("source") != "tampere_talo":
+            key = (event.get("date"), normalize_venue(event.get("venue")))
             start = minutes(event.get("time"))
-            starts = feed.get((event.get("date"), normalize_venue(event.get("venue"))))
-            if start is not None and starts and any(abs(start - s) <= 120 for s in starts):
+            starts = feed.get(key)
+            same_session = start is not None and starts and any(abs(start - s) <= 120 for s in starts)
+            if not same_session:
+                # kohokohdat's clock for these concerts is the date read as a
+                # time ("11.12." -> 11:12), which the two-hour rule can't see.
+                words = {
+                    word for word in re.findall(r"[a-z\u00e4\u00f6\u00e5]{6,}", (event.get("title") or "").casefold())
+                }
+                same_session = bool(words & feed_words.get(key, set()))
+            if same_session:
                 print(
                     f"[venue feed] dropping {event.get('date')} {event.get('time')} "
                     f"{event.get('title')!r} — the venue lists this session itself "
                     f"(url={event.get('url','')})",
+                    file=sys.stderr,
+                )
+                continue
+        kept.append(event)
+    return kept
+
+
+def _drop_meteli_duplicates(events):
+    """Drop a meteli card when another source already lists the same gig.
+
+    meteli is an aggregator of the venues themselves, so its card for a Klubi
+    night ("D1Dani, Koira, Rosluv, Nonexx, Internet Soulja", no start time)
+    repeats what Tullikamari's own feed already publishes with the tour name and
+    the clock. Only the meteli row is dropped, and only when a word of its
+    headline act (the text before the first comma) also appears in another
+    card for the same date and venue, so venues meteli alone covers — Paapan
+    Kapakka, Bar Kotelo, Ihku, Maanalainen — keep their cards.
+    """
+    generic = {
+        "joulukonsertti", "konsertti", "joulu", "keikka", "klubi", "live",
+        "tour", "special", "show", "festival", "festivaali", "ilta",
+    }
+
+    others = {}
+    for event in events:
+        if event.get("source") == "meteli":
+            continue
+        key = (event.get("date"), normalize_venue(event.get("venue")))
+        others.setdefault(key, []).append(event.get("title", "").casefold())
+
+    kept = []
+    for event in events:
+        if event.get("source") == "meteli":
+            act = (event.get("title") or "").split(",")[0].casefold()
+            words = {w for w in re.findall(r"[a-z\u00e4\u00f6\u00e5\d]{5,}", act) if w not in generic}
+            same_session = others.get((event.get("date"), normalize_venue(event.get("venue"))), [])
+            match = next((t for t in same_session if any(w in t for w in words)), None)
+            if words and match is not None:
+                print(
+                    f"[meteli] dropping {event.get('date')} {event.get('title')!r} — "
+                    f"another source already lists this gig: {match!r}",
                     file=sys.stderr,
                 )
                 continue
@@ -275,6 +330,7 @@ def main():
     )
 
     all_events = _venue_feed_supersedes(all_events)
+    all_events = _drop_meteli_duplicates(all_events)
 
     if not all_events:
         print("No events parsed from any source — leaving existing data.json untouched.", file=sys.stderr)
