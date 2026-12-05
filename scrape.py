@@ -95,14 +95,19 @@ def _keep_stale_meteli(source_events, source_status, today, path="data.json"):
     change day to day (21 of 23 were still valid between two consecutive working
     runs). Publishing a wall that is suddenly 20 gigs short is worse than reusing
     the last good copy, as long as the status says that is what happened.
+
+    Returns the `generated` stamp of the data.json they were copied from (an
+    empty string when it had none), or None when nothing was carried over, so
+    the wall can tell readers which snapshot they are looking at.
     """
     if source_events.get("meteli") or source_status.get("meteli") != "BLOCKED":
-        return 0
+        return None
     try:
         with open(path, encoding="utf-8") as fh:
-            previous = json.load(fh).get("events", [])
+            previous_data = json.load(fh)
     except (OSError, ValueError):
-        return 0
+        return None
+    previous = previous_data.get("events", [])
 
     carried = []
     for row in previous:
@@ -122,13 +127,13 @@ def _keep_stale_meteli(source_events, source_status, today, path="data.json"):
         })
 
     if not carried:
-        return 0
+        return None
     source_events["meteli"] = carried
     source_status["meteli"] = "STALE_BLOCKED"
     msg = f"[meteli] BLOCKED — kept the {len(carried)} events from the previous data.json"
     print(msg, file=sys.stderr)
     logger.info(msg)
-    return len(carried)
+    return previous_data.get("generated") or ""
 
 
 def main():
@@ -188,7 +193,10 @@ def main():
             if error:
                 errors.append(error)
 
-    _keep_stale_meteli(source_events, source_status, today)
+    carried_over = {}
+    meteli_copy = _keep_stale_meteli(source_events, source_status, today)
+    if meteli_copy is not None:
+        carried_over["meteli"] = meteli_copy
 
     kohokohdat_events = source_events["kohokohdat"]
     meteli_events = source_events["meteli"]
@@ -262,12 +270,18 @@ def main():
             continue
         filtered.append(e)
 
+    # If every carried-over meteli gig was deduped or filtered away, a note about
+    # the last good copy would point at a listing readers can't actually see.
+    if carried_over and not any("meteli" in (row[6] or "") for row in filtered):
+        carried_over.pop("meteli", None)
+
     counts = {name: len(source_events[name]) for name in jobs}
     output = {
         "generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "source_note": "Auto-scraped from 7 sources. Music gigs only — theatre/comedy filtered out.",
         "errors": errors,
         "source_status": source_status,
+        "carried_over": carried_over,
         "events": filtered,
     }
 
