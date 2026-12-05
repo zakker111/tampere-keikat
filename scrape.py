@@ -22,7 +22,7 @@ import datetime
 import logging
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-from sources.common import merge_events, venue_looks_valid, _print_final_events, log_possible_duplicates, sanitize_events, take_status_reason
+from sources.common import merge_events, normalize_venue, venue_looks_valid, _print_final_events, log_possible_duplicates, sanitize_events, take_status_reason
 from sources.kohokohdat import fetch_month
 from sources.meteli import fetch_meteli
 from sources.puistokonsertit import fetch_puistokonsertit
@@ -30,6 +30,7 @@ from sources.keikat_live import fetch_keikat_live
 from sources.pakkahuone import fetch_pakkahuone
 from sources.tamperefilharmonia import fetch_tampere_filharmonia
 from sources.tampere_kirjastot import fetch_tampere_kirjastot
+from sources.tampere_talo import fetch_tampere_talo
 from sources.vastavirta import fetch_vastavirta
 from utils.dedup import deduplicate_events
 
@@ -137,6 +138,48 @@ def _keep_stale_meteli(source_events, source_status, today, path="data.json"):
     return previous_data.get("generated") or ""
 
 
+def _venue_feed_supersedes(events):
+    """Drop third-party listings of a session the venue's own feed also has.
+
+    Tampere-talo's feed lists every concert in the house under the venue's own
+    Finnish title. tamperefilharmonia and kohokohdat list the same concerts
+    under English ones ("Bachista hypermelodiaan" vs "Tampere Philharmonic
+    Orchestra: From Bach to Hypermelody"), which no title-based dedupe can
+    spot. The building runs up to three halls an evening, so only a
+    third-party row starting within two hours of a same-day feed row counts as
+    the same session: two of the venue's own gigs a few minutes apart
+    (Iskelmä Gaala and Chris Kläfford on the same night) both stay.
+    """
+    def minutes(value):
+        match = re.match(r"^(\d{1,2}):(\d{2})$", value or "")
+        return int(match.group(1)) * 60 + int(match.group(2)) if match else None
+
+    feed = {}
+    for event in events:
+        if event.get("source") != "tampere_talo":
+            continue
+        start = minutes(event.get("time"))
+        if start is None:
+            continue
+        feed.setdefault((event.get("date"), normalize_venue(event.get("venue"))), []).append(start)
+
+    kept = []
+    for event in events:
+        if event.get("source") != "tampere_talo":
+            start = minutes(event.get("time"))
+            starts = feed.get((event.get("date"), normalize_venue(event.get("venue"))))
+            if start is not None and starts and any(abs(start - s) <= 120 for s in starts):
+                print(
+                    f"[venue feed] dropping {event.get('date')} {event.get('time')} "
+                    f"{event.get('title')!r} — the venue lists this session itself "
+                    f"(url={event.get('url','')})",
+                    file=sys.stderr,
+                )
+                continue
+        kept.append(event)
+    return kept
+
+
 def main():
     started_total = time.monotonic()
     today = datetime.date.today()
@@ -150,6 +193,7 @@ def main():
         "pakkahuone": [],
         "tampere_filharmonia": [],
         "tampere_kirjastot": [],
+        "tampere_talo": [],
         "vastavirta": [],
     }
 
@@ -180,6 +224,7 @@ def main():
         "pakkahuone": fetch_pakkahuone,
         "tampere_filharmonia": fetch_tampere_filharmonia,
         "tampere_kirjastot": fetch_tampere_kirjastot,
+        "tampere_talo": fetch_tampere_talo,
         "vastavirta": fetch_vastavirta,
     }
 
@@ -208,15 +253,18 @@ def main():
     pakkahuone_events = source_events["pakkahuone"]
     tampere_filharmonia_events = source_events["tampere_filharmonia"]
     tampere_kirjastot_events = source_events["tampere_kirjastot"]
+    tampere_talo_events = source_events["tampere_talo"]
     vastavirta_events = source_events["vastavirta"]
 
     # First source wins when the same gig appears on multiple sites.
-    # pakkahuone, puistokonsertit and tampere_filharmonia go first: all three
-    # carry the date/time from the publisher's own structured markup or URL
-    # params rather than inferring it from loosely-structured page text, so
-    # they're the most trustworthy signal when a gig also shows up elsewhere.
+    # pakkahuone, tampere_talo, puistokonsertit and tampere_filharmonia go
+    # first: all four carry the date/time from the publisher's own structured
+    # markup or URL params rather than inferring it from loosely-structured
+    # page text, so they're the most trustworthy signal when a gig also shows
+    # up elsewhere.
     all_events = merge_events(
         pakkahuone_events,
+        tampere_talo_events,
         puistokonsertit_events,
         tampere_filharmonia_events,
         tampere_kirjastot_events,
@@ -225,6 +273,8 @@ def main():
         keikat_live_events,
         vastavirta_events,
     )
+
+    all_events = _venue_feed_supersedes(all_events)
 
     if not all_events:
         print("No events parsed from any source — leaving existing data.json untouched.", file=sys.stderr)
@@ -283,7 +333,7 @@ def main():
     counts = {name: len(source_events[name]) for name in jobs}
     output = {
         "generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
-        "source_note": "Auto-scraped from 8 sources. Music gigs only — theatre/comedy filtered out.",
+        "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
         "errors": errors,
         "source_status": source_status,
         "carried_over": carried_over,
