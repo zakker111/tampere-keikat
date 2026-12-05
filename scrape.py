@@ -27,6 +27,7 @@ from sources.kohokohdat import fetch_month
 from sources.meteli import fetch_meteli
 from sources.puistokonsertit import fetch_puistokonsertit
 from sources.keikat_live import fetch_keikat_live
+from sources.pakkahuone import fetch_pakkahuone
 from sources.tamperefilharmonia import fetch_tampere_filharmonia
 from sources.tampere_kirjastot import fetch_tampere_kirjastot
 from sources.vastavirta import fetch_vastavirta
@@ -146,6 +147,7 @@ def main():
         "kohokohdat": [],
         "puistokonsertit": [],
         "keikat_live": [],
+        "pakkahuone": [],
         "tampere_filharmonia": [],
         "tampere_kirjastot": [],
         "vastavirta": [],
@@ -175,6 +177,7 @@ def main():
         "meteli": fetch_meteli,
         "puistokonsertit": fetch_puistokonsertit,
         "keikat_live": fetch_keikat_live,
+        "pakkahuone": fetch_pakkahuone,
         "tampere_filharmonia": fetch_tampere_filharmonia,
         "tampere_kirjastot": fetch_tampere_kirjastot,
         "vastavirta": fetch_vastavirta,
@@ -202,16 +205,18 @@ def main():
     meteli_events = source_events["meteli"]
     puistokonsertit_events = source_events["puistokonsertit"]
     keikat_live_events = source_events["keikat_live"]
+    pakkahuone_events = source_events["pakkahuone"]
     tampere_filharmonia_events = source_events["tampere_filharmonia"]
     tampere_kirjastot_events = source_events["tampere_kirjastot"]
     vastavirta_events = source_events["vastavirta"]
 
     # First source wins when the same gig appears on multiple sites.
-    # puistokonsertit and tampere_filharmonia go first: both have date/time
-    # sourced directly (URL params or a verified, consistent page format)
-    # rather than inferred from loosely-structured page text, so they're
-    # the most trustworthy signal when a gig also shows up elsewhere.
+    # pakkahuone, puistokonsertit and tampere_filharmonia go first: all three
+    # carry the date/time from the publisher's own structured markup or URL
+    # params rather than inferring it from loosely-structured page text, so
+    # they're the most trustworthy signal when a gig also shows up elsewhere.
     all_events = merge_events(
+        pakkahuone_events,
         puistokonsertit_events,
         tampere_filharmonia_events,
         tampere_kirjastot_events,
@@ -278,7 +283,7 @@ def main():
     counts = {name: len(source_events[name]) for name in jobs}
     output = {
         "generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
-        "source_note": "Auto-scraped from 7 sources. Music gigs only — theatre/comedy filtered out.",
+        "source_note": "Auto-scraped from 8 sources. Music gigs only — theatre/comedy filtered out.",
         "errors": errors,
         "source_status": source_status,
         "carried_over": carried_over,
