@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-05 12:55 UTC",
+ "generated": "2026-12-05 13:53 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
-  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "pakkahuone": "OK",
+  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "keikat_live": "OK",
   "vastavirta": "OK",
   "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
   "tampere_kirjastot": "OK",
-  "meteli": "BLOCKED",
+  "meteli": "OK",
   "kohokohdat": "OK"
  },
  "carried_over": {},
@@ -180,15 +180,6 @@
   [
    "2026-12-05",
    "21:00",
-   "Pambikallio",
-   "Kulttuuritalo Telakka",
-   "other",
-   0,
-   "https://keikat.live/keikka/6364-pambikallio"
-  ],
-  [
-   "2026-12-05",
-   "21:00",
    "Sidi & Highway 61",
    "Katubaari Axu",
    "blues",
@@ -243,6 +234,51 @@
   [
    "2026-12-05",
    "",
+   "Bämä",
+   "Klubi",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/bama-2"
+  ],
+  [
+   "2026-12-05",
+   "",
+   "Pambikallio",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/pambikallio-3"
+  ],
+  [
+   "2026-12-05",
+   "",
+   "Sweet Jeena and her Sweethearts",
+   "Paapan Kapakka",
+   "other",
+   1,
+   "https://www.meteli.net/tapahtuma/sweet-jeena-and-her-sweethearts-10"
+  ],
+  [
+   "2026-12-05",
+   "",
+   "Ei Kiinnosta",
+   "Pub Armo",
+   "other",
+   1,
+   "https://www.meteli.net/tapahtuma/ei-kiinnosta"
+  ],
+  [
+   "2026-12-05",
+   "",
+   "Skeleton Shortage, Miscreantics, Sees",
+   "Maanalainen",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/skeleton-shortage-miscreantics-sees"
+  ],
+  [
+   "2026-12-05",
+   "",
    "Pianomusiikkia Astorissa",
    "Ravintola Astor",
    "other",
@@ -266,6 +302,15 @@
    "electronic",
    1,
    "https://www.vastavirta.net"
+  ],
+  [
+   "2026-12-06",
+   "",
+   "Suomi-hitit: Tani Tamminen Big Band",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/tani-tamminen-big-band-goes-finnhits"
   ],
   [
    "2026-12-07",
@@ -349,6 +394,33 @@
    "https://tullikamari.fi/tapahtumat/liisa-akimof-yokerho-amuri-10-12-2026/"
   ],
   [
+   "2026-12-10",
+   "",
+   "Free Carmen, Miles Altimera",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/free-carmen-miles-altimera-2"
+  ],
+  [
+   "2026-12-10",
+   "",
+   "Minun Jouluni: Elias Kaskinen",
+   "Tampereen Tuomiokirkko",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/minun-jouluni-elias-kaskinen-6"
+  ],
+  [
+   "2026-12-10",
+   "",
+   "Bucket, Kotirauha, NPC",
+   "Maanalainen",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/bucket-kotirauha-npc"
+  ],
+  [
    "2026-12-11",
    "11:12",
    "ONEVIOLIN -joulukonsertti Tampereella",
@@ -428,6 +500,51 @@
    "electronic",
    0,
    "https://tullikamari.fi/tapahtumat/djt-rony-rex-rico-tubbs-cream-11-12-2026/"
+  ],
+  [
+   "2026-12-11",
+   "",
+   "Reino Nordin",
+   "Ihku",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/reino-nordin-13"
+  ],
+  [
+   "2026-12-11",
+   "",
+   "Luxury Toys, Jann Wilde & The Neon Comets",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/luxury-toys-jann-wilde-the-neon-comets"
+  ],
+  [
+   "2026-12-11",
+   "",
+   "Are & Kriso",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/are-kriso-4"
+  ],
+  [
+   "2026-12-11",
+   "",
+   "Aavikko – Ydintalvi: Green King, Meteor Vortex, Malamute",
+   "Bar Kotelo",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/aavikko-ydintalvi-green-king-meteor-vortex-malamute"
+  ],
+  [
+   "2026-12-11",
+   "",
+   "Tackle (DNK), Aivolävistys, Teresa Banks, Novembersoundsbetter",
+   "Maanalainen",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/tackle-dnk-aivolavistys-teresa-banks-novembersoundsbetter"
   ],
   [
    "2026-12-12",
@@ -511,6 +628,60 @@
    "https://tullikamari.fi/tapahtumat/dj-sara-maaria-12-12-2026/"
   ],
   [
+   "2026-12-12",
+   "",
+   "Dingo",
+   "Tavara-asema",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/dingo-24"
+  ],
+  [
+   "2026-12-12",
+   "",
+   "Christmas Special: Don Johnson Big Band",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/christmas-special-don-johnson-big-band"
+  ],
+  [
+   "2026-12-12",
+   "",
+   "Yölentoklubi: Jaakko Kulta, Aaro630, Pihalla",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/yolentoklubi-jaakko-kulta-aaro630-pihalla-2"
+  ],
+  [
+   "2026-12-12",
+   "",
+   "Aavikko – Ydintalvi: King Coyote, Monsternaut, Craneium, Orbiter",
+   "Bar Kotelo",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/aavikko-ydintalvi-king-coyote-monsternaut-craneium-orbiter"
+  ],
+  [
+   "2026-12-12",
+   "",
+   "Brittenin A Ceremony Of Carols – Pirkanpoikien Joulu",
+   "Tampereen Tuomiokirkko",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/brittenin-a-ceremony-of-carols-pirkanpoikien-joulu"
+  ],
+  [
+   "2026-12-12",
+   "",
+   "Manaja, Madred, Heezer",
+   "Maanalainen",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/manaja-madred-heezer"
+  ],
+  [
    "2026-12-13",
    "13:12",
    "Elvis Christmas -joulukonsertti: Aron",
@@ -545,15 +716,6 @@
    "pop",
    0,
    "https://www.tampere-talo.fi/tapahtuma/vesala-laulumailla-konserttisalikiertue-2026/"
-  ],
-  [
-   "2026-12-15",
-   "15:12",
-   "Leavings-Orkesteri solistinaan Timo Rautiainen: Varasteleva Joulupukki -joulukonsertti",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://kohokohdat.fi/tampere/tapahtuma/leavings-orkesteri-solistinaan-timo-rautiainen-varasteleva-joulupukki-joulukonsertti/"
   ],
   [
    "2026-12-15",
@@ -629,6 +791,15 @@
   ],
   [
    "2026-12-17",
+   "19:00",
+   "Santtu-Matias Rouvali & Alena Baeva",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/santtu-matias-rouvali-alena-baeva/"
+  ],
+  [
+   "2026-12-17",
    "19:30",
    "Ida Elinan Joulu",
    "Tampere-talo",
@@ -662,15 +833,6 @@
    "other",
    0,
    "https://www.tampere-talo.fi/tapahtuma/erja-lyytinen-friends-blue-christmas-2026/"
-  ],
-  [
-   "2026-12-18",
-   "19:00",
-   "Santtu-Matias Rouvali & Alena Baeva",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/santtu-matias-rouvali-alena-baeva-2/"
   ],
   [
    "2026-12-18",
@@ -1430,15 +1592,6 @@
   ],
   [
    "2027-02-27",
-   "15:00",
-   "Puccini: Turandot",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot/"
-  ],
-  [
-   "2027-02-27",
    "",
    "Mikko Alatalo & Brothers Band / Coitus Int 50 Revival, Alwari Tuohitorvi Revisited, Nolo & Rähjä, Sidi & Hermottomat: Suuri Manserock-spektaakkeli:",
    "Pakkahuone",
@@ -1508,6 +1661,15 @@
    "festival",
    0,
    "https://www.tampere-talo.fi/tapahtuma/tampere-kuplii-2027-2/"
+  ],
+  [
+   "2027-03-06",
+   "15:00",
+   "Puccini: Turandot",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-4/"
   ],
   [
    "2027-03-06",
