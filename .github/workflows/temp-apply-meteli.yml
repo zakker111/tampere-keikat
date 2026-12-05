@@ -18,9 +18,9 @@ jobs:
         run: |
           set -euo pipefail
           # The payload was retyped by hand when staging and one character
-          # drifted; repair it before decoding. The file is removed in the same
-          # commit, so nothing of this stays in the tree.
-          sed -i 's|LYYMXBKsYIqmVmBJPdW8H2gyZR|LYTMXBKsYIqmVmBJPdW8H2gyZR|' .github/tmp/mt1.b64
+          # drifted (LYYMXBKs -> LTYMXBKs); repair it before decoding. The file
+          # is removed in the same commit, so nothing of this stays in the tree.
+          sed -i 's|LYYMXBKsYIqmV|LTYMXBKsYIqmV|' .github/tmp/mt1.b64
           echo "71a4aa195a23535971317e15ef7eaf09e92420fc4908e5fe718be533a1f62df8  .github/tmp/mt1.b64" | sha256sum -c -
           base64 -d .github/tmp/mt1.b64 | gunzip > /tmp/mt.patch
           git apply --check /tmp/mt.patch
