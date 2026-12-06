@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-06 20:27 UTC",
+ "generated": "2026-12-06 22:25 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
   "pakkahuone": "OK",
+  "tampere_filharmonia": "NO_EVENTS_OR_PARSE_FAILURE",
   "puistokonsertit": "NO_UPCOMING_EVENTS",
   "keikat_live": "OK",
   "vastavirta": "OK",
-  "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
   "tampere_kirjastot": "OK",
   "meteli": "OK",
@@ -32,6 +32,15 @@
    "other",
    0,
    "https://www.meteli.net/tapahtuma/tani-tamminen-big-band-goes-finnhits"
+  ],
+  [
+   "2026-12-06",
+   "18:00",
+   "Diandra - Kerran joulukuun aikaan",
+   "Tampereen Tuomiokirkko",
+   "other",
+   0,
+   "https://keikat.live/keikka/11154-diandra-kerran-joulukuun-aikaan"
   ],
   [
    "2026-12-06",
@@ -62,12 +71,12 @@
   ],
   [
    "2026-12-07",
-   "18:00",
-   "Diandra - Kerran joulukuun aikaan",
-   "Tampereen Tuomiokirkko",
+   "20:00",
+   "Flok -Sydäntalvi",
+   "Puuvillatehtaankatu 2",
    "other",
    0,
-   "https://keikat.live/keikka/11154-diandra-kerran-joulukuun-aikaan"
+   "https://keikat.live/keikka/10724-flok-sydantalvi"
   ],
   [
    "2026-12-08",
@@ -179,15 +188,6 @@
   ],
   [
    "2026-12-11",
-   "19:00",
-   "Luxury Toys, Jann Wilde & The Neon Comets",
-   "G Livelab Tampere",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/luxury-toys-jann-wilde-the-neon-comets"
-  ],
-  [
-   "2026-12-11",
    "20:00",
    "ONEVIOLIN -joulukonsertti",
    "Pakkahuone",
@@ -279,6 +279,15 @@
   [
    "2026-12-11",
    "",
+   "Luxury Toys, Jann Wilde & The Neon Comets",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/luxury-toys-jann-wilde-the-neon-comets"
+  ],
+  [
+   "2026-12-11",
+   "",
    "ONEVIOLIN -joulukonsertti Tampereella",
    "Tampereen Tullikamari KEIKAT",
    "other",
@@ -324,15 +333,6 @@
   [
    "2026-12-12",
    "19:00",
-   "Dingo",
-   "Tavara-asema",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/dingo-24"
-  ],
-  [
-   "2026-12-12",
-   "19:00",
    "Brittenin A Ceremony Of Carols – Pirkanpoikien Joulu",
    "Tampereen Tuomiokirkko",
    "other",
@@ -347,15 +347,6 @@
    "pop",
    0,
    "https://www.tampere-talo.fi/tapahtuma/ani-tuhlaajapoika-konserttisalikiertue/"
-  ],
-  [
-   "2026-12-12",
-   "20:00",
-   "Christmas Special: Don Johnson Big Band",
-   "G Livelab Tampere",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/christmas-special-don-johnson-big-band"
   ],
   [
    "2026-12-12",
@@ -421,13 +412,22 @@
    "https://tullikamari.fi/tapahtumat/dj-sara-maaria-12-12-2026/"
   ],
   [
-   "2026-12-13",
-   "14:30",
-   "931 All Ages Matinea: Armoton, Vengeful Blood, Rääkkäys, Forced Humility",
-   "Vastavirta-klubi",
+   "2026-12-12",
+   "",
+   "Dingo",
+   "Tavara-asema",
    "other",
    0,
-   "https://www.meteli.net/tapahtuma/931-all-ages-matinea-armoton-vengeful-blood-raakkays-forced-humility"
+   "https://www.meteli.net/tapahtuma/dingo-24"
+  ],
+  [
+   "2026-12-12",
+   "",
+   "Christmas Special: Don Johnson Big Band",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/christmas-special-don-johnson-big-band"
   ],
   [
    "2026-12-13",
@@ -446,6 +446,15 @@
    "pop",
    0,
    "https://www.tampere-talo.fi/tapahtuma/vesala-laulumailla-konserttisalikiertue-2026/"
+  ],
+  [
+   "2026-12-13",
+   "",
+   "931 All Ages Matinea: Armoton, Vengeful Blood, Rääkkäys, Forced Humility",
+   "Vastavirta-klubi",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/931-all-ages-matinea-armoton-vengeful-blood-raakkays-forced-humility"
   ],
   [
    "2026-12-13",
@@ -476,15 +485,6 @@
   ],
   [
    "2026-12-16",
-   "17:00",
-   "Lauluntekijäyhdistys Kertsi ry:n juhlaklubi: Miljoonasade duo, Nina Kaitaranta, FER",
-   "G Livelab Tampere",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/lauluntekijayhdistys-kertsi-ryn-juhlaklubi-miljoonasade-duo-nina-kaitaranta-fer"
-  ],
-  [
-   "2026-12-16",
    "18:00",
    "PIKKUJOULUT",
    "Vastavirta-Klubi",
@@ -512,7 +512,16 @@
   ],
   [
    "2026-12-16",
-   "19:00",
+   "21:00",
+   "Asa: Terveisiä kaaoksesta 20v",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/asa-16-12-2026/"
+  ],
+  [
+   "2026-12-16",
+   "",
    "Asa",
    "Klubi",
    "other",
@@ -521,12 +530,12 @@
   ],
   [
    "2026-12-16",
-   "21:00",
-   "Asa: Terveisiä kaaoksesta 20v",
-   "Klubi",
+   "",
+   "Lauluntekijäyhdistys Kertsi ry:n juhlaklubi: Miljoonasade duo, Nina Kaitaranta, FER",
+   "G Livelab Tampere",
    "other",
    0,
-   "https://tullikamari.fi/tapahtumat/asa-16-12-2026/"
+   "https://www.meteli.net/tapahtuma/lauluntekijayhdistys-kertsi-ryn-juhlaklubi-miljoonasade-duo-nina-kaitaranta-fer"
   ],
   [
    "2026-12-17",
@@ -539,21 +548,21 @@
   ],
   [
    "2026-12-17",
+   "18:00",
+   "Joulujuhlat: Osmo Ikonen",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/joulujuhlat-osmo-ikonen-2"
+  ],
+  [
+   "2026-12-17",
    "19:00",
    "Santtu-Matias Rouvali & Alena Baeva",
    "Tampere-talo",
    "classical",
    0,
    "https://www.tampere-talo.fi/tapahtuma/santtu-matias-rouvali-alena-baeva/"
-  ],
-  [
-   "2026-12-17",
-   "19:00",
-   "Pekko Käppi & K:H:H:L",
-   "Telakka",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/pekko-kappi-khhl-9"
   ],
   [
    "2026-12-17",
@@ -585,11 +594,11 @@
   [
    "2026-12-17",
    "",
-   "Joulujuhlat: Osmo Ikonen",
-   "G Livelab Tampere",
+   "Pekko Käppi & K:H:H:L",
+   "Telakka",
    "other",
    0,
-   "https://www.meteli.net/tapahtuma/joulujuhlat-osmo-ikonen-2"
+   "https://www.meteli.net/tapahtuma/pekko-kappi-khhl-9"
   ],
   [
    "2026-12-17",
@@ -1079,15 +1088,6 @@
   ],
   [
    "2027-01-29",
-   "09:45",
-   "Open Rehearsal",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tamperefilharmonia.fi/en/tapahtuma/?event-id=6a327689a7cd070007b2df8c&date=29.01.2027&time=09.45+-+13.00"
-  ],
-  [
-   "2027-01-29",
    "17:00",
    "Tampere Chamber Music: Beethovenin sonaatit 4–5",
    "Tampere-talo",
@@ -1256,15 +1256,6 @@
    "electronic",
    0,
    "https://tullikamari.fi/tapahtumat/djs-koolla-victoria-line-slaya-bit-12-02-2027/"
-  ],
-  [
-   "2027-02-13",
-   "14:00",
-   "Tampere Philharmonic Orchestra presents: Jazz Club Vibes",
-   "G Livelab Tampere",
-   "classical",
-   0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/tampere-philharmonic-orchestra-presents-jazz-club-vibes/"
   ],
   [
    "2027-02-13",
@@ -1760,15 +1751,6 @@
    "classical",
    0,
    "https://www.tampere-talo.fi/tapahtuma/blind-symphony/"
-  ],
-  [
-   "2027-04-11",
-   "15:00",
-   "Afternoon of Fauns: Humourist & Activist",
-   "Sara Hildén Art Museum",
-   "classical",
-   0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/afternoon-of-fauns-humourist-activist/"
   ],
   [
    "2027-04-11",
