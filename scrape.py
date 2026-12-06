@@ -176,8 +176,8 @@ def _venue_feed_supersedes(events):
             starts = feed.get(key)
             same_session = start is not None and starts and any(abs(start - s) <= 120 for s in starts)
             if not same_session:
-                # kohokohdat's clock for these concerts is the date read as a
-                # time ("11.12." -> 11:12), which the two-hour rule can't see.
+                # A third-party card with no start time at all ("--:--") is
+                # invisible to the two-hour rule, so match on the title instead.
                 words = {
                     word for word in re.findall(r"[a-z\u00e4\u00f6\u00e5]{6,}", (event.get("title") or "").casefold())
                 }

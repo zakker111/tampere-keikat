@@ -333,18 +333,42 @@ def split_title_venue(rest):
 # separator, day and month in plausible ranges so a real clock written with a
 # dot ("18.30") is not swallowed. Stripped before time parsing because
 # "05.12." also matches a dotted clock pattern and came out as 05:12.
+# "5.12.", "5.12.2026" — the trailing dot is what made this unambiguous, so
+# it was the only shape stripped at first, and kohokohdat's "to 11.12 klo 19.00"
+# (no trailing dot) then parsed as the clock 11:12.
 _DATE_TOKEN_RE = re.compile(
     r"\b(?:0?[1-9]|[12]\d|3[01])\.(?:0?[1-9]|1[0-2])\.(?:\d{4})?(?!\d)"
 )
+# A day.number that ends without a dot: "11.12", "pe 15.12". Same shape as a
+# dotted clock ("klo 18.30"), so a month above 12 — every clock's second half
+# in that case — already keeps those, and a "klo"/"kello" in front of the
+# token marks the remaining ambiguous ones ("klo 9.10") as a clock.
+_BARE_DATE_RE = re.compile(
+    r"\b(?:0?[1-9]|[12]\d|3[01])\.(?:0?[1-9]|1[0-2])(?![\d.])"
+)
+_CLOCK_LEAD_RE = re.compile(r"(?:klo|kello)\s*$", re.IGNORECASE)
+
+
+def _strip_date_tokens(text):
+    """Blank every date in `text` so a dotted clock separator can't eat it."""
+    text = _DATE_TOKEN_RE.sub(" ", text)
+
+    def _bare(match):
+        if _CLOCK_LEAD_RE.search(text[:match.start()]):
+            return match.group(0)
+        return " "
+
+    return _BARE_DATE_RE.sub(_bare, text)
 
 
 def parse_time(text):
     if not text:
         return ""
-    # Dates first: kohokohdat's cards carry the day as "05.12.", and the
-    # dotted clock separator below then read the date as the start time
-    # (2026-12-05 published as "05:12"). A date is never a clock.
-    cleaned = _DATE_TOKEN_RE.sub(" ", text)
+    # Dates first: kohokohdat's cards carry the day as "05.12." or "pe 15.12",
+    # and the dotted clock separator below then read the date as the start time
+    # (2026-12-05 published as "05:12", 2026-12-11 as "11:12"). A date is never
+    # a clock.
+    cleaned = _strip_date_tokens(text)
     m = re.search(r"\b([01]?\d|2[0-3])[:.]([0-5]\d)\b", cleaned)
     if m:
         return f"{int(m.group(1)):02d}:{m.group(2)}"
