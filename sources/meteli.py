@@ -13,10 +13,23 @@ why the plain attempts all fail on CI some days and succeed on others.
 `https://r.jina.ai/` renders the page in a real browser on its own network and
 returns the rendered HTML (`X-Return-Format: html`), which is the same markup
 this parser reads, so a blocked host gets real content instead of nothing. It
-is free without a key at 20 requests/minute and a run needs one. Its fetches of
-`/page/2` come back as the challenge page, so a reader-only run publishes page
-one (~2 weeks of gigs) and the stale-copy carry-over in scrape.py covers the
-rest until a run gets through from a clean IP and reads every page.
+is free without a key at 20 requests/minute and a run needs one.
+
+The reader caches its answers per URL, including the challenge page it may have
+stored for a page before — which is why `/page/2` used to come back as
+`Just a moment...` however often it was retried, so a reader-only run published
+only page one. Sending `Cache-Control: no-cache` bypasses that entry: pages 2
+to 5 then render normally too (checked repeatedly, each page returning 30
+events that the previous page doesn't have). Page 5 is the last one — it has no
+`rel="next"` — and paging stops there, or at the first page the reader can't
+produce, keeping whatever was already parsed.
+
+When the reader refuses the whole site (it eventually challenges every page,
+including page 1, after enough use), `api.microlink.io` renders the same URLs
+from its own addresses and returns the document HTML. Verified on page 2 while
+the reader was challenging page 1: 292 KB, 36 cards, 30 event URLs page 1 does
+not have. Its free tier is 5 URLs/day per IP, so at most
+METELI_MICROLINK_BUDGET pages per run fall back to it.
 
 cloudscraper used to run ahead of both. Every one of its four attempts came
 back 403 "Just a moment...", so it only ever spent ~7 s of backoff per page.
@@ -35,13 +48,15 @@ clock — the start time lives only on the event's own page ("to 10.12.2026
 19:00"). Those pages are challenged from a datacenter address exactly like the
 listing, so they are read through the reader in text mode, one request per
 event, paced to stay under its 20/min limit. A failed lookup leaves the time
-empty rather than guessing, and the number of lookups per run is capped so a
-long month cannot stall the scrape.
+empty rather than guessing, and the number of lookups per run is capped at the
+size of the listing so a longer month cannot stall the scrape.
 """
 import re
 import sys
 import datetime
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
@@ -57,6 +72,12 @@ METELI_BASE = "https://www.meteli.net"
 METELI_TAMPERE_URL = "https://www.meteli.net/kaupunki/tampere"
 # The reader renders the target URL through a real browser elsewhere.
 METELI_READER = "https://r.jina.ai/"
+# Second, independent renderer. The reader's answer is all-or-nothing per URL and
+# it does sometimes refuse the whole site for hours; microlink keeps its own IPs
+# and was still serving page 2 while the reader challenged page 1. Its free tier
+# is 5 URLs per day per address, so it is a rescue, not the main transport.
+METELI_MICROLINK = "https://api.microlink.io/"
+METELI_MICROLINK_BUDGET = 4
 METELI_LINK_RE = re.compile(
     r"^[A-ZÅÄÖ]{2}\s+(\d{1,2})\.(\d{1,2})\.\s*(?:meteli dummy\s*)?(.+)$",
     re.IGNORECASE,
@@ -69,10 +90,31 @@ _EVENT_DATE_LINE_RE = re.compile(
     r"\b(?:ma|ti|ke|to|pe|la|su)\s+(\d{1,2})\.(\d{1,2})\.(20\d{2})",
     re.IGNORECASE,
 )
-# One request per event page; the reader allows 20/min without a key, so the
-# lookups are paced and capped per run.
-METELI_DETAIL_PAUSE = 2.5
-METELI_DETAIL_LOOKUPS = 40
+# One request per event page, and the reader allows 20 requests per 60 s
+# without a key, so the lookups share a single rate limit: a few in flight at
+# once, but never more than one start every METELI_DETAIL_GAP seconds
+# (~19/min). That keeps a ~190-event listing at about 10 minutes instead of
+# the ~28 a strictly sequential pass took at ~8 s of render latency each.
+METELI_DETAIL_GAP = 3.1
+METELI_DETAIL_WORKERS = 5
+# The whole Tampere listing is ~190 events over 5 pages; this covers it.
+METELI_DETAIL_LOOKUPS = 200
+
+_pace_lock = threading.Lock()
+_next_slot = 0.0
+_microlink_used = 0
+_microlink_lock = threading.Lock()
+
+
+def _pace():
+    """Block until this lookup may start without exceeding the reader's limit."""
+    global _next_slot
+    with _pace_lock:
+        now = time.monotonic()
+        if _next_slot > now:
+            time.sleep(_next_slot - now)
+            now = time.monotonic()
+        _next_slot = now + METELI_DETAIL_GAP
 
 
 def _resolve_date(day, month, year_hint, today):
@@ -210,14 +252,61 @@ def _fetch_via_reader(url):
     `X-Return-Format: html` makes the reader hand back the rendered document
     instead of markdown, so the same parser reads it.
     """
+    # A challenge is a normal, transient answer from the reader (it happens even
+    # on pages that render fine a moment later), and it comes back as a 200, so
+    # fetching alone doesn't retry it — this does.
+    for attempt in range(3):
+        resp = fetch_with_retries(
+            "GET", f"{METELI_READER}{url}",
+            headers={
+                "X-Return-Format": "html", "Accept": "text/html",
+                # The reader caches a poisoned (challenge) answer per URL; this
+                # asks it to render the page again instead of replaying that.
+                "Cache-Control": "no-cache",
+                "User-Agent": HEADERS["User-Agent"],
+            },
+            timeout=60, retries=1, backoff=2,
+        )
+        html = resp.text
+        if not _looks_like_block_page(html, getattr(resp, "status_code", None)):
+            return html
+        if attempt < 2:
+            time.sleep(5 * (attempt + 1))
+    raise RuntimeError("reader returned a challenge page")
+
+
+def _fetch_via_microlink(url):
+    """Render a blocked page through microlink and return its HTML.
+
+    `data.html.selector=html` puts the whole document in `data.html`, so the same
+    parser reads it. The free tier answers 429 with code ERATE once its daily
+    allowance is gone, which is reported like any other blocked transport.
+    """
+    global _microlink_used
+    with _microlink_lock:
+        if _microlink_used >= METELI_MICROLINK_BUDGET:
+            raise RuntimeError("microlink allowance for this run is used up")
+        _microlink_used += 1
+
     resp = fetch_with_retries(
-        "GET", f"{METELI_READER}{url}",
-        headers={"X-Return-Format": "html", "Accept": "text/html", "User-Agent": HEADERS["User-Agent"]},
-        timeout=60, retries=2, backoff=2,
+        "GET", METELI_MICROLINK,
+        params={"url": url, "meta": "false", "data.html.selector": "html"},
+        headers={"Accept": "application/json", "User-Agent": HEADERS["User-Agent"]},
+        timeout=90, retries=1, backoff=2,
     )
-    html = resp.text
-    if _looks_like_block_page(html, getattr(resp, "status_code", None)):
-        raise RuntimeError("reader returned a challenge page")
+    try:
+        payload = resp.json()
+    except ValueError:
+        raise RuntimeError("microlink did not return JSON")
+    if payload.get("status") != "success":
+        raise RuntimeError(
+            f"microlink {payload.get('code', '?')}: {str(payload.get('message', ''))[:100]}"
+        )
+    html = (payload.get("data") or {}).get("html") or ""
+    if isinstance(html, list):
+        html = "".join(html)
+    if not html or _looks_like_block_page(html, None):
+        raise RuntimeError("microlink returned a challenge page")
     return html
 
 
@@ -229,6 +318,7 @@ def _fetch_event_time(url, date_str):
     """
     if not date_str:
         return ""
+    _pace()
     try:
         resp = fetch_with_retries(
             "GET", f"{METELI_READER}{url}",
@@ -271,6 +361,13 @@ def _fetch_meteli_page(url):
     except Exception as exc:
         log_http_error(f"meteli reader {url}", exc)
 
+    try:
+        html = _fetch_via_microlink(url)
+        print(f"[meteli] microlink returned {len(html)} bytes of rendered HTML for {url}", file=sys.stderr)
+        return html
+    except Exception as exc:
+        log_http_error(f"meteli microlink {url}", exc)
+
     if PLAYWRIGHT_AVAILABLE:
         html = fetch_with_playwright_retries(url)
         if not _looks_like_block_page(html):
@@ -284,8 +381,6 @@ def fetch_meteli():
     blocked = False
     seen_page_signatures = set()
     page_num = 1
-    lookups = 0
-    timed = 0
 
     while True:
         url = METELI_TAMPERE_URL if page_num == 1 else f"{METELI_TAMPERE_URL}/page/{page_num}"
@@ -309,25 +404,44 @@ def fetch_meteli():
         if page_signature:
             seen_page_signatures.add(page_signature)
 
-        for ev in page_events:
-            if lookups >= METELI_DETAIL_LOOKUPS:
-                break
-            if ev.get("time"):
-                continue
-            ev["time"] = _fetch_event_time(ev.get("url", ""), ev.get("date", ""))
-            lookups += 1
-            if ev["time"]:
-                timed += 1
-            time.sleep(METELI_DETAIL_PAUSE)
-
         _print_event_lines(f"meteli page {page_num}", page_events)
         events.extend(page_events)
         if not page_events:
+            break
+        # The listing's own <link rel="next"> says whether another page exists;
+        # without it the next request would only fetch a 404 (which Cloudflare
+        # answers with the challenge page, looking like a block).
+        if '<link rel="next"' not in html:
+            print(f"[meteli page {page_num}] last page of the listing", file=sys.stderr)
             break
 
         page_num += 1
         time.sleep(1)
 
+    # Start times last, after every listing page is in hand: a burst of event-
+    # page renders makes meteli's challenge answer the *next* listing request,
+    # which would cut pagination short.
+    pending = [ev for ev in events if not ev.get("time")]
+    pending = pending[:METELI_DETAIL_LOOKUPS]
+    lookups = 0
+    timed = 0
+    # In batches, so a reader that has stopped answering costs a batch rather
+    # than the whole listing: ten failures in a row means it isn't coming back
+    # this run, and the remaining rows keep an empty time.
+    for start in range(0, len(pending), 10):
+        batch = pending[start: start + 10]
+        with ThreadPoolExecutor(max_workers=METELI_DETAIL_WORKERS) as pool:
+            times = list(pool.map(
+                lambda ev: _fetch_event_time(ev.get("url", ""), ev.get("date", "")),
+                batch,
+            ))
+        for ev, time_str in zip(batch, times):
+            ev["time"] = time_str
+        lookups += len(batch)
+        timed += sum(1 for time_str in times if time_str)
+        if not any(times):
+            print("[meteli] start-time lookups stopped early — the reader blocked them", file=sys.stderr)
+            break
     if lookups:
         print(f"[meteli] start times read for {timed} of {lookups} event page(s)", file=sys.stderr)
 
