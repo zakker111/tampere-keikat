@@ -1,0 +1,32 @@
+name: temp-apply-date-parse
+
+on:
+  push:
+    branches: [fix/kohokohdat-date-as-time]
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: fix/kohokohdat-date-as-time
+      - name: Assemble, verify and apply the patch
+        run: |
+          set -euo pipefail
+          wc -c .github/tmp/dates.b64
+          base64 -d .github/tmp/dates.b64 | gunzip > /tmp/dates.patch
+          echo "7b7255b3a56afa1bf63bc30c0012dc4aa0dee7a0507a88b23d187c6a1850e32b  /tmp/dates.patch" | sha256sum -c -
+          git apply --check /tmp/dates.patch
+          git apply /tmp/dates.patch
+          test "$(git hash-object sources/common.py)" = "cd13c4a571902a0bef569b8a9bd44fbe09c8a07b"
+          test "$(git hash-object scrape.py)" = "3a0d6864da3732be40fee2a467ede2e29d78b48e"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm -qf .github/tmp/dates.b64 .github/workflows/temp-apply-date-parse.yml
+          git add -A
+          git commit -m "Stop reading a dotted date as a start time"
+          git push origin HEAD:fix/kohokohdat-date-as-time
