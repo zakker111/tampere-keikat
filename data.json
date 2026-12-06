@@ -1,21 +1,19 @@
 {
- "generated": "2026-12-06 19:35 UTC",
+ "generated": "2026-12-06 20:27 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
-  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "pakkahuone": "OK",
+  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "keikat_live": "OK",
   "vastavirta": "OK",
   "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
   "tampere_kirjastot": "OK",
-  "meteli": "STALE_BLOCKED",
+  "meteli": "OK",
   "kohokohdat": "OK"
  },
- "carried_over": {
-  "meteli": "2026-12-06 14:16 UTC"
- },
+ "carried_over": {},
  "events": [
   [
    "2026-12-06",
@@ -28,21 +26,21 @@
   ],
   [
    "2026-12-06",
+   "17:00",
+   "Suomi-hitit: Tani Tamminen Big Band",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/tani-tamminen-big-band-goes-finnhits"
+  ],
+  [
+   "2026-12-06",
    "19:00",
    "PADA KULTTUURII! : Are, Mimosa & Pada, Kotidisko Risto & Erkki Käsimerkki, Nuori Ilves, Putkireiska, J Kvalia, Kape, Uto Epilä, Ayno, Lama J, Breiska, Palone, Ben Hillo, Bluna-O, DJ Meskaliini (rap…",
    "Vastavirta-Klubi",
    "electronic",
    1,
    "https://www.vastavirta.net"
-  ],
-  [
-   "2026-12-06",
-   "",
-   "Suomi-hitit: Tani Tamminen Big Band",
-   "Telakka",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/tani-tamminen-big-band-goes-finnhits"
   ],
   [
    "2026-12-07",
@@ -109,6 +107,15 @@
   ],
   [
    "2026-12-10",
+   "18:00",
+   "Free Carmen, Miles Altimera",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/free-carmen-miles-altimera-2"
+  ],
+  [
+   "2026-12-10",
    "19:00",
    "SAMI & JORMA: Keikarit ensimmäinen jäähyväiskiertue",
    "Pakkahuone",
@@ -118,25 +125,7 @@
   ],
   [
    "2026-12-10",
-   "19:30",
-   "Liisa Akimof & Yökerho & Amuri",
-   "Klubi",
-   "other",
-   0,
-   "https://tullikamari.fi/tapahtumat/liisa-akimof-yokerho-amuri-10-12-2026/"
-  ],
-  [
-   "2026-12-10",
-   "",
-   "Free Carmen, Miles Altimera",
-   "G Livelab Tampere",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/free-carmen-miles-altimera-2"
-  ],
-  [
-   "2026-12-10",
-   "",
+   "19:00",
    "Minun Jouluni: Elias Kaskinen",
    "Tampereen Tuomiokirkko",
    "other",
@@ -145,12 +134,21 @@
   ],
   [
    "2026-12-10",
-   "",
+   "19:00",
    "Bucket, Kotirauha, NPC",
    "Maanalainen",
    "other",
    0,
    "https://www.meteli.net/tapahtuma/bucket-kotirauha-npc"
+  ],
+  [
+   "2026-12-10",
+   "19:30",
+   "Liisa Akimof & Yökerho & Amuri",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/liisa-akimof-yokerho-amuri-10-12-2026/"
   ],
   [
    "2026-12-10",
@@ -181,12 +179,30 @@
   ],
   [
    "2026-12-11",
+   "19:00",
+   "Luxury Toys, Jann Wilde & The Neon Comets",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/luxury-toys-jann-wilde-the-neon-comets"
+  ],
+  [
+   "2026-12-11",
    "20:00",
    "ONEVIOLIN -joulukonsertti",
    "Pakkahuone",
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/oneviolin-joulukonsertti-11-12-2026/"
+  ],
+  [
+   "2026-12-11",
+   "20:00",
+   "Aavikko – Ydintalvi: Green King, Meteor Vortex, Malamute",
+   "Bar Kotelo",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/aavikko-ydintalvi-green-king-meteor-vortex-malamute"
   ],
   [
    "2026-12-11",
@@ -217,6 +233,33 @@
   ],
   [
    "2026-12-11",
+   "20:30",
+   "Tackle (DNK), Aivolävistys, Teresa Banks, Novembersoundsbetter",
+   "Maanalainen",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/tackle-dnk-aivolavistys-teresa-banks-novembersoundsbetter"
+  ],
+  [
+   "2026-12-11",
+   "21:00",
+   "Are & Kriso",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/are-kriso-4"
+  ],
+  [
+   "2026-12-11",
+   "22:30",
+   "Reino Nordin",
+   "Ihku",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/reino-nordin-13"
+  ],
+  [
+   "2026-12-11",
    "23:00",
    "VASTAVIRTA NIGHTS : DJ MÄNTY, NIKO IKON, SIN-KAL-ZÓN",
    "Vastavirta-Klubi",
@@ -232,51 +275,6 @@
    "electronic",
    0,
    "https://tullikamari.fi/tapahtumat/djt-rony-rex-rico-tubbs-cream-11-12-2026/"
-  ],
-  [
-   "2026-12-11",
-   "",
-   "Reino Nordin",
-   "Ihku",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/reino-nordin-13"
-  ],
-  [
-   "2026-12-11",
-   "",
-   "Luxury Toys, Jann Wilde & The Neon Comets",
-   "G Livelab Tampere",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/luxury-toys-jann-wilde-the-neon-comets"
-  ],
-  [
-   "2026-12-11",
-   "",
-   "Are & Kriso",
-   "Telakka",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/are-kriso-4"
-  ],
-  [
-   "2026-12-11",
-   "",
-   "Aavikko – Ydintalvi: Green King, Meteor Vortex, Malamute",
-   "Bar Kotelo",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/aavikko-ydintalvi-green-king-meteor-vortex-malamute"
-  ],
-  [
-   "2026-12-11",
-   "",
-   "Tackle (DNK), Aivolävistys, Teresa Banks, Novembersoundsbetter",
-   "Maanalainen",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/tackle-dnk-aivolavistys-teresa-banks-novembersoundsbetter"
   ],
   [
    "2026-12-11",
@@ -325,12 +323,57 @@
   ],
   [
    "2026-12-12",
+   "19:00",
+   "Dingo",
+   "Tavara-asema",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/dingo-24"
+  ],
+  [
+   "2026-12-12",
+   "19:00",
+   "Brittenin A Ceremony Of Carols – Pirkanpoikien Joulu",
+   "Tampereen Tuomiokirkko",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/brittenin-a-ceremony-of-carols-pirkanpoikien-joulu"
+  ],
+  [
+   "2026-12-12",
    "19:30",
    "ANI: Tuhlaajapoika-konserttisalikiertue",
    "Tampere-talo",
    "pop",
    0,
    "https://www.tampere-talo.fi/tapahtuma/ani-tuhlaajapoika-konserttisalikiertue/"
+  ],
+  [
+   "2026-12-12",
+   "20:00",
+   "Christmas Special: Don Johnson Big Band",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/christmas-special-don-johnson-big-band"
+  ],
+  [
+   "2026-12-12",
+   "20:00",
+   "Yölentoklubi: Jaakko Kulta, Aaro630, Pihalla",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/yolentoklubi-jaakko-kulta-aaro630-pihalla-2"
+  ],
+  [
+   "2026-12-12",
+   "20:00",
+   "Aavikko – Ydintalvi: King Coyote, Monsternaut, Craneium, Orbiter",
+   "Bar Kotelo",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/aavikko-ydintalvi-king-coyote-monsternaut-craneium-orbiter"
   ],
   [
    "2026-12-12",
@@ -352,6 +395,15 @@
   ],
   [
    "2026-12-12",
+   "21:00",
+   "Manaja, Madred, Heezer",
+   "Maanalainen",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/manaja-madred-heezer"
+  ],
+  [
+   "2026-12-12",
    "23:59",
    "Pikkuäcidjoulut",
    "Vastavirta-Klubi",
@@ -369,67 +421,13 @@
    "https://tullikamari.fi/tapahtumat/dj-sara-maaria-12-12-2026/"
   ],
   [
-   "2026-12-12",
-   "",
-   "Dingo",
-   "Tavara-asema",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/dingo-24"
-  ],
-  [
-   "2026-12-12",
-   "",
-   "Christmas Special: Don Johnson Big Band",
-   "G Livelab Tampere",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/christmas-special-don-johnson-big-band"
-  ],
-  [
-   "2026-12-12",
-   "",
-   "Yölentoklubi: Jaakko Kulta, Aaro630, Pihalla",
-   "Telakka",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/yolentoklubi-jaakko-kulta-aaro630-pihalla-2"
-  ],
-  [
-   "2026-12-12",
-   "",
-   "Aavikko – Ydintalvi: King Coyote, Monsternaut, Craneium, Orbiter",
-   "Bar Kotelo",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/aavikko-ydintalvi-king-coyote-monsternaut-craneium-orbiter"
-  ],
-  [
-   "2026-12-12",
-   "",
-   "Brittenin A Ceremony Of Carols – Pirkanpoikien Joulu",
-   "Tampereen Tuomiokirkko",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/brittenin-a-ceremony-of-carols-pirkanpoikien-joulu"
-  ],
-  [
-   "2026-12-12",
-   "",
-   "Manaja, Madred, Heezer",
-   "Maanalainen",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/manaja-madred-heezer"
-  ],
-  [
    "2026-12-13",
    "14:30",
-   "931 ALL AGES MATINEA : Armoton, Vengeful Blood, Rääkkäys, Forced Humility",
-   "Vastavirta-Klubi",
+   "931 All Ages Matinea: Armoton, Vengeful Blood, Rääkkäys, Forced Humility",
+   "Vastavirta-klubi",
    "other",
    0,
-   "https://www.facebook.com/events/1102799702758369/"
+   "https://www.meteli.net/tapahtuma/931-all-ages-matinea-armoton-vengeful-blood-raakkays-forced-humility"
   ],
   [
    "2026-12-13",
@@ -478,6 +476,15 @@
   ],
   [
    "2026-12-16",
+   "17:00",
+   "Lauluntekijäyhdistys Kertsi ry:n juhlaklubi: Miljoonasade duo, Nina Kaitaranta, FER",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/lauluntekijayhdistys-kertsi-ryn-juhlaklubi-miljoonasade-duo-nina-kaitaranta-fer"
+  ],
+  [
+   "2026-12-16",
    "18:00",
    "PIKKUJOULUT",
    "Vastavirta-Klubi",
@@ -502,6 +509,15 @@
    "other",
    0,
    "https://www.tampere-talo.fi/tapahtuma/club-for-five-jouluna-2026/"
+  ],
+  [
+   "2026-12-16",
+   "19:00",
+   "Asa",
+   "Klubi",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/asa-27"
   ],
   [
    "2026-12-16",
@@ -532,6 +548,15 @@
   ],
   [
    "2026-12-17",
+   "19:00",
+   "Pekko Käppi & K:H:H:L",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/pekko-kappi-khhl-9"
+  ],
+  [
+   "2026-12-17",
    "19:30",
    "Ida Elinan Joulu",
    "Tampere-talo",
@@ -556,6 +581,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/pojat-vandaalit-vaavi-17-12-2026/"
+  ],
+  [
+   "2026-12-17",
+   "",
+   "Joulujuhlat: Osmo Ikonen",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/joulujuhlat-osmo-ikonen-2"
   ],
   [
    "2026-12-17",
