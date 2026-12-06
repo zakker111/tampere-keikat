@@ -1,290 +1,22 @@
 {
- "generated": "2026-12-05 14:04 UTC",
+ "generated": "2026-12-06 14:16 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
-  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "pakkahuone": "OK",
   "keikat_live": "OK",
   "vastavirta": "OK",
+  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "tampere_filharmonia": "OK",
-  "meteli": "OK",
   "tampere_talo": "OK",
   "tampere_kirjastot": "OK",
+  "meteli": "STALE_BLOCKED",
   "kohokohdat": "OK"
  },
- "carried_over": {},
+ "carried_over": {
+  "meteli": "2026-12-05 14:04 UTC"
+ },
  "events": [
-  [
-   "2026-12-05",
-   "05:12",
-   "Ilveksen Iloinen Itsenäisyys 2026",
-   "Ilves Bar & Night",
-   "other",
-   0,
-   "https://kohokohdat.fi/tampere/tapahtuma/ilveksen-iloinen-itsenaisyys-2/"
-  ],
-  [
-   "2026-12-05",
-   "05:12",
-   "Portion Boys",
-   "Nokia Arena",
-   "other",
-   0,
-   "https://kohokohdat.fi/tampere/tapahtuma/portion-boys/"
-  ],
-  [
-   "2026-12-05",
-   "05:12",
-   "Anis Kiitu",
-   "Nekalab",
-   "other",
-   0,
-   "https://kohokohdat.fi/tampere/tapahtuma/anis-kiitu/"
-  ],
-  [
-   "2026-12-05",
-   "14:00",
-   "Kirjasto on punk #5: Abduktio ja SSCP",
-   "Pääkirjasto Metso",
-   "punk",
-   1,
-   "https://tapahtumat.tampere.fi/fi-FI/page/6ac616eca2441800072e5bf5"
-  ],
-  [
-   "2026-12-05",
-   "15:00",
-   "Lasten lauantai: Aarne Alligaattori & Viidakkorumpu – Aarnen joulu",
-   "Tampere-talo",
-   "other",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/aarne-alligaattori-viidakkorumpu-aarnen-joulu/"
-  ],
-  [
-   "2026-12-05",
-   "16:00",
-   "Oopperagaala",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/oopperagaala-2-2/"
-  ],
-  [
-   "2026-12-05",
-   "16:00",
-   "Pizza e Birra: Karhunen & Oravuo",
-   "Vuolteenkatu 1",
-   "other",
-   0,
-   "https://keikat.live/keikka/9305-pizza-e-birra-karhunen-oravuo"
-  ],
-  [
-   "2026-12-05",
-   "17:30",
-   "Antti Autio - Haahuillen",
-   "Tullikamarin Klubi",
-   "other",
-   0,
-   "https://keikat.live/keikka/2109-antti-autio-haahuillen"
-  ],
-  [
-   "2026-12-05",
-   "17:30",
-   "BACK TO PLAN A : A Solidarity show : Hautaustoimisto (20.30), Loppuromahdus (19.45), ’áháchí (19.00)",
-   "Terassi Pub Yläkerta",
-   "other",
-   0,
-   "https://www.facebook.com/events/1455435830095940/"
-  ],
-  [
-   "2026-12-05",
-   "18:00",
-   "Kartanon komediaklubi!",
-   "Hiedanranta",
-   "jazz",
-   0,
-   "https://keikat.live/keikka/5539-kartanon-komediaklubi"
-  ],
-  [
-   "2026-12-05",
-   "19:00",
-   "Antti Autio: Haahuillen -konserttisalikiertue",
-   "Pakkahuone",
-   "other",
-   0,
-   "https://tullikamari.fi/tapahtumat/antti-autio-05-12-2026/"
-  ],
-  [
-   "2026-12-05",
-   "19:00",
-   "Itsenäisyyspäivän aatto",
-   "Tampereen yliopiston juhlasali",
-   "other",
-   0,
-   "https://keikat.live/keikka/7094-itsenaisyyspaivan-aatto"
-  ],
-  [
-   "2026-12-05",
-   "19:30",
-   "Mika Räinä & Ilari Johansson: Miesflunssa",
-   "Tampere-talo",
-   "other",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/mika-raina-ilari-johansson-miesflunssa/"
-  ],
-  [
-   "2026-12-05",
-   "20:00",
-   "Ilveksen iloinen itsenäisyys K-18",
-   "Original Sokos Hotel Ilves",
-   "iskelma",
-   0,
-   "https://keikat.live/keikka/2066-ilveksen-iloinen-itsenaisyys-k-18"
-  ],
-  [
-   "2026-12-05",
-   "20:00",
-   "BÄMÄ + Jumiset muijat ry",
-   "Tullikamarin Klubi",
-   "other",
-   0,
-   "https://keikat.live/keikka/2104-bama-jumiset-muijat-ry"
-  ],
-  [
-   "2026-12-05",
-   "20:00",
-   "Julma Henri: P O L A R I S LIVE 2026 + Steen1",
-   "G Livelab",
-   "other",
-   0,
-   "https://keikat.live/keikka/6366-julma-henri-p-o-l-a-r-i-s-live-2026-steen1"
-  ],
-  [
-   "2026-12-05",
-   "20:45",
-   "BÄMÄ & Jumiset Muijat ry",
-   "Klubi",
-   "other",
-   0,
-   "https://tullikamari.fi/tapahtumat/bama-levynjulkaisu-jumiset-muijat-ry-05-12-2026/"
-  ],
-  [
-   "2026-12-05",
-   "20:45",
-   "BÄMÄ",
-   "Tullikamarin Klubi",
-   "other",
-   0,
-   "https://keikat.live/keikka/9153-bama"
-  ],
-  [
-   "2026-12-05",
-   "21:00",
-   "Sidi & Highway 61",
-   "Katubaari Axu",
-   "blues",
-   0,
-   "https://keikat.live/keikka/10033-sidi-highway-61"
-  ],
-  [
-   "2026-12-05",
-   "21:00",
-   "Skeleton Shortage, Miscreantics,",
-   "Kulttuurikeskus Maanalainen",
-   "metal",
-   0,
-   "https://keikat.live/keikka/10397-skeleton-shortage-miscreantics"
-  ],
-  [
-   "2026-12-05",
-   "21:00",
-   "Vacuous (uk) (00.05), Dome Runner (23.10), Throat (22.20), Sisar (21.30)",
-   "Vastavirta-Klubi",
-   "other",
-   0,
-   "https://www.vastavirta.net"
-  ],
-  [
-   "2026-12-05",
-   "21:30",
-   "Valmistettu Suomessa - Erikoisvalikoima suomalaista musiikkia kaikille, DJ:t Jere Dangerous ja Rufus",
-   "Irish Bar O’Connell’s",
-   "electronic",
-   0,
-   "https://keikat.live/keikka/9645-valmistettu-suomessa-erikoisvalikoima-suomalaista-musiikkia-kaikille-dj-t-jere-dangerous-ja-rufus"
-  ],
-  [
-   "2026-12-05",
-   "22:00",
-   "ORION – Homecoming 2026",
-   "Tavara-asema",
-   "other",
-   0,
-   "https://keikat.live/keikka/2112-orion-homecoming-2026"
-  ],
-  [
-   "2026-12-05",
-   "",
-   "DJ:t Antti H & Sami: Hang The DJ",
-   "Klubi",
-   "electronic",
-   0,
-   "https://tullikamari.fi/tapahtumat/djt-antti-h-sami-05-12-2026/"
-  ],
-  [
-   "2026-12-05",
-   "",
-   "Bämä",
-   "Klubi",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/bama-2"
-  ],
-  [
-   "2026-12-05",
-   "",
-   "Pambikallio",
-   "Telakka",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/pambikallio-3"
-  ],
-  [
-   "2026-12-05",
-   "",
-   "Sweet Jeena and her Sweethearts",
-   "Paapan Kapakka",
-   "other",
-   1,
-   "https://www.meteli.net/tapahtuma/sweet-jeena-and-her-sweethearts-10"
-  ],
-  [
-   "2026-12-05",
-   "",
-   "Ei Kiinnosta",
-   "Pub Armo",
-   "other",
-   1,
-   "https://www.meteli.net/tapahtuma/ei-kiinnosta"
-  ],
-  [
-   "2026-12-05",
-   "",
-   "Skeleton Shortage, Miscreantics, Sees",
-   "Maanalainen",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/skeleton-shortage-miscreantics-sees"
-  ],
-  [
-   "2026-12-05",
-   "",
-   "Pianomusiikkia Astorissa",
-   "Ravintola Astor",
-   "other",
-   0,
-   "https://kohokohdat.fi/tampere/tapahtuma/pianomusiikkia-astorissa-2026-12-05/"
-  ],
   [
    "2026-12-06",
    "15:00",
@@ -329,6 +61,15 @@
    "other",
    0,
    "https://www.tampere-talo.fi/tapahtuma/mika-kares-jouluiset-yhteislaulut/"
+  ],
+  [
+   "2026-12-07",
+   "18:00",
+   "Diandra - Kerran joulukuun aikaan",
+   "Tampereen Tuomiokirkko",
+   "other",
+   0,
+   "https://keikat.live/keikka/11154-diandra-kerran-joulukuun-aikaan"
   ],
   [
    "2026-12-08",
@@ -1583,6 +1324,15 @@
   ],
   [
    "2027-02-27",
+   "15:00",
+   "Puccini: Turandot",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot/"
+  ],
+  [
+   "2027-02-27",
    "",
    "Mikko Alatalo & Brothers Band / Coitus Int 50 Revival, Alwari Tuohitorvi Revisited, Nolo & Rähjä, Sidi & Hermottomat: Suuri Manserock-spektaakkeli:",
    "Pakkahuone",
@@ -1661,15 +1411,6 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/mikael-gabriel-support-mikael-laurent-06-03-2027/"
-  ],
-  [
-   "2027-03-09",
-   "17:00",
-   "Puccini: Turandot",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-5/"
   ],
   [
    "2027-03-09",
