@@ -1,0 +1,29 @@
+diff --git a/sources/common.py b/sources/common.py
+index 9dbeaa4..b1cc9e4 100644
+--- a/sources/common.py
++++ b/sources/common.py
+@@ -329,8 +329,23 @@ def split_title_venue(rest):
+ # ---------------------------------------------------------------------------
+ # Date / time parsing
+ # ---------------------------------------------------------------------------
++# A Finnish short date like "05.12." or "5.12.2026" — dots as the date
++# separator, day and month in plausible ranges so a real clock written with a
++# dot ("18.30") is not swallowed. Stripped before time parsing because
++# "05.12." also matches a dotted clock pattern and came out as 05:12.
++_DATE_TOKEN_RE = re.compile(
++    r"\b(?:0?[1-9]|[12]\d|3[01])\.(?:0?[1-9]|1[0-2])\.(?:\d{4})?(?!\d)"
++)
++
++
+ def parse_time(text):
+-    m = re.search(r"\b([01]?\d|2[0-3])[:.]([0-5]\d)\b", text)
++    if not text:
++        return ""
++    # Dates first: kohokohdat's cards carry the day as "05.12.", and the
++    # dotted clock separator below then read the date as the start time
++    # (2026-12-05 published as "05:12"). A date is never a clock.
++    cleaned = _DATE_TOKEN_RE.sub(" ", text)
++    m = re.search(r"\b([01]?\d|2[0-3])[:.]([0-5]\d)\b", cleaned)
+     if m:
+         return f"{int(m.group(1)):02d}:{m.group(2)}"
+     return ""
