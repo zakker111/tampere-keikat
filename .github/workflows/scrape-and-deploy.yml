@@ -2,21 +2,72 @@ name: Update Tampere gig data and deploy
 
 on:
   workflow_dispatch:
+  # GitHub's `schedule` is best-effort, not a clock: a daily slot here ran 2-9
+  # hours late (the 05:00 UTC one turned up at 13:55 on 5 Dec), and under load
+  # a slot is dropped outright — no run, no log, nothing. One slot a day
+  # therefore loses whole mornings. Five slots spread through the day cost
+  # nothing extra, because `freshness` below skips the scrape when data.json
+  # was regenerated less than three hours ago. Minutes are off the hour, which
+  # is GitHub's own advice: the top of the hour is the busy window.
   schedule:
-    - cron: '0 5 * * *' # Every day at 05:00 UTC
+    - cron: '17 3 * * *'
+    - cron: '17 7 * * *'
+    - cron: '17 11 * * *'
+    - cron: '17 15 * * *'
+    - cron: '17 19 * * *'
 
 permissions:
   contents: write
   pages: write
   id-token: write
 
+# Delayed slots can arrive together; a run that is already scraping is worth
+# more than the one behind it, so a new run waits instead of cancelling it.
 concurrency:
   group: "tampere-keikat-scrape"
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
+  freshness:
+    name: Is data.json already fresh?
+    runs-on: ubuntu-latest
+    outputs:
+      skip: ${{ steps.check.outputs.skip }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Read data.json's timestamp
+        id: check
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import datetime, json, os, sys
+
+          # A dispatched run was asked for by hand, so it always scrapes.
+          if os.environ.get("EVENT_NAME") != "schedule":
+              print("skip=false")
+              raise SystemExit
+
+          max_age = datetime.timedelta(hours=3)
+          try:
+              stamp = json.load(open("data.json"))["generated"]
+              generated = datetime.datetime.strptime(
+                  stamp, "%Y-%m-%d %H:%M UTC"
+              ).replace(tzinfo=datetime.timezone.utc)
+          except Exception as exc:  # missing/unreadable file, new format
+              print(f"::warning::cannot read data.json's timestamp ({exc}); scraping anyway", file=sys.stderr)
+              print("skip=false")
+          else:
+              age = datetime.datetime.now(datetime.timezone.utc) - generated
+              print(f"data.json says {stamp} — {age.total_seconds() / 3600:.1f} h ago", file=sys.stderr)
+              print("skip=" + ("true" if age < max_age else "false"))
+          PY
+
   scrape-and-deploy:
     name: Update data.json and deploy Pages
+    needs: freshness
+    if: needs.freshness.outputs.skip != 'true'
     runs-on: ubuntu-latest
     # Safety net: without this, a hung step (e.g. a Playwright page stuck
     # waiting on a Cloudflare challenge that never resolves) could run for
