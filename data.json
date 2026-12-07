@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-07 09:30 UTC",
+ "generated": "2026-12-07 13:37 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
-  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "pakkahuone": "OK",
   "keikat_live": "OK",
+  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "vastavirta": "OK",
   "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
@@ -680,6 +680,15 @@
    "other",
    1,
    "https://www.meteli.net/tapahtuma/wallun-pikkuperjantai-klubi-ella-tepponen"
+  ],
+  [
+   "2026-12-18",
+   "",
+   "NO HOPE FOR MANKIND part XII – Automated Downfall",
+   "Desibeli tapahtumat",
+   "other",
+   0,
+   "https://kohokohdat.fi/tampere/tapahtuma/no-hope-for-mankind-part-xii-automated-downfall/"
   ],
   [
    "2026-12-19",
