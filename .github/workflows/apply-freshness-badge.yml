@@ -20,12 +20,12 @@ jobs:
       - name: Apply the verified patch
         run: |
           set -euo pipefail
-          python3 -c 'import re,base64,gzip; src=open(".github/workflows/apply-freshness-badge.yml").read(); c=re.search(r"echo .([A-Za-z0-9+/=]+). \| base64", src).group(1).rstrip("="); open("/tmp/badge.patch","wb").write(gzip.decompress(base64.b64decode(c)))'
+          python3 -c 'import base64,gzip; c="".join(open(".github/tmp/wall-age.b64").read().split()).rstrip("="); open("/tmp/badge.patch","wb").write(gzip.decompress(base64.b64decode(c)))'
           echo '8cbfc280e44da3fd3c8c1d5835ef79dcff033db5edf19b859c2d7c8b44a9202a  /tmp/badge.patch' | sha256sum -c -
           git apply --check /tmp/badge.patch
           git apply /tmp/badge.patch
           echo '79cd4d6c8c544d3a1135e11e3ef1be11b505eaaad4b84565f2f0dc1e0771e4dd  index.html' | sha256sum -c -
-          git rm -q .github/workflows/apply-freshness-badge.yml
+          rm -rf .github/tmp .github/workflows/apply-freshness-badge.yml
           git add index.html
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
