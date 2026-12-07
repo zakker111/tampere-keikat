@@ -3,6 +3,7 @@ name: apply meteli deep-page fix (temporary)
 # Applies a verified patch to sources/, then removes itself so the branch's
 # diff against main is only the fix. Deleted with the branch after the merge.
 on:
+  push:
   workflow_dispatch:
 
 permissions:
