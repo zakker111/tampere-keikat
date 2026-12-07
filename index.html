@@ -101,6 +101,7 @@
   .status-dot{width:7px; height:7px; border-radius:50%; background:var(--paper-dim); flex:none;}
   .status-pill.live .status-dot{background:var(--olive); box-shadow:0 0 6px var(--olive);}
   .status-pill.stale .status-dot{background:var(--amber); box-shadow:0 0 6px var(--amber);}
+  .status-pill.stale{border-color:var(--amber); color:var(--amber);}
   .stale-note{
     margin:8px auto 0; max-width:460px;
     font-family:'IBM Plex Mono',monospace; font-size:11px; line-height:1.5;
@@ -825,6 +826,7 @@ const FALLBACK_RAW = [
 
 let EVENTS = [];
 let dataMeta = {generated: null, source_note: "", carriedOver: null};
+let ageTicker = null;
 
 function toEvents(raw){
   return raw.map((r,i)=>{
@@ -1124,6 +1126,10 @@ async function loadData(){
     dataMeta.carriedOver = null;
   }
   renderUpdatedBadge();
+  // Keep the age true on a page left open for hours; one render at load time
+  // would go on claiming "2 h ago" the next morning.
+  clearInterval(ageTicker);
+  ageTicker = setInterval(renderUpdatedBadge, 60000);
   renderAll();
 }
 
@@ -1139,14 +1145,56 @@ function formatGeneratedTimestamp(raw){
   return `${dateStr}, ${timeStr} UTC`;
 }
 
+// The scrape is scheduled every few hours, so a stamp older than this means a
+// slot was dropped or ran very late and the wall is showing the last scrape
+// that actually landed. Six hours leaves room for one late run.
+const DATA_STALE_AFTER_MS = 6 * 60 * 60 * 1000;
+
+function generatedDate(raw){
+  // scrape.py writes "YYYY-MM-DD HH:MM UTC"; the manual-curation fallback
+  // writes a plain human string, which carries no age to show.
+  const m = /^(\d{4})-(\d{2})-(\d{2}) (\d{2}):(\d{2}) UTC$/.exec(raw || "");
+  if(!m) return null;
+  return new Date(Date.UTC(+m[1], +m[2]-1, +m[3], +m[4], +m[5]));
+}
+
+function dataAgeMs(){
+  const made = dataMeta.generated ? generatedDate(dataMeta.generated) : null;
+  return made ? Date.now() - made.getTime() : null;
+}
+
+function formatAge(ms){
+  const mins = Math.max(0, Math.round(ms / 60000));
+  if(mins < 1) return "just now";
+  if(mins < 60) return mins + " min ago";
+  const hours = Math.floor(mins / 60);
+  if(hours < 24){
+    const rest = mins % 60;
+    return hours + " h" + (rest ? " " + rest + " min" : "") + " ago";
+  }
+  const days = Math.floor(hours / 24);
+  const rest = hours % 24;
+  return days + " d" + (rest ? " " + rest + " h" : "") + " ago";
+}
+
 function renderUpdatedBadge(){
   const el = document.getElementById('updatedBadge');
   if(!el) return;
   const dot = el.querySelector('.status-text');
-  if(dataMeta.generated){
+  const age = dataAgeMs();
+  if(age !== null){
+    // The age is the point: a run that never landed leaves these gigs as the
+    // newest thing on the wall, and only the number says how old they are.
+    const stale = age > DATA_STALE_AFTER_MS;
+    el.classList.toggle('stale', stale);
+    el.classList.toggle('live', !stale);
+    dot.textContent = "Updated " + formatGeneratedTimestamp(dataMeta.generated) +
+      " \u00b7 " + formatAge(age) + (stale ? " \u2014 out of date" : "");
+  } else if(dataMeta.generated){
+    // A hand-written stamp: show it as it is, with nothing to measure it by.
     el.classList.remove('stale');
     el.classList.add('live');
-    dot.textContent = "Updated " + formatGeneratedTimestamp(dataMeta.generated);
+    dot.textContent = "Updated " + dataMeta.generated;
   } else {
     el.classList.remove('live');
     el.classList.add('stale');
@@ -1156,21 +1204,26 @@ function renderUpdatedBadge(){
 }
 
 function renderStaleNote(){
-  // scrape.py names a source in data.carried_over when it had to republish
-  // that source's previous events instead of fetching fresh ones. Say so, so
-  // nobody reads the stale rows as today's listing. Only the named source is
+  // Two things make the rows on the wall older than they look, and both are
+  // worth saying out loud: the data.json stamp itself is hours old (a dropped
+  // or very late scheduled run), or a source was republished from the previous
+  // file (scrape.py names it in data.carried_over). Only the named source is
   // mentioned; the full source_status map stays out of the page.
   const el = document.getElementById('staleNote');
   if(!el) return;
-  const copy = dataMeta.carriedOver && dataMeta.carriedOver.meteli;
-  if(copy === undefined || copy === null || !dataMeta.generated){
-    el.hidden = true;
-    el.textContent = "";
-    return;
+  const notes = [];
+  const age = dataAgeMs();
+  if(age !== null && age > DATA_STALE_AFTER_MS){
+    // formatAge ends in "ago"; the sentence needs the bare duration.
+    notes.push("This data is " + formatAge(age).replace(/ ago$/, "") + " old \u2014 the scheduled refresh runs every few hours and looks to have been delayed or skipped, so gigs added since the last scrape may be missing.");
   }
-  const when = copy ? " from " + formatGeneratedTimestamp(copy) : "";
-  el.hidden = false;
-  el.textContent = "Meteli couldn't be refreshed \u2014 its gigs are the last good copy" + when + " (not a fresh listing).";
+  const copy = dataMeta.carriedOver && dataMeta.carriedOver.meteli;
+  if(copy !== undefined && copy !== null && dataMeta.generated){
+    const when = copy ? " from " + formatGeneratedTimestamp(copy) : "";
+    notes.push("Meteli couldn't be refreshed \u2014 its gigs are the last good copy" + when + " (not a fresh listing).");
+  }
+  el.hidden = notes.length === 0;
+  el.textContent = notes.join(" ");
 }
 
 document.addEventListener('DOMContentLoaded', loadData);
