@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-07 00:17 UTC",
+ "generated": "2026-12-07 08:32 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
-  "tampere_filharmonia": "NO_EVENTS_OR_PARSE_FAILURE",
-  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "pakkahuone": "OK",
+  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "keikat_live": "OK",
   "vastavirta": "OK",
+  "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
   "tampere_kirjastot": "OK",
   "meteli": "OK",
@@ -89,15 +89,6 @@
   ],
   [
    "2026-12-10",
-   "18:00",
-   "Free Carmen, Miles Altimera",
-   "G Livelab Tampere",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/free-carmen-miles-altimera-2"
-  ],
-  [
-   "2026-12-10",
    "19:00",
    "SAMI & JORMA: Keikarit ensimmäinen jäähyväiskiertue",
    "Pakkahuone",
@@ -107,7 +98,25 @@
   ],
   [
    "2026-12-10",
-   "19:00",
+   "19:30",
+   "Liisa Akimof & Yökerho & Amuri",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/liisa-akimof-yokerho-amuri-10-12-2026/"
+  ],
+  [
+   "2026-12-10",
+   "",
+   "Free Carmen, Miles Altimera",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/free-carmen-miles-altimera-2"
+  ],
+  [
+   "2026-12-10",
+   "",
    "Minun Jouluni: Elias Kaskinen",
    "Tampereen Tuomiokirkko",
    "other",
@@ -116,21 +125,12 @@
   ],
   [
    "2026-12-10",
-   "19:00",
+   "",
    "Bucket, Kotirauha, NPC",
    "Maanalainen",
    "other",
    0,
    "https://www.meteli.net/tapahtuma/bucket-kotirauha-npc"
-  ],
-  [
-   "2026-12-10",
-   "19:30",
-   "Liisa Akimof & Yökerho & Amuri",
-   "Klubi",
-   "other",
-   0,
-   "https://tullikamari.fi/tapahtumat/liisa-akimof-yokerho-amuri-10-12-2026/"
   ],
   [
    "2026-12-10",
@@ -161,30 +161,12 @@
   ],
   [
    "2026-12-11",
-   "19:00",
-   "Luxury Toys, Jann Wilde & The Neon Comets",
-   "G Livelab Tampere",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/luxury-toys-jann-wilde-the-neon-comets"
-  ],
-  [
-   "2026-12-11",
    "20:00",
    "ONEVIOLIN -joulukonsertti",
    "Pakkahuone",
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/oneviolin-joulukonsertti-11-12-2026/"
-  ],
-  [
-   "2026-12-11",
-   "20:00",
-   "Aavikko – Ydintalvi: Green King, Meteor Vortex, Malamute",
-   "Bar Kotelo",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/aavikko-ydintalvi-green-king-meteor-vortex-malamute"
   ],
   [
    "2026-12-11",
@@ -215,24 +197,6 @@
   ],
   [
    "2026-12-11",
-   "20:30",
-   "Tackle (DNK), Aivolävistys, Teresa Banks, Novembersoundsbetter",
-   "Maanalainen",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/tackle-dnk-aivolavistys-teresa-banks-novembersoundsbetter"
-  ],
-  [
-   "2026-12-11",
-   "21:00",
-   "Are & Kriso",
-   "Telakka",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/are-kriso-4"
-  ],
-  [
-   "2026-12-11",
    "23:00",
    "VASTAVIRTA NIGHTS : DJ MÄNTY, NIKO IKON, SIN-KAL-ZÓN",
    "Vastavirta-Klubi",
@@ -257,6 +221,42 @@
    "other",
    0,
    "https://www.meteli.net/tapahtuma/reino-nordin-13"
+  ],
+  [
+   "2026-12-11",
+   "",
+   "Luxury Toys, Jann Wilde & The Neon Comets",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/luxury-toys-jann-wilde-the-neon-comets"
+  ],
+  [
+   "2026-12-11",
+   "",
+   "Are & Kriso",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/are-kriso-4"
+  ],
+  [
+   "2026-12-11",
+   "",
+   "Aavikko – Ydintalvi: Green King, Meteor Vortex, Malamute",
+   "Bar Kotelo",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/aavikko-ydintalvi-green-king-meteor-vortex-malamute"
+  ],
+  [
+   "2026-12-11",
+   "",
+   "Tackle (DNK), Aivolävistys, Teresa Banks, Novembersoundsbetter",
+   "Maanalainen",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/tackle-dnk-aivolavistys-teresa-banks-novembersoundsbetter"
   ],
   [
    "2026-12-11",
@@ -305,57 +305,12 @@
   ],
   [
    "2026-12-12",
-   "19:00",
-   "Dingo",
-   "Tavara-asema",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/dingo-24"
-  ],
-  [
-   "2026-12-12",
-   "19:00",
-   "Brittenin A Ceremony Of Carols – Pirkanpoikien Joulu",
-   "Tampereen Tuomiokirkko",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/brittenin-a-ceremony-of-carols-pirkanpoikien-joulu"
-  ],
-  [
-   "2026-12-12",
    "19:30",
    "ANI: Tuhlaajapoika-konserttisalikiertue",
    "Tampere-talo",
    "pop",
    0,
    "https://www.tampere-talo.fi/tapahtuma/ani-tuhlaajapoika-konserttisalikiertue/"
-  ],
-  [
-   "2026-12-12",
-   "20:00",
-   "Christmas Special: Don Johnson Big Band",
-   "G Livelab Tampere",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/christmas-special-don-johnson-big-band"
-  ],
-  [
-   "2026-12-12",
-   "20:00",
-   "Yölentoklubi: Jaakko Kulta, Aaro630, Pihalla",
-   "Telakka",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/yolentoklubi-jaakko-kulta-aaro630-pihalla-2"
-  ],
-  [
-   "2026-12-12",
-   "20:00",
-   "Aavikko – Ydintalvi: King Coyote, Monsternaut, Craneium, Orbiter",
-   "Bar Kotelo",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/aavikko-ydintalvi-king-coyote-monsternaut-craneium-orbiter"
   ],
   [
    "2026-12-12",
@@ -396,20 +351,56 @@
   [
    "2026-12-12",
    "",
+   "Dingo",
+   "Tavara-asema",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/dingo-24"
+  ],
+  [
+   "2026-12-12",
+   "",
+   "Christmas Special: Don Johnson Big Band",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/christmas-special-don-johnson-big-band"
+  ],
+  [
+   "2026-12-12",
+   "",
+   "Yölentoklubi: Jaakko Kulta, Aaro630, Pihalla",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/yolentoklubi-jaakko-kulta-aaro630-pihalla-2"
+  ],
+  [
+   "2026-12-12",
+   "",
+   "Aavikko – Ydintalvi: King Coyote, Monsternaut, Craneium, Orbiter",
+   "Bar Kotelo",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/aavikko-ydintalvi-king-coyote-monsternaut-craneium-orbiter"
+  ],
+  [
+   "2026-12-12",
+   "",
+   "Brittenin A Ceremony Of Carols – Pirkanpoikien Joulu",
+   "Tampereen Tuomiokirkko",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/brittenin-a-ceremony-of-carols-pirkanpoikien-joulu"
+  ],
+  [
+   "2026-12-12",
+   "",
    "Manaja, Madred, Heezer",
    "Maanalainen",
    "other",
    0,
    "https://www.meteli.net/tapahtuma/manaja-madred-heezer"
-  ],
-  [
-   "2026-12-13",
-   "14:30",
-   "931 All Ages Matinea: Armoton, Vengeful Blood, Rääkkäys, Forced Humility",
-   "Vastavirta-klubi",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/931-all-ages-matinea-armoton-vengeful-blood-raakkays-forced-humility"
   ],
   [
    "2026-12-13",
@@ -428,6 +419,15 @@
    "pop",
    0,
    "https://www.tampere-talo.fi/tapahtuma/vesala-laulumailla-konserttisalikiertue-2026/"
+  ],
+  [
+   "2026-12-13",
+   "",
+   "931 All Ages Matinea: Armoton, Vengeful Blood, Rääkkäys, Forced Humility",
+   "Vastavirta-klubi",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/931-all-ages-matinea-armoton-vengeful-blood-raakkays-forced-humility"
   ],
   [
    "2026-12-13",
@@ -485,21 +485,21 @@
   ],
   [
    "2026-12-16",
-   "19:00",
-   "Asa",
-   "Klubi",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/asa-27"
-  ],
-  [
-   "2026-12-16",
    "21:00",
    "Asa: Terveisiä kaaoksesta 20v",
    "Klubi",
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/asa-16-12-2026/"
+  ],
+  [
+   "2026-12-16",
+   "",
+   "Asa",
+   "Klubi",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/asa-27"
   ],
   [
    "2026-12-16",
@@ -521,30 +521,12 @@
   ],
   [
    "2026-12-17",
-   "18:00",
-   "Joulujuhlat: Osmo Ikonen",
-   "G Livelab Tampere",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/joulujuhlat-osmo-ikonen-2"
-  ],
-  [
-   "2026-12-17",
    "19:00",
    "Santtu-Matias Rouvali & Alena Baeva",
    "Tampere-talo",
    "classical",
    0,
    "https://www.tampere-talo.fi/tapahtuma/santtu-matias-rouvali-alena-baeva/"
-  ],
-  [
-   "2026-12-17",
-   "19:00",
-   "Pekko Käppi & K:H:H:L",
-   "Telakka",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/pekko-kappi-khhl-9"
   ],
   [
    "2026-12-17",
@@ -572,6 +554,24 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/pojat-vandaalit-vaavi-17-12-2026/"
+  ],
+  [
+   "2026-12-17",
+   "",
+   "Joulujuhlat: Osmo Ikonen",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/joulujuhlat-osmo-ikonen-2"
+  ],
+  [
+   "2026-12-17",
+   "",
+   "Pekko Käppi & K:H:H:L",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/pekko-kappi-khhl-9"
   ],
   [
    "2026-12-17",
@@ -611,15 +611,6 @@
   ],
   [
    "2026-12-18",
-   "20:00",
-   "K40-disco: DJ:t Sami & Antti",
-   "Tavara-asema",
-   "electronic",
-   0,
-   "https://www.meteli.net/tapahtuma/k40-disco-djt-sami-antti-24"
-  ],
-  [
-   "2026-12-18",
    "21:00",
    "Sewer Altar, Tunkio, Bolt Cross, Dross",
    "Vastavirta-Klubi",
@@ -644,6 +635,51 @@
    "electronic",
    0,
    "https://tullikamari.fi/tapahtumat/dj-arttu-seppanen-18-12-2026/"
+  ],
+  [
+   "2026-12-18",
+   "",
+   "K40-disco: DJ:t Sami & Antti",
+   "Tavara-asema",
+   "electronic",
+   0,
+   "https://www.meteli.net/tapahtuma/k40-disco-djt-sami-antti-24"
+  ],
+  [
+   "2026-12-18",
+   "",
+   "Screaming Thunders plays CCR & J.C. Fogerty",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/screaming-thunders-plays-ccr-j-c-fogerty-4"
+  ],
+  [
+   "2026-12-18",
+   "",
+   "Eva & Manu",
+   "Tavara-asema",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/eva-manu-3"
+  ],
+  [
+   "2026-12-18",
+   "",
+   "Tikrudisko: Bilerumpali",
+   "Tiikerihai",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/tikrudisko-bilerumpali"
+  ],
+  [
+   "2026-12-18",
+   "",
+   "Wallun pikkuperjantai-klubi: Ella Tepponen",
+   "John Scott's Ratina",
+   "other",
+   1,
+   "https://www.meteli.net/tapahtuma/wallun-pikkuperjantai-klubi-ella-tepponen"
   ],
   [
    "2026-12-19",
@@ -711,6 +747,60 @@
   [
    "2026-12-19",
    "",
+   "Bess",
+   "Tavara-asema",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/bess-44"
+  ],
+  [
+   "2026-12-19",
+   "",
+   "Michael Bleu, Aro",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/michael-bleu-aro"
+  ],
+  [
+   "2026-12-19",
+   "",
+   "Joulu, joulu, jul: Emma Salokoski & Ilmiliekki Quartet",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/joulu-joulu-jul-emma-salokoski-ilmiliekki-quartet-5"
+  ],
+  [
+   "2026-12-19",
+   "",
+   "Joulun hetki: Noora Louhimo",
+   "Komediateatteri Palatsi",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/joulun-hetki-noora-louhimo-17"
+  ],
+  [
+   "2026-12-19",
+   "",
+   "Petrus – Jouluni: Petrus Schroderus & Riku Niemi RNO Ensemble",
+   "Messukylän kirkko",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/petrus-jouluni-petrus-schroderus-riku-niemi-rno-ensemble-11"
+  ],
+  [
+   "2026-12-19",
+   "",
+   "Atomic Winter Wonderland -juhla: Neutron Blitz",
+   "Pub Armo",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/atomic-winter-wonderland-juhla-neutron-blitz"
+  ],
+  [
+   "2026-12-19",
+   "",
    "Raskasta Joulua 2026 -metallijoulukonsertti Tampereella",
    "Nokia Arena",
    "other",
@@ -745,6 +835,15 @@
    "https://www.tampere-talo.fi/tapahtuma/rajaton-joulu-2026/"
   ],
   [
+   "2026-12-21",
+   "",
+   "Meidän valo: Reino Nordin",
+   "Messukylän kirkko",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/meidan-valo-reino-nordin-2"
+  ],
+  [
    "2026-12-22",
    "19:00",
    "Konstan joulu",
@@ -761,6 +860,15 @@
    "other",
    0,
    "https://kohokohdat.fi/tampere/tapahtuma/myllareiden-perinteinen-joululounas-joulupoydasta/"
+  ],
+  [
+   "2026-12-25",
+   "",
+   "Wallun pikkuperjantai-klubi: Jussi Selo",
+   "John Scott's Ratina",
+   "other",
+   1,
+   "https://www.meteli.net/tapahtuma/wallun-pikkuperjantai-klubi-jussi-selo"
   ],
   [
    "2026-12-26",
@@ -801,6 +909,15 @@
   [
    "2026-12-30",
    "",
+   "Latebird’s New Year Bash",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/latebirds-new-year-bash-3"
+  ],
+  [
+   "2026-12-30",
+   "",
    "Roamin Street Bandin Gumbo Club Huurteessa",
    "Public House Huurre",
    "electronic",
@@ -824,6 +941,51 @@
    "electronic",
    0,
    "https://tullikamari.fi/tapahtumat/djt-antti-h-sami-31-12-2026/"
+  ],
+  [
+   "2026-12-31",
+   "",
+   "New Year’s Midnight Reboot: Connection Interrupted, Tähtimoottori, 3xDMG, DJ Kehveli",
+   "Maanalainen",
+   "electronic",
+   0,
+   "https://www.meteli.net/tapahtuma/new-years-midnight-reboot-connection-interrupted-tahtimoottori-3xdmg-dj-kehveli"
+  ],
+  [
+   "2027-01-02",
+   "",
+   "Paleface & DJ Leijonamieli",
+   "G Livelab Tampere",
+   "electronic",
+   0,
+   "https://www.meteli.net/tapahtuma/paleface-10"
+  ],
+  [
+   "2027-01-02",
+   "",
+   "Telakka Jazz: KAOSSA (Kantonen-Ospovat-Saastamoinen), Rauhala-Herrala, Jussi Suonikko, Piip, Pepa Päivinen Peace Pipe, Fjälen Grim, DJ Matti Nives",
+   "Telakka",
+   "jazz",
+   0,
+   "https://www.meteli.net/tapahtuma/telakka-jazz-kaossa-kantonen-ospovat-saastamoinen-rauhala-herrala-jussi-suonikko-piip-pepa-paivinen-peace-pipe-fjalen-grim-dj-matti-nives"
+  ],
+  [
+   "2027-01-05",
+   "",
+   "Raswaa koneeseen Vol.2: Popeda vm. 1980",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/raswaa-koneeseen-vol-2-popeda-vm-1980"
+  ],
+  [
+   "2027-01-06",
+   "",
+   "Valoa pimeään – iltamusiikkia Monteverdin ajalta: Harjun Kamarikuoro",
+   "Aleksanterin kirkko",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/valoa-pimeaan-iltamusiikkia-monteverdin-ajalta-harjun-kamarikuoro"
   ],
   [
    "2027-01-07",
@@ -853,6 +1015,24 @@
    "https://tullikamari.fi/tapahtumat/fleshgod-apocalypse-ita-assemble-the-chariots-whispered-fear-of-domination-kneel-before-the-death-08-01-2027/"
   ],
   [
+   "2027-01-08",
+   "",
+   "Talvihelvetti: Fleshgod Apocalypse (ITA), Assemble The Chariots, Whispered, Fear Of Domination, Kneel Before The Death",
+   "Tavara-asema",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/talvihelvetti-fleshgod-apocalypse-ita-assemble-the-chariots-whispered-fear-of-domination-kneel-before-the-death"
+  ],
+  [
+   "2027-01-08",
+   "",
+   "Marjo Leinonen & BubliCans",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/marjo-leinonen-bublicans-5"
+  ],
+  [
    "2027-01-09",
    "15:00",
    "Uudenvuodenkonsertti: Beethoven 5",
@@ -871,6 +1051,33 @@
    "https://tullikamari.fi/tapahtumat/jukka-nousiainen-sini-suvanto-levynjulkaisukeikka-ville-pirinen-combat-school-09-01-2027/"
   ],
   [
+   "2027-01-09",
+   "",
+   "Frank Zappa Memorial Pancake Breakfast",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/frank-zappa-memorial-pancake-breakfast-6"
+  ],
+  [
+   "2027-01-09",
+   "",
+   "J. Jyrkänkoski Jam Blues Band feat. Pepe Ahlqvist, Sidi & The Crayons",
+   "Telakka",
+   "jazz",
+   0,
+   "https://www.meteli.net/tapahtuma/j-jyrkankoski-jam-blues-band-feat-pepe-ahlqvist-sidi-the-crayons"
+  ],
+  [
+   "2027-01-12",
+   "",
+   "Merta, No Vale, Antivalent",
+   "Maanalainen",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/merta-no-vale-antivalent"
+  ],
+  [
    "2027-01-13",
    "",
    "Never Obey Again (ITA), Balance Breach, Silence The Echo, Lastout: Afterlight Modern Metal Evening",
@@ -887,6 +1094,24 @@
    "pop",
    0,
    "https://www.tampere-talo.fi/tapahtuma/kpop-forever/"
+  ],
+  [
+   "2027-01-14",
+   "",
+   "Wishamalii with Friends",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/wishamalii-with-friends"
+  ],
+  [
+   "2027-01-14",
+   "",
+   "Hyrysysy",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/hyrysysy-2"
   ],
   [
    "2027-01-15",
@@ -916,6 +1141,24 @@
    "https://tullikamari.fi/tapahtumat/clash-of-dance-metal-15-01-2027/"
   ],
   [
+   "2027-01-15",
+   "",
+   "Ben’s Diapers, SaintPolis",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/bens-diapers-saintpolis"
+  ],
+  [
+   "2027-01-15",
+   "",
+   "Punk ja Yäk – Tampere: Radiopuhelimet, Räjäyttäjät, Appendix, Aino & Hajonneet, Kohu-63, Riistetyt, Saa Kiljua, Häiriköt, Voimaryhmä, Vehje",
+   "Tavara-asema",
+   "punk",
+   0,
+   "https://www.meteli.net/tapahtuma/punk-yak-tampere-radiopuhelimet-rajayttajat-appendix-aino-hajonneet-kohu-63-riistetyt-saa-kiljua-hairikot-voimaryhma-vehje"
+  ],
+  [
    "2027-01-16",
    "15:00",
    "Mauri Kunnas: Pieni tunteiden kirja",
@@ -941,6 +1184,24 @@
    "metal",
    0,
    "https://tullikamari.fi/tapahtumat/timo-kotipelto-robustik-16-01-2027/"
+  ],
+  [
+   "2027-01-16",
+   "",
+   "Penniless, Tomi Nordlund & Syvä Joki",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/penniless-tomi-nordlund-syva-joki"
+  ],
+  [
+   "2027-01-16",
+   "",
+   "Lilja Lundén, Pampulameri",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/lilja-lunden-pampulameri"
   ],
   [
    "2027-01-17",
@@ -997,6 +1258,24 @@
    "https://tullikamari.fi/tapahtumat/wolfram-support-pretty-21-01-2027/"
   ],
   [
+   "2027-01-21",
+   "",
+   "Annika Pudas, Saga Mast",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/annika-pudas-3"
+  ],
+  [
+   "2027-01-21",
+   "",
+   "Nina Kaitaranta, Hanhani",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/nina-kaitaranta-hanhani"
+  ],
+  [
    "2027-01-22",
    "19:00",
    "Suuret leffahitit",
@@ -1015,6 +1294,24 @@
    "https://tullikamari.fi/tapahtumat/krypta-flippipuisto-grillijono-k-o-22-01-2027/"
   ],
   [
+   "2027-01-22",
+   "",
+   "Radio Supernova, Tamara Luonto",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/radio-supernova-tamara-luonto"
+  ],
+  [
+   "2027-01-22",
+   "",
+   "Hilland Playboys, Hot Streaks",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/hilland-playboys-hot-streaks"
+  ],
+  [
    "2027-01-23",
    "",
    "Graveyard Johnnys (UK), Dry Tortugas (Ger), Dead Shout (UK), Rockin’ Paradox (Fin) + DJ Paha Setä: Blackbird Stomp",
@@ -1022,6 +1319,15 @@
    "electronic",
    0,
    "https://tullikamari.fi/tapahtumat/graveyard-johnnys-uk-dry-tortugas-ger-dead-shout-uk-rockin-paradox-fin-dj-paha-seta-23-01-2027/"
+  ],
+  [
+   "2027-01-23",
+   "",
+   "Joni Ekman Group, Albert",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/joni-ekman-group-albert"
   ],
   [
    "2027-01-24",
@@ -1040,6 +1346,24 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/jere-toivonen-pekka-juntunen-26-01-2027/"
+  ],
+  [
+   "2027-01-27",
+   "",
+   "Blackbird Stomp: Graveyard Johnnys (GBR), Dead Shout (GBR), Dry Tortugas (DEU), Rockin’ Paradox, DJ Paha Setä",
+   "Klubi",
+   "electronic",
+   0,
+   "https://www.meteli.net/tapahtuma/blackbird-stomp-graveyard-johnnys-gbr-dead-shout-gbr-dry-tortugas-deu-rockin-paradox-dj-paha-seta"
+  ],
+  [
+   "2027-01-27",
+   "",
+   "Markku Kanerva Bright White Light",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/markku-kanerva-bright-white-light"
   ],
   [
    "2027-01-28",
@@ -1069,6 +1393,24 @@
    "https://tullikamari.fi/tapahtumat/pekka-laine-the-enchanted-tinyhawk-bizzarro-28-01-2027/"
   ],
   [
+   "2027-01-28",
+   "",
+   "Dire Straits 50th Anniversary Show: Alchemy",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/dire-straits-50th-anniversary-show-alchemy"
+  ],
+  [
+   "2027-01-29",
+   "09:45",
+   "Open Rehearsal",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tamperefilharmonia.fi/en/tapahtuma/?event-id=6a327689a7cd070007b2df8c&date=29.01.2027&time=09.45+-+13.00"
+  ],
+  [
    "2027-01-29",
    "17:00",
    "Tampere Chamber Music: Beethovenin sonaatit 4–5",
@@ -1096,6 +1438,33 @@
    "https://tullikamari.fi/tapahtumat/block-of-flats-29-01-2027/"
   ],
   [
+   "2027-01-29",
+   "",
+   "Pauliina Kokkonen",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/pauliina-kokkonen"
+  ],
+  [
+   "2027-01-29",
+   "",
+   "The Disco Heat Kiki Ball",
+   "G Livelab Tampere",
+   "electronic",
+   0,
+   "https://www.meteli.net/tapahtuma/the-disco-heat-kiki-ball"
+  ],
+  [
+   "2027-01-29",
+   "",
+   "K40-disco: DJ:t Antti & Sami",
+   "Tavara-asema",
+   "electronic",
+   0,
+   "https://www.meteli.net/tapahtuma/k40-disco-djt-antti-sami"
+  ],
+  [
    "2027-01-30",
    "18:00",
    "Kiitos Katri Helena -konsertti",
@@ -1112,6 +1481,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/sara-ainoa-30-01-2027/"
+  ],
+  [
+   "2027-01-30",
+   "",
+   "Superposition",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/superposition-3"
   ],
   [
    "2027-02-01",
@@ -1132,6 +1510,15 @@
    "https://tullikamari.fi/tapahtumat/anu-keronen-saturnus-02-02-2027/"
   ],
   [
+   "2027-02-03",
+   "",
+   "35-vuotisjuhlakonsertti: Micke Björklöf & Blue Strip",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/35-vuotisjuhlakonsertti-micke-bjorklof-blue-strip"
+  ],
+  [
    "2027-02-04",
    "",
    "Waltari",
@@ -1139,6 +1526,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/waltari-04-02-2027/"
+  ],
+  [
+   "2027-02-04",
+   "",
+   "Maa Ilmasta, Idän Voima",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/maa-ilmasta-idan-voima"
   ],
   [
    "2027-02-05",
@@ -1186,6 +1582,15 @@
    "https://tullikamari.fi/tapahtumat/jambo-05-02-2027/"
   ],
   [
+   "2027-02-05",
+   "",
+   "Louie Blue, Pihalla",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/louie-blue-pihalla"
+  ],
+  [
    "2027-02-06",
    "18:30",
    "Pirkanmaan Saksofonifestivaali: Cannonball Lives!",
@@ -1204,6 +1609,33 @@
    "https://tullikamari.fi/tapahtumat/turmion-katilot-06-02-2027/"
   ],
   [
+   "2027-02-06",
+   "",
+   "Eve feat. Jimmy Westerlund",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/eve-feat-jimmy-westerlund"
+  ],
+  [
+   "2027-02-06",
+   "",
+   "Saamelaisten kansallispäivä: Wimme & Rinne",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/saamelaisten-kansallispaiva-wimme-rinne"
+  ],
+  [
+   "2027-02-06",
+   "",
+   "The Foreshadowing (ITA), Asphodelus",
+   "Varjobaari",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/the-foreshadowing-ita-asphodelus"
+  ],
+  [
    "2027-02-07",
    "20:00",
    "NIGHT OF FAMOUS MUSICALS",
@@ -1213,6 +1645,15 @@
    "https://www.tampere-talo.fi/tapahtuma/night-of-famous-musicals/"
   ],
   [
+   "2027-02-09",
+   "",
+   "Geoff Tate’s Operation Mindcrime (USA)",
+   "Tavara-asema",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/geoff-tates-operation-mindcrime-usa"
+  ],
+  [
    "2027-02-10",
    "20:00",
    "Trickbag (SWE)",
@@ -1220,6 +1661,33 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/trickbag-swe-10-02-2027/"
+  ],
+  [
+   "2027-02-10",
+   "",
+   "Aili Ikonen",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/aili-ikonen-5"
+  ],
+  [
+   "2027-02-11",
+   "",
+   "Aukusti Koivisto",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/aukusti-koivisto-4"
+  ],
+  [
+   "2027-02-11",
+   "",
+   "KQ Groove",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/kq-groove"
   ],
   [
    "2027-02-12",
@@ -1238,6 +1706,33 @@
    "electronic",
    0,
    "https://tullikamari.fi/tapahtumat/djs-koolla-victoria-line-slaya-bit-12-02-2027/"
+  ],
+  [
+   "2027-02-12",
+   "",
+   "Ylva Haru, Nicholas Francett",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/ylva-haru-nicholas-francett"
+  ],
+  [
+   "2027-02-12",
+   "",
+   "Ullalintulampi, Myrtsi",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/ullalintulampi-myrtsi-2"
+  ],
+  [
+   "2027-02-13",
+   "14:00",
+   "Tampere Philharmonic Orchestra presents: Jazz Club Vibes",
+   "G Livelab Tampere",
+   "classical",
+   0,
+   "https://www.tamperefilharmonia.fi/en/dynamic-event/tampere-philharmonic-orchestra-presents-jazz-club-vibes/"
   ],
   [
    "2027-02-13",
@@ -1276,6 +1771,24 @@
    "https://tullikamari.fi/tapahtumat/louna0nline-18-02-2027/"
   ],
   [
+   "2027-02-18",
+   "",
+   "Valmistaudu Rauhaan: Monna Kamu, Minja Koski, Kielo Kärkkäinen, Arto Piispanen, Eero Ojanen, Ville Rauhala",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/valmistaudu-rauhaan-monna-kamu-minja-koski-kielo-karkkainen-arto-piispanen-eero-ojanen-ville-rauhala-2"
+  ],
+  [
+   "2027-02-18",
+   "",
+   "Vimma",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/vimma"
+  ],
+  [
    "2027-02-19",
    "",
    "Lyttä & Tohtori Getto -levynjulkaisukeikka",
@@ -1292,6 +1805,42 @@
    "pop",
    0,
    "https://www.tampere-talo.fi/tapahtuma/the-69-eyes-tour-acustica-2027-2/"
+  ],
+  [
+   "2027-02-20",
+   "",
+   "U.D.O (DEU), Striker",
+   "Tavara-asema",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/u-d-o-deu-striker"
+  ],
+  [
+   "2027-02-20",
+   "",
+   "F, Orvokki",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/f-orvokki"
+  ],
+  [
+   "2027-02-20",
+   "",
+   "Trio Libre",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/trio-libre"
+  ],
+  [
+   "2027-02-20",
+   "",
+   "Marko Haavisto & Poutahaukat",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/marko-haavisto-poutahaukat-15"
   ],
   [
    "2027-02-21",
@@ -1330,6 +1879,33 @@
    "https://tullikamari.fi/tapahtumat/dynazty-swe-25-02-2027/"
   ],
   [
+   "2027-02-25",
+   "",
+   "Lee Rocker (USA), Nick Rumble & The Rockers",
+   "Tavara-asema",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/lee-rocker-usa"
+  ],
+  [
+   "2027-02-25",
+   "",
+   "Lubomyr Melnyk (UKR)",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/lubomyr-melnyk-ukr-2"
+  ],
+  [
+   "2027-02-25",
+   "",
+   "Dantchev:Domain",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/dantchevdomain"
+  ],
+  [
    "2027-02-26",
    "",
    "Mouhous: ALLES SUPA TOUR",
@@ -1339,6 +1915,33 @@
    "https://tullikamari.fi/tapahtumat/mouhous-26-02-2027/"
   ],
   [
+   "2027-02-26",
+   "",
+   "Whitechapel (USA), Sylosis (GBR), 200 Stab Wounds (USA), Tribal Gaze (USA)",
+   "Tavara-asema",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/whitechapel-usa-sylosis-gbr-200-stab-wounds-usa-tribal-gaze-usa"
+  ],
+  [
+   "2027-02-26",
+   "",
+   "Freud Marx Engels & Jung Revisited",
+   "Ihku",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/freud-marx-engels-jung-revisited-12"
+  ],
+  [
+   "2027-02-27",
+   "15:00",
+   "Puccini: Turandot",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot/"
+  ],
+  [
    "2027-02-27",
    "",
    "Mikko Alatalo & Brothers Band / Coitus Int 50 Revival, Alwari Tuohitorvi Revisited, Nolo & Rähjä, Sidi & Hermottomat: Suuri Manserock-spektaakkeli:",
@@ -1346,6 +1949,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/mikko-alatalo-brothers-band-coitus-int-50-revival-alwari-tuohitorvi-revisited-nolo-rahja-sidi-hermottomat-27-02-2027/"
+  ],
+  [
+   "2027-02-27",
+   "",
+   "Ruusut, Kastehelmi",
+   "Tavara-asema",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/ruusut-7"
   ],
   [
    "2027-03-02",
@@ -1358,12 +1970,21 @@
   ],
   [
    "2027-03-03",
-   "18:30",
-   "Puccini: Turandot",
-   "Tampere-talo",
-   "classical",
+   "",
+   "Topi Saha, PK Keränen",
+   "G Livelab Tampere",
+   "other",
    0,
-   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-3/"
+   "https://www.meteli.net/tapahtuma/topi-saha-pk-keranen"
+  ],
+  [
+   "2027-03-03",
+   "",
+   "Erki Pärnoja (EST)",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/erki-parnoja-est"
   ],
   [
    "2027-03-04",
@@ -1411,6 +2032,15 @@
    "https://tullikamari.fi/tapahtumat/huora-lahiobotox-05-03-2027/"
   ],
   [
+   "2027-03-05",
+   "",
+   "Stig, SVN-kollektiivi",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/stig-svn-kollektiivi"
+  ],
+  [
    "2027-03-06",
    "10:00",
    "Tampere Kuplii 2027",
@@ -1429,6 +2059,33 @@
    "https://tullikamari.fi/tapahtumat/mikael-gabriel-support-mikael-laurent-06-03-2027/"
   ],
   [
+   "2027-03-06",
+   "",
+   "Jonna Tervomaa, Kanerva",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/jonna-tervomaa-kanerva"
+  ],
+  [
+   "2027-03-06",
+   "",
+   "Laura Moisio",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/laura-moisio-11"
+  ],
+  [
+   "2027-03-07",
+   "",
+   "Geraint Watkins (GBR)",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/geraint-watkins-gbr"
+  ],
+  [
    "2027-03-09",
    "",
    "Sakke Kotilainen & Focus: Päivähypyt",
@@ -1438,6 +2095,24 @@
    "https://tullikamari.fi/tapahtumat/sakke-kotilainen-focus-09-03-2027/"
   ],
   [
+   "2027-03-10",
+   "",
+   "Laura Voutilainen",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/laura-voutilainen-25"
+  ],
+  [
+   "2027-03-11",
+   "",
+   "R.E.M. For The People plays Automatic For The People",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/r-e-m-for-the-people-plays-automatic-for-the-people"
+  ],
+  [
    "2027-03-12",
    "",
    "KUUMAA",
@@ -1445,6 +2120,42 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/kuumaa-12-03-2027/"
+  ],
+  [
+   "2027-03-12",
+   "",
+   "Bloodred Hourglass, Brymir, Pridian (EST)",
+   "Tavara-asema",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/bloodred-hourglass-brymir-pridian-est-2"
+  ],
+  [
+   "2027-03-12",
+   "",
+   "Ellimei, Aali",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/ellimei-aali"
+  ],
+  [
+   "2027-03-12",
+   "",
+   "King Satan, The Ghoulstars, Danger Håt",
+   "Vastavirta-klubi",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/king-satan-the-ghoulstars-danger-hat-2"
+  ],
+  [
+   "2027-03-13",
+   "",
+   "The Ghost Of Bruce Springsteen & The E Street Band",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/the-ghost-of-bruce-springsteen-the-e-street-band-9"
   ],
   [
    "2027-03-16",
@@ -1510,6 +2221,15 @@
    "https://tullikamari.fi/tapahtumat/the-halo-effect-swe-lacuna-coil-ita-omnium-gatherum-18-03-2027/"
   ],
   [
+   "2027-03-18",
+   "",
+   "Noora Louhimo",
+   "Tavara-asema",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/noora-louhimo-10"
+  ],
+  [
    "2027-03-19",
    "19:00",
    "Musikaalikonsertti: Do It Like Liza",
@@ -1538,12 +2258,39 @@
   ],
   [
    "2027-03-20",
-   "19:00",
+   "",
+   "Mikko Innanen & Aki Rissanen",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/mikko-innanen-aki-rissanen"
+  ],
+  [
+   "2027-03-20",
+   "",
+   "Jaakko Kulta",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/jaakko-kulta-18"
+  ],
+  [
+   "2027-03-20",
+   "",
+   "Mikko Kuustonen",
+   "Tavara-asema",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/mikko-kuustonen-3"
+  ],
+  [
+   "2027-03-21",
+   "14:00",
    "Black Swan",
    "Tampere-talo",
    "other",
    0,
-   "https://www.tampere-talo.fi/tapahtuma/black-swan-joutsenlammen-katketty-tarina/"
+   "https://www.tampere-talo.fi/tapahtuma/black-swan-joutsenlammen-katketty-tarina-2/"
   ],
   [
    "2027-03-21",
@@ -1582,6 +2329,15 @@
    "https://www.tampere-talo.fi/tapahtuma/taivaallisen-kaunista/"
   ],
   [
+   "2027-03-25",
+   "",
+   "Puuluup (EST)",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/puuluup-est-2"
+  ],
+  [
    "2027-03-26",
    "19:00",
    "Haloo Helsinki! – 20-vuotisjuhlakiertue 2027",
@@ -1589,6 +2345,15 @@
    "pop",
    0,
    "https://www.tampere-talo.fi/tapahtuma/haloo-helsinki-20-vuotisjuhlakiertue-2027-2/"
+  ],
+  [
+   "2027-03-26",
+   "",
+   "Stepa, Kukkatalo",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/stepa-kukkatalo"
   ],
   [
    "2027-03-27",
@@ -1607,6 +2372,24 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/miljoonasade-27-03-2027/"
+  ],
+  [
+   "2027-03-27",
+   "",
+   "Nelli Matula",
+   "Tavara-asema",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/nelli-matula-13"
+  ],
+  [
+   "2027-03-27",
+   "",
+   "Pesso, Edicti",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/pesso-edicti"
   ],
   [
    "2027-03-28",
@@ -1645,6 +2428,15 @@
    "https://www.tampere-talo.fi/tapahtuma/puolangan-pessimistien-tarpeeton-show/"
   ],
   [
+   "2027-03-31",
+   "",
+   "Dänkki Briha, Möyhy-Veikot",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/dankki-briha-moyhy-veikot"
+  ],
+  [
    "2027-04-01",
    "19:00",
    "Yölintu ja RNO – Isoissa Valoissa",
@@ -1652,6 +2444,24 @@
    "iskelma",
    0,
    "https://www.tampere-talo.fi/tapahtuma/yolintu-ja-rno-isoissa-valoissa/"
+  ],
+  [
+   "2027-04-01",
+   "",
+   "Jippu",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/jippu-8"
+  ],
+  [
+   "2027-04-02",
+   "",
+   "Muriel Grossmann Quartet (FRA)",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/muriel-grossmann-quartet-fra"
   ],
   [
    "2027-04-03",
@@ -1672,6 +2482,24 @@
    "https://www.tampere-talo.fi/tapahtuma/antti-paalanen/"
   ],
   [
+   "2027-04-03",
+   "",
+   "Misha, Hannibal & Lecters",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/misha-hannibal-lecters"
+  ],
+  [
+   "2027-04-04",
+   "",
+   "Konstan Klassikot",
+   "Messukylän työväentalo",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/konstan-klassikot-5"
+  ],
+  [
    "2027-04-06",
    "19:00",
    "Club For Five ja Ilmavoimien Big Band: Pave!",
@@ -1688,6 +2516,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/helena-lerkkanen-jani-helenius-06-04-2027/"
+  ],
+  [
+   "2027-04-08",
+   "",
+   "Charlie Hunter & Ella Feingold (USA)",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/charlie-hunter-ella-feingold-usa-2"
   ],
   [
    "2027-04-09",
@@ -1708,13 +2545,22 @@
    "https://tullikamari.fi/tapahtumat/nosso-nova-09-04-2027/"
   ],
   [
+   "2027-04-09",
+   "",
+   "Sir Elwood Duo",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/sir-elwood-duo-20"
+  ],
+  [
    "2027-04-10",
-   "14:00",
+   "18:00",
    "ABBA – Dancing Queen Show",
    "Tampere-talo",
    "other",
    0,
-   "https://www.tampere-talo.fi/tapahtuma/abba-dancing-queen-show/"
+   "https://www.tampere-talo.fi/tapahtuma/abba-dancing-queen-show-2/"
   ],
   [
    "2027-04-10",
@@ -1733,6 +2579,15 @@
    "classical",
    0,
    "https://www.tampere-talo.fi/tapahtuma/blind-symphony/"
+  ],
+  [
+   "2027-04-11",
+   "15:00",
+   "Afternoon of Fauns: Humourist & Activist",
+   "Sara Hildén Art Museum",
+   "classical",
+   0,
+   "https://www.tamperefilharmonia.fi/en/dynamic-event/afternoon-of-fauns-humourist-activist/"
   ],
   [
    "2027-04-11",
@@ -1771,6 +2626,15 @@
    "https://www.tampere-talo.fi/tapahtuma/timo-kotipelto-jarkko-ahola-voices-unleashed/"
   ],
   [
+   "2027-04-14",
+   "",
+   "Jarkko Martikainen",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/jarkko-martikainen-26"
+  ],
+  [
    "2027-04-15",
    "18:00",
    "Paula Koivuniemi 80 vuotta",
@@ -1787,6 +2651,24 @@
    "classical",
    0,
    "https://www.tampere-talo.fi/tapahtuma/mozart-ja-merenneito/"
+  ],
+  [
+   "2027-04-16",
+   "",
+   "Mariska",
+   "Tavara-asema",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/mariska-34"
+  ],
+  [
+   "2027-04-16",
+   "",
+   "Ville Ahonen",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/ville-ahonen-6"
   ],
   [
    "2027-04-17",
@@ -1814,6 +2696,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/good-boys-17-04-2027/"
+  ],
+  [
+   "2027-04-17",
+   "",
+   "Aino & Hajonneet, Sibyl Vane (EST)",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/aino-hajonneet-sibyl-vane-est"
   ],
   [
    "2027-04-18",
@@ -1879,6 +2770,15 @@
    "https://tullikamari.fi/tapahtumat/litku-klemetti-22-04-2027/"
   ],
   [
+   "2027-04-22",
+   "",
+   "Tamikrest (MLI)",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/tamikrest-mli"
+  ],
+  [
    "2027-04-23",
    "19:00",
    "Soiva katedraali",
@@ -1895,6 +2795,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/amorphis-borderland-finland-2027-23-04-2027/"
+  ],
+  [
+   "2027-04-23",
+   "",
+   "Joose Keskitalo & The Mystic Revelation of Teppo Repo",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/joose-keskitalo-the-mystic-revelation-of-teppo-repo-10"
   ],
   [
    "2027-04-24",
@@ -1915,6 +2824,24 @@
    "https://tullikamari.fi/tapahtumat/siamese-den-24-04-2027/"
   ],
   [
+   "2027-04-24",
+   "",
+   "Lizz Wright & Kenny Banks Sr. (USA)",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/lizz-wright-kenny-banks-sr-usa-2"
+  ],
+  [
+   "2027-04-24",
+   "",
+   "Vesta",
+   "Tavara-asema",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/vesta-20"
+  ],
+  [
    "2027-04-25",
    "15:00",
    "Faunien iltapäivä: Värähtelyä!",
@@ -1933,6 +2860,24 @@
    "https://www.tampere-talo.fi/tapahtuma/frozen-1-2-musiikkishow-jaalla/"
   ],
   [
+   "2027-04-28",
+   "",
+   "Curtis Salgado (USA)",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/curtis-salgado-usa-2"
+  ],
+  [
+   "2027-04-29",
+   "",
+   "Paul Oxley’s Unit (GBR/FIN)",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/paul-oxleys-unit-gbr-fin"
+  ],
+  [
    "2027-05-01",
    "15:00",
    "Vappukonsertti: Myrskyluodolta napapiirille",
@@ -1942,6 +2887,24 @@
    "https://www.tampere-talo.fi/tapahtuma/vappukonsertti-myrskyluodolta-napapiirille/"
   ],
   [
+   "2027-05-01",
+   "",
+   "Vappu: Pelle Miljoona & Pispala Punks",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/vappu-pelle-miljoona-pispala-punks-2"
+  ],
+  [
+   "2027-05-03",
+   "",
+   "In Flames (SWE), Trivium (USA), Paleface Swiss (CHE), Vola (DNK)",
+   "Nokia-areena",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/in-flames-swe-trivium-usa-paleface-swiss-che-vola-dnk"
+  ],
+  [
    "2027-05-14",
    "19:00",
    "Pastoraali ja mandariini",
@@ -1949,6 +2912,15 @@
    "classical",
    0,
    "https://www.tampere-talo.fi/tapahtuma/pastoraali-ja-mandariini/"
+  ],
+  [
+   "2027-05-14",
+   "19:30",
+   "Marko Hietala & SKOR: Music of King Crimson",
+   "Tampere-talo",
+   "pop",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/marko-hietala-skor-music-of-king-crimson/"
   ],
   [
    "2027-05-16",
@@ -2030,6 +3002,15 @@
    "pop",
    0,
    "https://www.tampere-talo.fi/tapahtuma/kansas-european-tour-2027/"
+  ],
+  [
+   "2027-06-14",
+   "19:00",
+   "Blue Öyster Cult: 55th Anniversary Tour (USA)",
+   "Tampere-talo",
+   "pop",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/blue-oyster-cult-55th-anniversary-tour-usa/"
   ]
  ]
 }
