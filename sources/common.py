@@ -153,7 +153,10 @@ def _looks_like_block_page(html, status_code=None):
         return True
     if not html:
         return True
-    sample = html[:200000].lower()
+    # A challenge shell is a few KB; a real page can carry a marker deep in
+    # inlined CSS. The meteli listing is 292 KB and contains "captcha" in a
+    # stylesheet 86 KB in, which used to veto every page it rendered.
+    sample = html[:20000].lower()
     markers = (
         "just a moment...", "checking your browser", "cf-chl-",
         "challenge-platform", "enable javascript and cookies to continue",

@@ -17,19 +17,23 @@ is free without a key at 20 requests/minute and a run needs one.
 
 The reader caches its answers per URL, including the challenge page it may have
 stored for a page before — which is why `/page/2` used to come back as
-`Just a moment...` however often it was retried, so a reader-only run published
-only page one. Sending `Cache-Control: no-cache` bypasses that entry: pages 2
-to 5 then render normally too (checked repeatedly, each page returning 30
-events that the previous page doesn't have). Page 5 is the last one — it has no
-`rel="next"` — and paging stops there, or at the first page the reader can't
-produce, keeping whatever was already parsed.
+`Just a moment...` however often it was retried. `Cache-Control: no-cache`
+makes it render the page again instead of replaying that entry.
 
-When the reader refuses the whole site (it eventually challenges every page,
-including page 1, after enough use), `api.microlink.io` renders the same URLs
-from its own addresses and returns the document HTML. Verified on page 2 while
-the reader was challenging page 1: 292 KB, 36 cards, 30 event URLs page 1 does
-not have. Its free tier is 5 URLs/day per IP, so at most
-METELI_MICROLINK_BUDGET pages per run fall back to it.
+The reader is only as good as the caller's address, though. From a GitHub
+runner it now answers every meteli URL — page one included — with a 1.4 KB
+`Just a moment...` 200 whose body *is* the challenge page. `api.microlink.io`
+renders the same URLs from its own addresses and does return the document,
+checked from a runner on all seven pages of the listing: 292-295 KB, 30 cards
+each, `rel="next"` intact. So microlink is the transport that actually feeds a
+run, and because a refusal is site-wide, one challenged page sends the rest of
+the run straight there instead of spending retries and backoff per page.
+
+Two consequences are handled explicitly. A page no transport can produce does
+not end the listing — page two failing used to drop pages 3-7 with it, so it
+takes two misses in a row to stop pagination. And a rendered page is ~292 KB
+whose inlined stylesheet contains the word "captcha", so the block-page check
+only looks at the start of a document.
 
 cloudscraper used to run ahead of both. Every one of its four attempts came
 back 403 "Just a moment...", so it only ever spent ~7 s of backoff per page.
@@ -77,7 +81,9 @@ METELI_READER = "https://r.jina.ai/"
 # and was still serving page 2 while the reader challenged page 1. Its free tier
 # is 5 URLs per day per address, so it is a rescue, not the main transport.
 METELI_MICROLINK = "https://api.microlink.io/"
-METELI_MICROLINK_BUDGET = 4
+# The Tampere listing is seven pages ("Sivu 2 7:stä"), so a run that cannot read
+# any of them directly needs one render per page plus a spare.
+METELI_MICROLINK_BUDGET = 8
 METELI_LINK_RE = re.compile(
     r"^[A-ZÅÄÖ]{2}\s+(\d{1,2})\.(\d{1,2})\.\s*(?:meteli dummy\s*)?(.+)$",
     re.IGNORECASE,
@@ -97,13 +103,19 @@ _EVENT_DATE_LINE_RE = re.compile(
 # the ~28 a strictly sequential pass took at ~8 s of render latency each.
 METELI_DETAIL_GAP = 3.1
 METELI_DETAIL_WORKERS = 5
-# The whole Tampere listing is ~190 events over 5 pages; this covers it.
+# The whole Tampere listing is ~190 events over 7 pages; this covers it.
 METELI_DETAIL_LOOKUPS = 200
+# Hard stop for pagination: the listing ends on page 7 today, so a run that
+# keeps getting an unreadable page cannot walk off the end of it forever.
+METELI_MAX_PAGES = 8
 
 _pace_lock = threading.Lock()
 _next_slot = 0.0
 _microlink_used = 0
 _microlink_lock = threading.Lock()
+# The reader refuses the whole site at once — it is the caller's address that is
+# challenged, not the path — so one refusal ends reader use for the run.
+_reader_refused = False
 
 
 def _pace():
@@ -255,6 +267,9 @@ def _fetch_via_reader(url):
     # A challenge is a normal, transient answer from the reader (it happens even
     # on pages that render fine a moment later), and it comes back as a 200, so
     # fetching alone doesn't retry it — this does.
+    global _reader_refused
+    if _reader_refused:
+        raise RuntimeError("the reader refused an earlier page this run")
     for attempt in range(3):
         resp = fetch_with_retries(
             "GET", f"{METELI_READER}{url}",
@@ -272,6 +287,7 @@ def _fetch_via_reader(url):
             return html
         if attempt < 2:
             time.sleep(5 * (attempt + 1))
+    _reader_refused = True
     raise RuntimeError("reader returned a challenge page")
 
 
@@ -381,16 +397,29 @@ def fetch_meteli():
     blocked = False
     seen_page_signatures = set()
     page_num = 1
+    misses = 0
 
-    while True:
+    while page_num <= METELI_MAX_PAGES:
         url = METELI_TAMPERE_URL if page_num == 1 else f"{METELI_TAMPERE_URL}/page/{page_num}"
         try:
             html = _fetch_meteli_page(url)
         except Exception as exc:
             log_http_error(f"meteli page {page_num}", exc)
             blocked = True
-            break
+            misses += 1
+            # One unreadable page does not end the listing: a page-two hiccup
+            # used to drop every later page with it. Two in a row means the
+            # remaining transports are gone as well, so stop paying for them.
+            if misses >= 2:
+                print(
+                    f"[meteli] {misses} listing pages in a row could not be read — stopping pagination",
+                    file=sys.stderr,
+                )
+                break
+            page_num += 1
+            continue
 
+        misses = 0
         page_events, page_signature = parse_meteli_page(html, today.year, today)
         # Stop if the site starts returning the same page repeatedly.
         # This prevents an infinite loop while still allowing the scraper
@@ -422,6 +451,12 @@ def fetch_meteli():
     # page renders makes meteli's challenge answer the *next* listing request,
     # which would cut pagination short.
     pending = [ev for ev in events if not ev.get("time")]
+    if _reader_refused and pending:
+        print(
+            "[meteli] start times skipped — the reader is refusing this run's address",
+            file=sys.stderr,
+        )
+        pending = []
     pending = pending[:METELI_DETAIL_LOOKUPS]
     lookups = 0
     timed = 0
