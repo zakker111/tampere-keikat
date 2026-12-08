@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-08 14:43 UTC",
+ "generated": "2026-12-08 19:50 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
+  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "pakkahuone": "OK",
   "keikat_live": "OK",
   "vastavirta": "OK",
-  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
   "tampere_kirjastot": "OK",
@@ -1106,8 +1106,8 @@
   ],
   [
    "2027-01-09",
-   "21:00",
-   "Jukka Nousiainen & Sini Suvanto",
+   "19:45",
+   "Jukka Nousiainen & Sini Suvanto & Ville Pirinen Combat School",
    "Klubi",
    "other",
    0,
@@ -1853,6 +1853,15 @@
   ],
   [
    "2027-02-19",
+   "19:00",
+   "Antti Paalanen, Goldielocks, Sara Siipola & UMK-klubi viisuhitteineen, dj Sara-Maaria: UMK27: PREPARTY",
+   "Pakkahuone",
+   "electronic",
+   0,
+   "https://tullikamari.fi/tapahtumat/antti-paalanen-goldielocks-sara-siipola-sikke-womma-ylex-aamu-dj-sara-maaria-19-02-2027/"
+  ],
+  [
+   "2027-02-19",
    "",
    "Lyttä & Tohtori Getto -levynjulkaisukeikka",
    "Klubi",
@@ -1868,6 +1877,15 @@
    "pop",
    0,
    "https://www.tampere-talo.fi/tapahtuma/the-69-eyes-tour-acustica-2027-2/"
+  ],
+  [
+   "2027-02-20",
+   "",
+   "UMK Viewing Party",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/umk-viewing-party-20-02-2027/"
   ],
   [
    "2027-02-20",
@@ -2464,6 +2482,15 @@
    "https://www.tampere-talo.fi/tapahtuma/rakkaudella-rauli/"
   ],
   [
+   "2027-03-28",
+   "",
+   "Kotiteollisuus",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/kotiteollisuus-28-03-2027/"
+  ],
+  [
    "2027-03-29",
    "20:00",
    "The Rock Orchestra by Candlelight",
@@ -2489,6 +2516,15 @@
    "other",
    0,
    "https://www.tampere-talo.fi/tapahtuma/puolangan-pessimistien-tarpeeton-show/"
+  ],
+  [
+   "2027-03-31",
+   "20:00",
+   "Dave Lindholm: Piikikäs ruusu -kiertue",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/dave-lindholm-31-03-2027/"
   ],
   [
    "2027-03-31",
@@ -2977,6 +3013,15 @@
    "https://www.meteli.net/tapahtuma/in-flames-swe-trivium-usa-paleface-swiss-che-vola-dnk"
   ],
   [
+   "2027-05-05",
+   "",
+   "Kuusumun Profeetta",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/kuusumun-profeetta-05-05-2027/"
+  ],
+  [
    "2027-05-14",
    "19:00",
    "Pastoraali ja mandariini",
@@ -3020,6 +3065,15 @@
    "classical",
    0,
    "https://www.tampere-talo.fi/tapahtuma/valon-ja-varjon-tango/"
+  ],
+  [
+   "2027-05-21",
+   "21:00",
+   "Screaming Thunders plays CCR & J.C. Fogerty",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/screaming-thunders-plays-ccr-j-c-fogerty-21-05-2027/"
   ],
   [
    "2027-05-22",
@@ -3074,6 +3128,15 @@
    "pop",
    0,
    "https://www.tampere-talo.fi/tapahtuma/kansas-european-tour-2027/"
+  ],
+  [
+   "2027-06-12",
+   "",
+   "Absoluuttinen Nollapiste",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/absoluuttinen-nollapiste-12-06-2027/"
   ],
   [
    "2027-06-14",
