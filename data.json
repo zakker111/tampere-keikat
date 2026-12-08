@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 21:05 UTC",
+ "generated": "2026-12-08 00:43 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
@@ -15,33 +15,6 @@
  },
  "carried_over": {},
  "events": [
-  [
-   "2026-12-07",
-   "14:00",
-   "Joulukuun Teetanssit",
-   "Tampere-talo",
-   "other",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/joulukuun-teetanssit/"
-  ],
-  [
-   "2026-12-07",
-   "18:00",
-   "Mika Kares: Jouluiset yhteislaulut",
-   "Tampere-talo",
-   "other",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/mika-kares-jouluiset-yhteislaulut/"
-  ],
-  [
-   "2026-12-07",
-   "18:00",
-   "Diandra - Kerran joulukuun aikaan",
-   "Tampereen Tuomiokirkko",
-   "other",
-   0,
-   "https://keikat.live/keikka/11154-diandra-kerran-joulukuun-aikaan"
-  ],
   [
    "2026-12-08",
    "20:00",
@@ -71,12 +44,30 @@
   ],
   [
    "2026-12-09",
+   "18:00",
+   "Runopikkujoulut",
+   "Onda Music & Arts Café",
+   "other",
+   0,
+   "https://keikat.live/keikka/10581-runopikkujoulut"
+  ],
+  [
+   "2026-12-09",
    "20:00",
    "MUSAVISA",
    "Terassi Pub Yläkerta",
    "other",
    1,
    "https://www.vastavirta.net"
+  ],
+  [
+   "2026-12-09",
+   "",
+   "Tango-Guitar-Flamenco Week: Janne Malinen",
+   "Finlaysonin kirkko",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/tango-guitar-flamenco-week-janne-malinen"
   ],
   [
    "2026-12-10",
@@ -131,6 +122,15 @@
    "other",
    0,
    "https://www.meteli.net/tapahtuma/bucket-kotirauha-npc"
+  ],
+  [
+   "2026-12-10",
+   "",
+   "Calla",
+   "Nekalan Kulttuurikeskus Nekalab",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/calla-3"
   ],
   [
    "2026-12-10",
@@ -684,6 +684,15 @@
   [
    "2026-12-18",
    "",
+   "Live Music Afterwork: Henri Aalto",
+   "Pub Simon",
+   "other",
+   1,
+   "https://www.meteli.net/tapahtuma/live-music-afterwork-henri-aalto"
+  ],
+  [
+   "2026-12-18",
+   "",
    "NO HOPE FOR MANKIND part XII – Automated Downfall",
    "Desibeli tapahtumat",
    "other",
@@ -1013,24 +1022,6 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/fleshgod-apocalypse-ita-assemble-the-chariots-whispered-fear-of-domination-kneel-before-the-death-08-01-2027/"
-  ],
-  [
-   "2027-01-08",
-   "",
-   "Talvihelvetti: Fleshgod Apocalypse (ITA), Assemble The Chariots, Whispered, Fear Of Domination, Kneel Before The Death",
-   "Tavara-asema",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/talvihelvetti-fleshgod-apocalypse-ita-assemble-the-chariots-whispered-fear-of-domination-kneel-before-the-death"
-  ],
-  [
-   "2027-01-08",
-   "",
-   "Marjo Leinonen & BubliCans",
-   "G Livelab Tampere",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/marjo-leinonen-bublicans-5"
   ],
   [
    "2027-01-09",
@@ -1934,6 +1925,15 @@
   ],
   [
    "2027-02-27",
+   "15:00",
+   "Puccini: Turandot",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-2/"
+  ],
+  [
+   "2027-02-27",
    "",
    "Mikko Alatalo & Brothers Band / Coitus Int 50 Revival, Alwari Tuohitorvi Revisited, Nolo & Rähjä, Sidi & Hermottomat: Suuri Manserock-spektaakkeli:",
    "Pakkahuone",
@@ -2138,15 +2138,6 @@
    "other",
    0,
    "https://www.meteli.net/tapahtuma/king-satan-the-ghoulstars-danger-hat-2"
-  ],
-  [
-   "2027-03-13",
-   "15:00",
-   "Puccini: Turandot",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-7/"
   ],
   [
    "2027-03-13",
