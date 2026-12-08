@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-08 00:43 UTC",
+ "generated": "2026-12-08 04:36 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
-  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "pakkahuone": "OK",
   "keikat_live": "OK",
+  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "vastavirta": "OK",
   "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
@@ -1930,7 +1930,7 @@
    "Tampere-talo",
    "classical",
    0,
-   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-2/"
+   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot/"
   ],
   [
    "2027-02-27",
@@ -2546,12 +2546,12 @@
   ],
   [
    "2027-04-10",
-   "18:00",
+   "14:00",
    "ABBA – Dancing Queen Show",
    "Tampere-talo",
    "other",
    0,
-   "https://www.tampere-talo.fi/tapahtuma/abba-dancing-queen-show-2/"
+   "https://www.tampere-talo.fi/tapahtuma/abba-dancing-queen-show/"
   ],
   [
    "2027-04-10",
