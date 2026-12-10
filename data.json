@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 05:57 UTC",
+ "generated": "2026-12-10 18:31 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
@@ -520,6 +520,15 @@
    "https://kohokohdat.fi/tampere/tapahtuma/elvis-christmas-joulukonsertti-aron-three-decades/"
   ],
   [
+   "2026-12-14",
+   "",
+   "Laulajien Joulu: Mieskuoro Laulajat",
+   "Aleksanterin kirkko",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/laulajien-joulu-mieskuoro-laulajat"
+  ],
+  [
    "2026-12-15",
    "19:00",
    "Leavings-orkesteri solistinaan Timo Rautiainen: Varasteleva joulupukki",
@@ -599,6 +608,15 @@
    "other",
    0,
    "https://www.meteli.net/tapahtuma/lauluntekijayhdistys-kertsi-ryn-juhlaklubi-miljoonasade-duo-nina-kaitaranta-fer"
+  ],
+  [
+   "2026-12-16",
+   "",
+   "Motown Christmas: Ina Forsman",
+   "TTT-Klubi",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/motown-christmas-ina-forsman"
   ],
   [
    "2026-12-17",
@@ -2132,15 +2150,6 @@
   ],
   [
    "2027-02-27",
-   "15:00",
-   "Puccini: Turandot",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot/"
-  ],
-  [
-   "2027-02-27",
    "",
    "Mikko Alatalo & Brothers Band / Coitus Int 50 Revival, Alwari Tuohitorvi Revisited, Nolo & Rähjä, Sidi & Hermottomat: Suuri Manserock-spektaakkeli:",
    "Pakkahuone",
@@ -2259,15 +2268,6 @@
   [
    "2027-03-06",
    "",
-   "Jonna Tervomaa, Kanerva",
-   "G Livelab Tampere",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/jonna-tervomaa-kanerva"
-  ],
-  [
-   "2027-03-06",
-   "",
    "Laura Moisio",
    "Telakka",
    "other",
@@ -2300,6 +2300,15 @@
    "other",
    0,
    "https://www.meteli.net/tapahtuma/laura-voutilainen-25"
+  ],
+  [
+   "2027-03-11",
+   "18:30",
+   "Puccini: Turandot",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-6/"
   ],
   [
    "2027-03-11",
@@ -2798,12 +2807,12 @@
   ],
   [
    "2027-04-10",
-   "18:00",
+   "14:00",
    "ABBA – Dancing Queen Show",
    "Tampere-talo",
    "other",
    0,
-   "https://www.tampere-talo.fi/tapahtuma/abba-dancing-queen-show-2/"
+   "https://www.tampere-talo.fi/tapahtuma/abba-dancing-queen-show/"
   ],
   [
    "2027-04-10",
@@ -3245,6 +3254,15 @@
    "classical",
    0,
    "https://www.tampere-talo.fi/tapahtuma/kauden-paatos-mahler-iii/"
+  ],
+  [
+   "2027-05-29",
+   "19:00",
+   "The Music of Fleetwood Mac by Candlelight",
+   "Tampere-talo",
+   "pop",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/the-music-of-fleetwood-mac-by-candlelight-2/"
   ],
   [
    "2027-05-29",
