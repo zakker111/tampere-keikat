@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11 07:55 UTC",
+ "generated": "2026-12-11 19:44 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
+  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "pakkahuone": "OK",
   "keikat_live": "OK",
   "vastavirta": "OK",
-  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
   "tampere_kirjastot": "OK",
@@ -221,6 +221,15 @@
    "other",
    0,
    "https://www.meteli.net/tapahtuma/tackle-dnk-aivolavistys-teresa-banks-novembersoundsbetter"
+  ],
+  [
+   "2026-12-11",
+   "",
+   "Harri Järvinen ja Susiturkki",
+   "Bar Vilho",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/harri-jarvinen-ja-susiturkki"
   ],
   [
    "2026-12-11",
@@ -756,6 +765,15 @@
   [
    "2026-12-18",
    "",
+   "Joululaulut: Johanna Debreczeni",
+   "Bar K",
+   "other",
+   1,
+   "https://www.meteli.net/tapahtuma/joululaulut-johanna-debreczeni"
+  ],
+  [
+   "2026-12-18",
+   "",
    "NO HOPE FOR MANKIND part XII – Automated Downfall",
    "Desibeli tapahtumat",
    "other",
@@ -959,6 +977,15 @@
    "other",
    1,
    "https://www.meteli.net/tapahtuma/wallun-pikkuperjantai-klubi-jussi-selo"
+  ],
+  [
+   "2026-12-25",
+   "",
+   "Live Music Afterwork: Riika & Dad",
+   "Pub Simon",
+   "other",
+   1,
+   "https://www.meteli.net/tapahtuma/live-music-afterwork-riika-dad"
   ],
   [
    "2026-12-26",
@@ -1348,6 +1375,15 @@
    "https://www.meteli.net/tapahtuma/lilja-lunden-pampulameri"
   ],
   [
+   "2027-01-16",
+   "",
+   "Harri Järvinen ja Susiturkki",
+   "Aikalisä Sport & Music Bar",
+   "other",
+   1,
+   "https://www.meteli.net/tapahtuma/harri-jarvinen-ja-susiturkki-2"
+  ],
+  [
    "2027-01-17",
    "15:00",
    "Magic Symphony",
@@ -1465,15 +1501,6 @@
    "https://tullikamari.fi/tapahtumat/graveyard-johnnys-uk-dry-tortugas-ger-dead-shout-uk-rockin-paradox-fin-dj-paha-seta-23-01-2027/"
   ],
   [
-   "2027-01-23",
-   "",
-   "Joni Ekman Group, Albert",
-   "Telakka",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/joni-ekman-group-albert"
-  ],
-  [
    "2027-01-24",
    "19:00",
    "Pjotr Tšaikovski – Joutsenlampi",
@@ -1490,15 +1517,6 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/jere-toivonen-pekka-juntunen-26-01-2027/"
-  ],
-  [
-   "2027-01-27",
-   "",
-   "Blackbird Stomp: Graveyard Johnnys (GBR), Dead Shout (GBR), Dry Tortugas (DEU), Rockin’ Paradox, DJ Paha Setä",
-   "Klubi",
-   "electronic",
-   0,
-   "https://www.meteli.net/tapahtuma/blackbird-stomp-graveyard-johnnys-gbr-dead-shout-gbr-dry-tortugas-deu-rockin-paradox-dj-paha-seta"
   ],
   [
    "2027-01-27",
@@ -1645,15 +1663,6 @@
    "https://www.meteli.net/tapahtuma/superposition-3"
   ],
   [
-   "2027-02-01",
-   "14:00",
-   "Teetanssit 2027",
-   "Tampere-talo",
-   "other",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/teetanssit-18/"
-  ],
-  [
    "2027-02-02",
    "",
    "Anu Keronen & Saturnus: Päivähypyt",
@@ -1719,11 +1728,11 @@
   [
    "2027-02-05",
    "",
-   "Von Hertzen Brothers, Moon Shot",
+   "Von Hertzen Brothers, Moon Shot, Empire Strikes",
    "Pakkahuone",
    "other",
    0,
-   "https://tullikamari.fi/tapahtumat/von-hertzen-brothers-moon-shot-05-02-2027/"
+   "https://tullikamari.fi/tapahtumat/von-hertzen-brothers-moon-shot-empire-strikes-05-02-2027/"
   ],
   [
    "2027-02-05",
@@ -2041,6 +2050,15 @@
    "https://tullikamari.fi/tapahtumat/tarja-turunen-support-lily-lowe-nor-symphonity-cze-23-02-2027/"
   ],
   [
+   "2027-02-24",
+   "",
+   "Perc@Konsa: Takomo Percussion, Osuma Ensemble, Majaoja Perc-ens",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/perckonsa-takomo-percussion-osuma-ensemble-majaoja-perc-ens"
+  ],
+  [
    "2027-02-25",
    "18:00",
    "Finlanders & Tanssinopetus: Tanssit",
@@ -2140,6 +2158,15 @@
    "https://www.meteli.net/tapahtuma/ruusut-7"
   ],
   [
+   "2027-02-27",
+   "",
+   "Svartkonst (SWE)",
+   "Varjobaari",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/svartkonst-swe"
+  ],
+  [
    "2027-03-02",
    "",
    "Risto Nevala Duo: Päivähypyt",
@@ -2156,15 +2183,6 @@
    "other",
    0,
    "https://www.meteli.net/tapahtuma/topi-saha-pk-keranen"
-  ],
-  [
-   "2027-03-03",
-   "",
-   "Erki Pärnoja (EST)",
-   "Telakka",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/erki-parnoja-est"
   ],
   [
    "2027-03-04",
@@ -2210,15 +2228,6 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/huora-lahiobotox-05-03-2027/"
-  ],
-  [
-   "2027-03-05",
-   "",
-   "Stig, SVN-kollektiivi",
-   "G Livelab Tampere",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/stig-svn-kollektiivi"
   ],
   [
    "2027-03-06",
@@ -2948,6 +2957,15 @@
    "classical",
    0,
    "https://www.tampere-talo.fi/tapahtuma/storgards-avanti-weill-berg/"
+  ],
+  [
+   "2027-04-21",
+   "",
+   "Honey B. & T-Bones: Supernova -levynjulkaisukiertue",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/honey-b-t-bones-21-04-2027/"
   ],
   [
    "2027-04-22",
