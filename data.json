@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-11 00:22 UTC",
+ "generated": "2026-12-11 04:37 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
-  "tampere_filharmonia": "NO_EVENTS_OR_PARSE_FAILURE",
-  "pakkahuone": "OK",
   "puistokonsertit": "NO_UPCOMING_EVENTS",
+  "pakkahuone": "OK",
   "keikat_live": "OK",
   "vastavirta": "OK",
   "tampere_talo": "OK",
+  "tampere_filharmonia": "OK",
   "tampere_kirjastot": "OK",
   "meteli": "OK",
   "kohokohdat": "OK"
@@ -117,11 +117,11 @@
   [
    "2026-12-11",
    "20:30",
-   "D1VARI TOUR",
+   "D1VARI TOUR: D1DANI, koira, ROSLUV, nonexx, internet soulja",
    "Tullikamarin Klubi",
    "hiphop",
    0,
-   "https://keikat.live/keikka/8069-d1vari-tour"
+   "https://keikat.live/keikka/8069-d1vari-tour-d1dani-koira-rosluv-nonexx-internet-soulja"
   ],
   [
    "2026-12-11",
@@ -1547,6 +1547,15 @@
   ],
   [
    "2027-01-29",
+   "09:45",
+   "Open Rehearsal",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tamperefilharmonia.fi/en/tapahtuma/?event-id=6a327689a7cd070007b2df8c&date=29.01.2027&time=09.45+-+13.00"
+  ],
+  [
+   "2027-01-29",
    "17:00",
    "Tampere Chamber Music: Beethovenin sonaatit 4–5",
    "Tampere-talo",
@@ -1880,21 +1889,21 @@
   ],
   [
    "2027-02-13",
+   "14:00",
+   "Tampere Philharmonic Orchestra presents: Jazz Club Vibes",
+   "G Livelab Tampere",
+   "classical",
+   0,
+   "https://www.tamperefilharmonia.fi/en/dynamic-event/tampere-philharmonic-orchestra-presents-jazz-club-vibes/"
+  ],
+  [
+   "2027-02-13",
    "20:00",
    "Kaseva",
    "Klubi",
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/kaseva-starck-13-02-2027/"
-  ],
-  [
-   "2027-02-13",
-   "",
-   "Filharmonikot jazzklubitunnelmissa: Tampere Filharmonia",
-   "G Livelab Tampere",
-   "classical",
-   0,
-   "https://www.meteli.net/tapahtuma/filharmonikot-jazzklubitunnelmissa-tampere-filharmonia"
   ],
   [
    "2027-02-16",
@@ -2132,15 +2141,6 @@
   ],
   [
    "2027-03-03",
-   "18:30",
-   "Puccini: Turandot",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-3/"
-  ],
-  [
-   "2027-03-03",
    "",
    "Topi Saha, PK Keränen",
    "G Livelab Tampere",
@@ -2219,6 +2219,15 @@
    "festival",
    0,
    "https://www.tampere-talo.fi/tapahtuma/tampere-kuplii-2027-2/"
+  ],
+  [
+   "2027-03-06",
+   "15:00",
+   "Puccini: Turandot",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-4/"
   ],
   [
    "2027-03-06",
@@ -2768,6 +2777,15 @@
    "classical",
    0,
    "https://www.tampere-talo.fi/tapahtuma/blind-symphony/"
+  ],
+  [
+   "2027-04-11",
+   "15:00",
+   "Afternoon of Fauns: Humourist & Activist",
+   "Sara Hildén Art Museum",
+   "classical",
+   0,
+   "https://www.tamperefilharmonia.fi/en/dynamic-event/afternoon-of-fauns-humourist-activist/"
   ],
   [
    "2027-04-11",
