@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-11 04:37 UTC",
+ "generated": "2026-12-11 07:55 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
-  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "pakkahuone": "OK",
   "keikat_live": "OK",
   "vastavirta": "OK",
-  "tampere_talo": "OK",
+  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "tampere_filharmonia": "OK",
+  "tampere_talo": "OK",
   "tampere_kirjastot": "OK",
   "meteli": "OK",
   "kohokohdat": "OK"
@@ -2114,6 +2114,15 @@
   ],
   [
    "2027-02-27",
+   "15:00",
+   "Puccini: Turandot",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot/"
+  ],
+  [
+   "2027-02-27",
    "",
    "Mikko Alatalo & Brothers Band / Coitus Int 50 Revival, Alwari Tuohitorvi Revisited, Nolo & Rähjä, Sidi & Hermottomat: Suuri Manserock-spektaakkeli:",
    "Pakkahuone",
@@ -2219,15 +2228,6 @@
    "festival",
    0,
    "https://www.tampere-talo.fi/tapahtuma/tampere-kuplii-2027-2/"
-  ],
-  [
-   "2027-03-06",
-   "15:00",
-   "Puccini: Turandot",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-4/"
   ],
   [
    "2027-03-06",
