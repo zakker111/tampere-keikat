@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-12 04:24 UTC",
+ "generated": "2026-12-12 07:59 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
-  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "pakkahuone": "OK",
   "keikat_live": "OK",
+  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "vastavirta": "OK",
   "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
@@ -383,15 +383,6 @@
    "other",
    0,
    "https://www.meteli.net/tapahtuma/motown-christmas-ina-forsman"
-  ],
-  [
-   "2026-12-16",
-   "",
-   "Jannan Joulu",
-   "Tampereen Tuomiokirkko",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/jannan-joulu-15"
   ],
   [
    "2026-12-17",
@@ -1943,6 +1934,15 @@
   ],
   [
    "2027-02-27",
+   "15:00",
+   "Puccini: Turandot",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot/"
+  ],
+  [
+   "2027-02-27",
    "",
    "Mikko Alatalo & Brothers Band / Coitus Int 50 Revival, Alwari Tuohitorvi Revisited, Nolo & Rähjä, Sidi & Hermottomat: Suuri Manserock-spektaakkeli:",
    "Pakkahuone",
@@ -2075,15 +2075,6 @@
    "other",
    0,
    "https://www.meteli.net/tapahtuma/laura-voutilainen-25"
-  ],
-  [
-   "2027-03-11",
-   "18:30",
-   "Puccini: Turandot",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-6/"
   ],
   [
    "2027-03-11",
