@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-12 07:59 UTC",
+ "generated": "2026-12-12 18:23 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
   "pakkahuone": "OK",
-  "keikat_live": "OK",
   "puistokonsertit": "NO_UPCOMING_EVENTS",
+  "keikat_live": "OK",
   "vastavirta": "OK",
   "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
@@ -15,15 +15,6 @@
  },
  "carried_over": {},
  "events": [
-  [
-   "2026-12-12",
-   "11:00",
-   "Reissu-Rulla: Palago-duon konsertti ja työpaja",
-   "Tesoman kirjasto",
-   "classical",
-   1,
-   "https://tapahtumat.tampere.fi/fi-FI/page/6a918e98d1f6e50007be386e"
-  ],
   [
    "2026-12-12",
    "15:00",
@@ -468,7 +459,7 @@
   [
    "2026-12-18",
    "19:00",
-   "Moppi, Topi Korhonen Kerho, Oudot Ajat",
+   "Oudot Ajat (21.15), Moppi akustinen yhtye (20.15), Topi Korhonen Kerho (19.15)",
    "Terassi Pub Yläkerta",
    "other",
    1,
@@ -617,6 +608,15 @@
    "other",
    1,
    "https://www.vastavirta.net"
+  ],
+  [
+   "2026-12-19",
+   "21:00",
+   "RAP-AKATEMIA presents X-MAS SPECIAL :  Nelikasi, Quijo + Karuin + TRA support: MAAN4LAI$€T",
+   "Vastavirta-Klubi",
+   "hiphop",
+   0,
+   "https://www.facebook.com/events/1956829255446616/"
   ],
   [
    "2026-12-19",
@@ -1907,6 +1907,15 @@
   ],
   [
    "2027-02-26",
+   "19:00",
+   "Turandotin jalanjäljissä – oopperasäveltäjien kamarimusiikkihelmet",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/turandotin-jalanjaljissa/"
+  ],
+  [
+   "2027-02-26",
    "",
    "Mouhous: ALLES SUPA TOUR",
    "Pakkahuone",
@@ -1931,15 +1940,6 @@
    "other",
    0,
    "https://www.meteli.net/tapahtuma/freud-marx-engels-jung-revisited-12"
-  ],
-  [
-   "2027-02-27",
-   "15:00",
-   "Puccini: Turandot",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot/"
   ],
   [
    "2027-02-27",
@@ -2039,6 +2039,15 @@
    "festival",
    0,
    "https://www.tampere-talo.fi/tapahtuma/tampere-kuplii-2027-2/"
+  ],
+  [
+   "2027-03-06",
+   "15:00",
+   "Puccini: Turandot",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-4/"
   ],
   [
    "2027-03-06",
