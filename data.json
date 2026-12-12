@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11 19:44 UTC",
+ "generated": "2026-12-12 00:44 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
-  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "pakkahuone": "OK",
   "keikat_live": "OK",
   "vastavirta": "OK",
+  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
   "tampere_kirjastot": "OK",
@@ -15,231 +15,6 @@
  },
  "carried_over": {},
  "events": [
-  [
-   "2026-12-11",
-   "18:00",
-   "Stage 13: Zen Wave, Niittyhumala",
-   "Pellavatehtaankatu 4",
-   "jazz",
-   0,
-   "https://keikat.live/keikka/10486-stage-13-zen-wave-niittyhumala"
-  ],
-  [
-   "2026-12-11",
-   "18:00",
-   "Kartanon Jouluiltamat",
-   "Hiedanranta",
-   "folk",
-   0,
-   "https://keikat.live/keikka/11155-kartanon-jouluiltamat"
-  ],
-  [
-   "2026-12-11",
-   "18:30",
-   "Uusi SHOW MUST GO ON – Music by Queen",
-   "Tampere-talo",
-   "other",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/uusi-show-must-go-on-music-by-queen/"
-  ],
-  [
-   "2026-12-11",
-   "19:00",
-   "Waltteri Torikka & Tampere Filharmonia: Joulukonsertti",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/waltteri-torikka-tampere-filharmonia-joulukonsertti/"
-  ],
-  [
-   "2026-12-11",
-   "19:00",
-   "Luxury Toys (levyjulkkarit) + Jann Wilde & The Neon Comets",
-   "G Livelab",
-   "rock",
-   0,
-   "https://keikat.live/keikka/2175-luxury-toys-levyjulkkarit-jann-wilde-the-neon-comets"
-  ],
-  [
-   "2026-12-11",
-   "20:00",
-   "ONEVIOLIN -joulukonsertti",
-   "Pakkahuone",
-   "other",
-   0,
-   "https://tullikamari.fi/tapahtumat/oneviolin-joulukonsertti-11-12-2026/"
-  ],
-  [
-   "2026-12-11",
-   "20:00",
-   "ONEVIOLIN -joulukonsertti",
-   "Tullikamarin Klubi",
-   "classical",
-   0,
-   "https://keikat.live/keikka/8068-oneviolin-joulukonsertti"
-  ],
-  [
-   "2026-12-11",
-   "20:00",
-   "HAEXLER [GER], SUITSUKE, MIELIVALTA, DEHUMANISAATIO",
-   "Vastavirta-Klubi",
-   "other",
-   0,
-   "https://keikat.live/keikka/9965-haexler-ger-suitsuke-mielivalta-dehumanisaatio"
-  ],
-  [
-   "2026-12-11",
-   "20:00",
-   "Haexler (ger) (23.00), Suitsuke (22.20), Dehumanisaatio (21.30), Mielivalta (21.00), Älyämpäri (20.30)",
-   "Vastavirta-Klubi",
-   "other",
-   0,
-   "https://www.facebook.com/events/1085542334482215"
-  ],
-  [
-   "2026-12-11",
-   "20:00",
-   "Taneli Harma (20.00), KoKuFa jama (21.00)",
-   "Terassi Pub Yläkerta",
-   "other",
-   1,
-   "https://facebook.com/events/s/taneli-harma-ja-kokufa-jama-va/4730841507195951/"
-  ],
-  [
-   "2026-12-11",
-   "20:30",
-   "D1DANI, koira, ROSLUV, nonexx, internet soulja: D1VARI TOUR",
-   "Klubi",
-   "other",
-   0,
-   "https://tullikamari.fi/tapahtumat/d1dani-koira-rosluv-nonexx-internet-soulja-11-12-2026/"
-  ],
-  [
-   "2026-12-11",
-   "20:30",
-   "D1VARI TOUR: D1DANI, koira, ROSLUV, nonexx, internet soulja",
-   "Tullikamarin Klubi",
-   "hiphop",
-   0,
-   "https://keikat.live/keikka/8069-d1vari-tour-d1dani-koira-rosluv-nonexx-internet-soulja"
-  ],
-  [
-   "2026-12-11",
-   "20:30",
-   "TACKLE(DK), Aivolävistys, Teresa Banks, Novembersoundsbetter",
-   "Kulttuurikeskus Maanalainen",
-   "punk",
-   0,
-   "https://keikat.live/keikka/10400-tackle-dk-aivolavistys-teresa-banks-novembersoundsbetter"
-  ],
-  [
-   "2026-12-11",
-   "21:00",
-   "Sidi & The Crayons",
-   "Katubaari Axu",
-   "blues",
-   0,
-   "https://keikat.live/keikka/10036-sidi-the-crayons"
-  ],
-  [
-   "2026-12-11",
-   "22:30",
-   "Reino Nordin",
-   "Bar Ihku Tampere",
-   "other",
-   0,
-   "https://keikat.live/keikka/5838-reino-nordin"
-  ],
-  [
-   "2026-12-11",
-   "23:00",
-   "Rataklubi DJ Sara-Maaria",
-   "Tavara-asema",
-   "hiphop",
-   0,
-   "https://keikat.live/keikka/11370-rataklubi-dj-sara-maaria"
-  ],
-  [
-   "2026-12-11",
-   "23:00",
-   "Vastavirta Nights: DJ Dvadoo, DJ Mänty, Niko Ikon, Sin-Kal-Zón",
-   "Vastavirta-Klubi",
-   "electronic",
-   0,
-   "https://keikat.live/keikka/11516-vastavirta-nights-dj-dvadoo-dj-manty-niko-ikon-sin-kal-z-n"
-  ],
-  [
-   "2026-12-11",
-   "23:00",
-   "VASTAVIRTA NIGHTS : DJ MÄNTY, NIKO IKON, SIN-KAL-ZÓN",
-   "Vastavirta-Klubi",
-   "electronic",
-   1,
-   "https://www.facebook.com/events/1520898466523488/"
-  ],
-  [
-   "2026-12-11",
-   "",
-   "DJ:t Rony Rex, Rico Tubbs, Cream: Bass Station",
-   "Klubi",
-   "electronic",
-   0,
-   "https://tullikamari.fi/tapahtumat/djt-rony-rex-rico-tubbs-cream-11-12-2026/"
-  ],
-  [
-   "2026-12-11",
-   "",
-   "Reino Nordin",
-   "Ihku",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/reino-nordin-13"
-  ],
-  [
-   "2026-12-11",
-   "",
-   "Are & Kriso",
-   "Telakka",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/are-kriso-4"
-  ],
-  [
-   "2026-12-11",
-   "",
-   "Aavikko – Ydintalvi: Green King, Meteor Vortex, Malamute",
-   "Bar Kotelo",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/aavikko-ydintalvi-green-king-meteor-vortex-malamute"
-  ],
-  [
-   "2026-12-11",
-   "",
-   "Tackle (DNK), Aivolävistys, Teresa Banks, Novembersoundsbetter",
-   "Maanalainen",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/tackle-dnk-aivolavistys-teresa-banks-novembersoundsbetter"
-  ],
-  [
-   "2026-12-11",
-   "",
-   "Harri Järvinen ja Susiturkki",
-   "Bar Vilho",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/harri-jarvinen-ja-susiturkki"
-  ],
-  [
-   "2026-12-11",
-   "",
-   "ONEVIOLIN -joulukonsertti Tampereella",
-   "Tampereen Tullikamari KEIKAT",
-   "other",
-   0,
-   "https://kohokohdat.fi/tampere/tapahtuma/oneviolin-joulukonsertti-tampereella/"
-  ],
   [
    "2026-12-12",
    "11:00",
@@ -418,7 +193,7 @@
    "Vastavirta-Klubi",
    "other",
    1,
-   "https://www.vastavirta.net"
+   "https://facebook.com/events/s/meilla-on-acid-kotona/1999923447349558/"
   ],
   [
    "2026-12-12",
@@ -458,12 +233,30 @@
   ],
   [
    "2026-12-13",
+   "18:00",
+   "FIRy It Up: Englanninkielistä improvisaatiota Teerenpelissä",
+   "Teerenpeli",
+   "other",
+   0,
+   "https://keikat.live/keikka/10221-firy-it-up-englanninkielista-improvisaatiota-teerenpelissa"
+  ],
+  [
+   "2026-12-13",
    "19:00",
    "VESALA – Laulumailla-konserttisalikiertue 2026",
    "Tampere-talo",
    "pop",
    0,
    "https://www.tampere-talo.fi/tapahtuma/vesala-laulumailla-konserttisalikiertue-2026/"
+  ],
+  [
+   "2026-12-13",
+   "21:00",
+   "Salibandyn MM-kisojen päätösbileet K-18",
+   "Oluthuone Panimomestari",
+   "other",
+   0,
+   "https://keikat.live/keikka/11678-salibandyn-mm-kisojen-paatosbileet-k-18"
   ],
   [
    "2026-12-13",
@@ -2248,6 +2041,15 @@
    "https://tullikamari.fi/tapahtumat/mikael-gabriel-support-mikael-laurent-06-03-2027/"
   ],
   [
+   "2027-03-07",
+   "",
+   "Geraint Watkins (GBR)",
+   "Telakka",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/geraint-watkins-gbr"
+  ],
+  [
    "2027-03-09",
    "",
    "Sakke Kotilainen & Focus: Päivähypyt",
@@ -2408,6 +2210,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/lasten-hautausmaa-himanes-19-03-2027/"
+  ],
+  [
+   "2027-03-19",
+   "",
+   "Jemina, Hene Jääsalo",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/jemina-hene-jaasalo"
   ],
   [
    "2027-03-20",
@@ -2653,6 +2464,15 @@
    "https://www.meteli.net/tapahtuma/portion-boys-28"
   ],
   [
+   "2027-04-02",
+   "",
+   "Aatulove, Ruletti",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/aatulove-ruletti"
+  ],
+  [
    "2027-04-03",
    "19:00",
    "Niko Kivelä: SANANVAPAUS (K16)",
@@ -2682,7 +2502,7 @@
   [
    "2027-04-03",
    "",
-   "Ursus Factory",
+   "Ursus Factory 555",
    "Tavara-asema",
    "other",
    0,
@@ -2779,6 +2599,15 @@
    "https://tullikamari.fi/tapahtumat/vesala-10-04-2027/"
   ],
   [
+   "2027-04-10",
+   "",
+   "Michael Bleu",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/michael-bleu-8"
+  ],
+  [
    "2027-04-11",
    "15:00",
    "Blind Symphony",
@@ -2858,6 +2687,15 @@
    "other",
    0,
    "https://www.meteli.net/tapahtuma/happoradio-55"
+  ],
+  [
+   "2027-04-15",
+   "",
+   "Joku Iiris, M.I. Laine & Sortumavaara",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/joku-iiris-m-i-laine-sortumavaara"
   ],
   [
    "2027-04-16",
