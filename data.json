@@ -1,154 +1,28 @@
 {
- "generated": "2026-12-12 23:19 UTC",
+ "generated": "2026-12-13 03:07 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
-  "tampere_filharmonia": "NO_EVENTS_OR_PARSE_FAILURE",
-  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "pakkahuone": "OK",
+  "puistokonsertit": "NO_UPCOMING_EVENTS",
+  "vastavirta": "OK",
   "keikat_live": "OK",
+  "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
   "tampere_kirjastot": "OK",
   "meteli": "OK",
-  "vastavirta": "NO_EVENTS_OR_PARSE_FAILURE",
   "kohokohdat": "OK"
  },
  "carried_over": {},
  "events": [
   [
-   "2026-12-12",
+   "2026-12-13",
    "14:30",
    "931 All Ages Matinea",
    "Vastavirta-Klubi",
    "punk",
    0,
    "https://keikat.live/keikka/11756-931-all-ages-matinea"
-  ],
-  [
-   "2026-12-12",
-   "17:00",
-   "Joululaulut Stadionilla",
-   "Tammelan Stadion",
-   "other",
-   0,
-   "https://kohokohdat.fi/tampere/tapahtuma/joululaulut-stadionilla/"
-  ],
-  [
-   "2026-12-12",
-   "18:00",
-   "FIRy It Up: Englanninkielistä improvisaatiota Teerenpelissä",
-   "Teerenpeli",
-   "other",
-   0,
-   "https://keikat.live/keikka/10221-firy-it-up-englanninkielista-improvisaatiota-teerenpelissa"
-  ],
-  [
-   "2026-12-12",
-   "19:00",
-   "A.W. Yrjänä",
-   "Klubi",
-   "other",
-   0,
-   "https://tullikamari.fi/tapahtumat/a-w-yrjana-12-12-2026/"
-  ],
-  [
-   "2026-12-12",
-   "19:30",
-   "ANI: Tuhlaajapoika-konserttisalikiertue",
-   "Tampere-talo",
-   "pop",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/ani-tuhlaajapoika-konserttisalikiertue/"
-  ],
-  [
-   "2026-12-12",
-   "21:00",
-   "Erika Vikman",
-   "Pakkahuone",
-   "other",
-   0,
-   "https://tullikamari.fi/tapahtumat/erika-vikman-12-12-2026/"
-  ],
-  [
-   "2026-12-12",
-   "21:00",
-   "Salibandyn MM-kisojen päätösbileet K-18",
-   "Oluthuone Panimomestari",
-   "other",
-   0,
-   "https://keikat.live/keikka/11678-salibandyn-mm-kisojen-paatosbileet-k-18"
-  ],
-  [
-   "2026-12-12",
-   "",
-   "Dj Sara-Maaria: DOG HUSTLERS + Talviklubi",
-   "Klubi",
-   "electronic",
-   0,
-   "https://tullikamari.fi/tapahtumat/dj-sara-maaria-12-12-2026/"
-  ],
-  [
-   "2026-12-12",
-   "",
-   "Dingo",
-   "Tavara-asema",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/dingo-24"
-  ],
-  [
-   "2026-12-12",
-   "",
-   "Christmas Special: Don Johnson Big Band",
-   "G Livelab Tampere",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/christmas-special-don-johnson-big-band"
-  ],
-  [
-   "2026-12-12",
-   "",
-   "Yölentoklubi: Jaakko Kulta, Aaro630, Pihalla",
-   "Telakka",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/yolentoklubi-jaakko-kulta-aaro630-pihalla-2"
-  ],
-  [
-   "2026-12-12",
-   "",
-   "Aavikko – Ydintalvi: King Coyote, Monsternaut, Craneium, Orbiter",
-   "Bar Kotelo",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/aavikko-ydintalvi-king-coyote-monsternaut-craneium-orbiter"
-  ],
-  [
-   "2026-12-12",
-   "",
-   "Brittenin A Ceremony Of Carols – Pirkanpoikien Joulu",
-   "Tampereen Tuomiokirkko",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/brittenin-a-ceremony-of-carols-pirkanpoikien-joulu"
-  ],
-  [
-   "2026-12-12",
-   "",
-   "Manaja, Madred, Heezer",
-   "Maanalainen",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/manaja-madred-heezer"
-  ],
-  [
-   "2026-12-13",
-   "13:00",
-   "Jari Grekin joululaulut ja -tanssit sekä glögitarjoilu",
-   "Sarvijaakonkatu 5b",
-   "other",
-   0,
-   "https://keikat.live/keikka/11517-jari-grekin-joululaulut-ja-tanssit-seka-glogitarjoilu"
   ],
   [
    "2026-12-13",
@@ -161,6 +35,15 @@
   ],
   [
    "2026-12-13",
+   "18:00",
+   "FIRy It Up: Englanninkielistä improvisaatiota Teerenpelissä",
+   "Teerenpeli",
+   "other",
+   0,
+   "https://keikat.live/keikka/10221-firy-it-up-englanninkielista-improvisaatiota-teerenpelissa"
+  ],
+  [
+   "2026-12-13",
    "19:00",
    "VESALA – Laulumailla-konserttisalikiertue 2026",
    "Tampere-talo",
@@ -170,12 +53,12 @@
   ],
   [
    "2026-12-13",
-   "",
-   "931 All Ages Matinea: Armoton, Vengeful Blood, Rääkkäys, Forced Humility",
-   "Vastavirta-klubi",
+   "21:00",
+   "Salibandyn MM-kisojen päätösbileet K-18",
+   "Oluthuone Panimomestari",
    "other",
    0,
-   "https://www.meteli.net/tapahtuma/931-all-ages-matinea-armoton-vengeful-blood-raakkays-forced-humility"
+   "https://keikat.live/keikka/11678-salibandyn-mm-kisojen-paatosbileet-k-18"
   ],
   [
    "2026-12-13",
@@ -185,6 +68,15 @@
    "other",
    0,
    "https://kohokohdat.fi/tampere/tapahtuma/elvis-christmas-joulukonsertti-aron-three-decades/"
+  ],
+  [
+   "2026-12-14",
+   "13:00",
+   "Jari Grekin joululaulut ja -tanssit sekä glögitarjoilu",
+   "Sarvijaakonkatu 5b",
+   "other",
+   0,
+   "https://keikat.live/keikka/11517-jari-grekin-joululaulut-ja-tanssit-seka-glogitarjoilu"
   ],
   [
    "2026-12-14",
@@ -206,12 +98,30 @@
   ],
   [
    "2026-12-15",
+   "20:00",
+   "Tietovisa",
+   "Terassi Pub Yläkerta",
+   "other",
+   1,
+   "https://www.vastavirta.net"
+  ],
+  [
+   "2026-12-15",
    "",
    "Salhojankadun Pubin jamit: House Band ja vierailijat",
    "Salhojankadun Pub",
    "electronic",
    0,
    "https://kohokohdat.fi/tampere/tapahtuma/salhojankadun-pubin-jamit-house-band-ja-vierailijat-2026-12-15/"
+  ],
+  [
+   "2026-12-16",
+   "18:30",
+   "PIKKUJOULUT",
+   "Vastavirta-Klubi",
+   "other",
+   1,
+   "https://www.facebook.com/events/40666014059712037/"
   ],
   [
    "2026-12-16",
@@ -314,6 +224,15 @@
   ],
   [
    "2026-12-17",
+   "20:00",
+   "Kikkerikisat",
+   "Terassi Pub Yläkerta",
+   "other",
+   1,
+   "https://www.vastavirta.net"
+  ],
+  [
+   "2026-12-17",
    "",
    "Joulujuhlat: Osmo Ikonen",
    "G Livelab Tampere",
@@ -350,12 +269,30 @@
   ],
   [
    "2026-12-18",
+   "19:00",
+   "Oudot Ajat (21.15), Moppi akustinen yhtye (20.15), Topi Korhonen Kerho (19.15)",
+   "Terassi Pub Yläkerta",
+   "other",
+   1,
+   "https://facebook.com/events/s/oudot-ajat-mopin-uusi-akustine/1599875615505115/"
+  ],
+  [
+   "2026-12-18",
    "19:45",
    "Cledos & Dw: Closed Rooms Tour:",
    "Pakkahuone",
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/cledos-with-support-from-dw-18-12-2026/"
+  ],
+  [
+   "2026-12-18",
+   "21:00",
+   "Sewer Altar, Tunkio, Bolt Cross, Dross",
+   "Vastavirta-Klubi",
+   "other",
+   0,
+   "https://www.vastavirta.net"
   ],
   [
    "2026-12-18",
@@ -473,6 +410,24 @@
    "classical",
    0,
    "https://www.tampere-talo.fi/tapahtuma/rakkaudella-tampereen-konservatorio/"
+  ],
+  [
+   "2026-12-19",
+   "19:00",
+   "Jaakko & Jay (21.00), Afternoon Omens (20.00), Kirjakerho (21.00)",
+   "Terassi Pub Yläkerta",
+   "other",
+   1,
+   "https://www.vastavirta.net"
+  ],
+  [
+   "2026-12-19",
+   "21:00",
+   "RAP-AKATEMIA presents X-MAS SPECIAL :  Nelikasi, Quijo + Karuin + TRA support: MAAN4LAI$€T",
+   "Vastavirta-Klubi",
+   "hiphop",
+   0,
+   "https://www.facebook.com/events/1956829255446616/"
   ],
   [
    "2026-12-19",
@@ -610,6 +565,24 @@
    "https://www.tampere-talo.fi/tapahtuma/konstan-joulu/"
   ],
   [
+   "2026-12-24",
+   "19:00",
+   "JOULUAATTO : YLÄKERTA AUKI 19-02",
+   "Terassi Pub Yläkerta",
+   "other",
+   1,
+   "https://www.vastavirta.net"
+  ],
+  [
+   "2026-12-25",
+   "20:00",
+   "JOULUREGGAE : Jere Dangerous & Friends",
+   "Vastavirta-Klubi",
+   "other",
+   1,
+   "https://facebook.com/events/s/vastavirta-joulureggae-2026/1743906077340056/"
+  ],
+  [
    "2026-12-25",
    "",
    "Wallun pikkuperjantai-klubi: Jussi Selo",
@@ -629,12 +602,48 @@
   ],
   [
    "2026-12-26",
+   "21:00",
+   "CLUB27 : Kalle Kinos, 6mäki, Nuori Ilves & Uto Epilä, PaDa & Mimosa, E-E Meino, Nelikasi",
+   "Vastavirta-Klubi",
+   "other",
+   0,
+   "https://www.vastavirta.net"
+  ],
+  [
+   "2026-12-26",
    "",
    "DJ:t Sara-Maaria & Riku: Tapsan tanssit",
    "Klubi",
    "electronic",
    0,
    "https://tullikamari.fi/tapahtumat/djt-sara-maaria-riku-26-12-2026/"
+  ],
+  [
+   "2026-12-27",
+   "17:00",
+   "Hullu!Klubi : Kuolema-duo, Vision 2000, Tähdet & Don, Sado Mode, Saara Heikkilä & Saki Yokayama",
+   "Terassi Pub Yläkerta",
+   "other",
+   1,
+   "https://www.vastavirta.net"
+  ],
+  [
+   "2026-12-30",
+   "20:00",
+   "R4VITY-bingo",
+   "Terassi Pub Yläkerta",
+   "other",
+   1,
+   "https://www.vastavirta.net"
+  ],
+  [
+   "2026-12-30",
+   "22:00",
+   "R4VITY : Kinked up, djt: Herkkisjetro, Cuntykuma b2b Tapsa, Nilkki6000, Cheezy Fingers, Dj Ronioni",
+   "Vastavirta-Klubi",
+   "electronic",
+   0,
+   "https://www.vastavirta.net"
   ],
   [
    "2026-12-30",
@@ -656,6 +665,24 @@
   ],
   [
    "2026-12-31",
+   "21:00",
+   "Perunapuffet : uuden vuoden vastaanotto",
+   "Terassi Pub Yläkerta",
+   "other",
+   1,
+   "https://facebook.com/events/s/perunabuffet-uuden-vuoden-vast/4726048524332516/"
+  ],
+  [
+   "2026-12-31",
+   "21:30",
+   "Skyjoggers (00.10), Echolove (ee) (23.00) , Pystyyn Kuolleet Hipit (22.00)",
+   "Vastavirta-Klubi",
+   "other",
+   0,
+   "https://www.vastavirta.net"
+  ],
+  [
+   "2026-12-31",
    "",
    "DJ:t Antti H & Sami: Hang The DJ – New Year Party!",
    "Klubi",
@@ -671,6 +698,24 @@
    "electronic",
    0,
    "https://www.meteli.net/tapahtuma/new-years-midnight-reboot-connection-interrupted-tahtimoottori-3xdmg-dj-kehveli"
+  ],
+  [
+   "2027-01-01",
+   "21:00",
+   "alkucore",
+   "Vastavirta-Klubi",
+   "other",
+   1,
+   "https://www.facebook.com/events/4098974247077386/"
+  ],
+  [
+   "2027-01-02",
+   "21:00",
+   "alkupsyke",
+   "Vastavirta-Klubi",
+   "other",
+   1,
+   "https://www.facebook.com/events/1449097783449710"
   ],
   [
    "2027-01-02",
@@ -1160,6 +1205,15 @@
   ],
   [
    "2027-01-29",
+   "09:45",
+   "Open Rehearsal",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tamperefilharmonia.fi/en/tapahtuma/?event-id=6a327689a7cd070007b2df8c&date=29.01.2027&time=09.45+-+13.00"
+  ],
+  [
+   "2027-01-29",
    "17:00",
    "Tampere Chamber Music: Beethovenin sonaatit 4–5",
    "Tampere-talo",
@@ -1484,21 +1538,21 @@
   ],
   [
    "2027-02-13",
+   "14:00",
+   "Tampere Philharmonic Orchestra presents: Jazz Club Vibes",
+   "G Livelab Tampere",
+   "classical",
+   0,
+   "https://www.tamperefilharmonia.fi/en/dynamic-event/tampere-philharmonic-orchestra-presents-jazz-club-vibes/"
+  ],
+  [
+   "2027-02-13",
    "20:00",
    "Kaseva",
    "Klubi",
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/kaseva-starck-13-02-2027/"
-  ],
-  [
-   "2027-02-13",
-   "",
-   "Filharmonikot jazzklubitunnelmissa: Tampere Filharmonia",
-   "G Livelab Tampere",
-   "classical",
-   0,
-   "https://www.meteli.net/tapahtuma/filharmonikot-jazzklubitunnelmissa-tampere-filharmonia"
   ],
   [
    "2027-02-16",
@@ -1879,15 +1933,6 @@
    "https://www.meteli.net/tapahtuma/laura-moisio-11"
   ],
   [
-   "2027-03-07",
-   "",
-   "Geraint Watkins (GBR)",
-   "Telakka",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/geraint-watkins-gbr"
-  ],
-  [
    "2027-03-09",
    "",
    "Sakke Kotilainen & Focus: Päivähypyt",
@@ -1897,24 +1942,6 @@
    "https://tullikamari.fi/tapahtumat/sakke-kotilainen-focus-09-03-2027/"
   ],
   [
-   "2027-03-10",
-   "",
-   "Laura Voutilainen",
-   "G Livelab Tampere",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/laura-voutilainen-25"
-  ],
-  [
-   "2027-03-11",
-   "",
-   "R.E.M. For The People plays Automatic For The People",
-   "G Livelab Tampere",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/r-e-m-for-the-people-plays-automatic-for-the-people"
-  ],
-  [
    "2027-03-12",
    "",
    "KUUMAA",
@@ -1922,42 +1949,6 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/kuumaa-12-03-2027/"
-  ],
-  [
-   "2027-03-12",
-   "",
-   "Bloodred Hourglass, Brymir, Pridian (EST)",
-   "Tavara-asema",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/bloodred-hourglass-brymir-pridian-est-2"
-  ],
-  [
-   "2027-03-12",
-   "",
-   "Ellimei, Aali",
-   "G Livelab Tampere",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/ellimei-aali"
-  ],
-  [
-   "2027-03-12",
-   "",
-   "King Satan, The Ghoulstars, Danger Håt",
-   "Vastavirta-klubi",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/king-satan-the-ghoulstars-danger-hat-2"
-  ],
-  [
-   "2027-03-13",
-   "",
-   "The Ghost Of Bruce Springsteen & The E Street Band",
-   "G Livelab Tampere",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/the-ghost-of-bruce-springsteen-the-e-street-band-9"
   ],
   [
    "2027-03-16",
@@ -2453,6 +2444,15 @@
    "classical",
    0,
    "https://www.tampere-talo.fi/tapahtuma/blind-symphony/"
+  ],
+  [
+   "2027-04-11",
+   "15:00",
+   "Afternoon of Fauns: Humourist & Activist",
+   "Sara Hildén Art Museum",
+   "classical",
+   0,
+   "https://www.tamperefilharmonia.fi/en/dynamic-event/afternoon-of-fauns-humourist-activist/"
   ],
   [
    "2027-04-11",
