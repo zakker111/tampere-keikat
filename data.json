@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-13 03:07 UTC",
+ "generated": "2026-12-13 08:11 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
-  "pakkahuone": "OK",
   "puistokonsertit": "NO_UPCOMING_EVENTS",
-  "vastavirta": "OK",
+  "pakkahuone": "OK",
   "keikat_live": "OK",
+  "vastavirta": "OK",
   "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
   "tampere_kirjastot": "OK",
