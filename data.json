@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-13 08:11 UTC",
+ "generated": "2026-12-13 17:52 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
-  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "pakkahuone": "OK",
+  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "keikat_live": "OK",
   "vastavirta": "OK",
-  "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
+  "tampere_filharmonia": "OK",
   "tampere_kirjastot": "OK",
   "meteli": "OK",
   "kohokohdat": "OK"
@@ -23,6 +23,15 @@
    "punk",
    0,
    "https://keikat.live/keikka/11756-931-all-ages-matinea"
+  ],
+  [
+   "2026-12-13",
+   "14:30",
+   "931 ALL AGES MATINEA : Armoton, Vengeful Blood, Rääkkäys",
+   "Vastavirta-Klubi",
+   "other",
+   0,
+   "https://www.facebook.com/events/1102799702758369/"
   ],
   [
    "2026-12-13",
