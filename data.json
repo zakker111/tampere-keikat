@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-13 17:52 UTC",
+ "generated": "2026-12-13 23:05 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
+  "tampere_filharmonia": "NO_EVENTS_OR_PARSE_FAILURE",
   "pakkahuone": "OK",
   "puistokonsertit": "NO_UPCOMING_EVENTS",
   "keikat_live": "OK",
   "vastavirta": "OK",
   "tampere_talo": "OK",
-  "tampere_filharmonia": "OK",
   "tampere_kirjastot": "OK",
   "meteli": "OK",
   "kohokohdat": "OK"
@@ -17,12 +17,12 @@
  "events": [
   [
    "2026-12-13",
-   "14:30",
-   "931 All Ages Matinea",
-   "Vastavirta-Klubi",
-   "punk",
+   "13:00",
+   "Jari Grekin joululaulut ja -tanssit sekä glögitarjoilu",
+   "Sarvijaakonkatu 5b",
+   "other",
    0,
-   "https://keikat.live/keikka/11756-931-all-ages-matinea"
+   "https://keikat.live/keikka/11517-jari-grekin-joululaulut-ja-tanssit-seka-glogitarjoilu"
   ],
   [
    "2026-12-13",
@@ -44,30 +44,12 @@
   ],
   [
    "2026-12-13",
-   "18:00",
-   "FIRy It Up: Englanninkielistä improvisaatiota Teerenpelissä",
-   "Teerenpeli",
-   "other",
-   0,
-   "https://keikat.live/keikka/10221-firy-it-up-englanninkielista-improvisaatiota-teerenpelissa"
-  ],
-  [
-   "2026-12-13",
    "19:00",
    "VESALA – Laulumailla-konserttisalikiertue 2026",
    "Tampere-talo",
    "pop",
    0,
    "https://www.tampere-talo.fi/tapahtuma/vesala-laulumailla-konserttisalikiertue-2026/"
-  ],
-  [
-   "2026-12-13",
-   "21:00",
-   "Salibandyn MM-kisojen päätösbileet K-18",
-   "Oluthuone Panimomestari",
-   "other",
-   0,
-   "https://keikat.live/keikka/11678-salibandyn-mm-kisojen-paatosbileet-k-18"
   ],
   [
    "2026-12-13",
@@ -80,12 +62,12 @@
   ],
   [
    "2026-12-14",
-   "13:00",
-   "Jari Grekin joululaulut ja -tanssit sekä glögitarjoilu",
-   "Sarvijaakonkatu 5b",
-   "other",
+   "19:00",
+   "Joulun sävelin - Pirkanmaan musiikkiopiston rytmimusiikkilinjan joulukonsertti",
+   "Messukylän kirkko",
+   "classical",
    0,
-   "https://keikat.live/keikka/11517-jari-grekin-joululaulut-ja-tanssit-seka-glogitarjoilu"
+   "https://keikat.live/keikka/10223-joulun-savelin-pirkanmaan-musiikkiopiston-rytmimusiikkilinjan-joulukonsertti"
   ],
   [
    "2026-12-14",
@@ -1214,15 +1196,6 @@
   ],
   [
    "2027-01-29",
-   "09:45",
-   "Open Rehearsal",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tamperefilharmonia.fi/en/tapahtuma/?event-id=6a327689a7cd070007b2df8c&date=29.01.2027&time=09.45+-+13.00"
-  ],
-  [
-   "2027-01-29",
    "17:00",
    "Tampere Chamber Music: Beethovenin sonaatit 4–5",
    "Tampere-talo",
@@ -1547,21 +1520,21 @@
   ],
   [
    "2027-02-13",
-   "14:00",
-   "Tampere Philharmonic Orchestra presents: Jazz Club Vibes",
-   "G Livelab Tampere",
-   "classical",
-   0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/tampere-philharmonic-orchestra-presents-jazz-club-vibes/"
-  ],
-  [
-   "2027-02-13",
    "20:00",
    "Kaseva",
    "Klubi",
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/kaseva-starck-13-02-2027/"
+  ],
+  [
+   "2027-02-13",
+   "",
+   "Filharmonikot jazzklubitunnelmissa: Tampere Filharmonia",
+   "G Livelab Tampere",
+   "classical",
+   0,
+   "https://www.meteli.net/tapahtuma/filharmonikot-jazzklubitunnelmissa-tampere-filharmonia"
   ],
   [
    "2027-02-16",
@@ -2453,15 +2426,6 @@
    "classical",
    0,
    "https://www.tampere-talo.fi/tapahtuma/blind-symphony/"
-  ],
-  [
-   "2027-04-11",
-   "15:00",
-   "Afternoon of Fauns: Humourist & Activist",
-   "Sara Hildén Art Museum",
-   "classical",
-   0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/afternoon-of-fauns-humourist-activist/"
   ],
   [
    "2027-04-11",
