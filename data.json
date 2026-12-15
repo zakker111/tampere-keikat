@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-15 03:52 UTC",
+ "generated": "2026-12-15 08:56 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
+  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "pakkahuone": "OK",
   "keikat_live": "OK",
-  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "vastavirta": "OK",
   "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
@@ -2025,15 +2025,6 @@
   [
    "2027-03-12",
    "",
-   "Bloodred Hourglass, Brymir, Pridian (EST)",
-   "Tavara-asema",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/bloodred-hourglass-brymir-pridian-est-2"
-  ],
-  [
-   "2027-03-12",
-   "",
    "Ellimei, Aali",
    "G Livelab Tampere",
    "other",
@@ -2177,6 +2168,15 @@
   ],
   [
    "2027-03-20",
+   "19:00",
+   "Black Swan",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/black-swan-joutsenlammen-katketty-tarina/"
+  ],
+  [
+   "2027-03-20",
    "",
    "Mikko Innanen & Aki Rissanen",
    "G Livelab Tampere",
@@ -2201,15 +2201,6 @@
    "other",
    0,
    "https://www.meteli.net/tapahtuma/mikko-kuustonen-3"
-  ],
-  [
-   "2027-03-21",
-   "14:00",
-   "Black Swan",
-   "Tampere-talo",
-   "other",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/black-swan-joutsenlammen-katketty-tarina-2/"
   ],
   [
    "2027-03-21",
@@ -2437,6 +2428,33 @@
    "https://www.tampere-talo.fi/tapahtuma/antti-paalanen/"
   ],
   [
+   "2027-04-03",
+   "",
+   "Misha, Hannibal & Lecters",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/misha-hannibal-lecters"
+  ],
+  [
+   "2027-04-03",
+   "",
+   "Ursus Factory 555",
+   "Tavara-asema",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/ursus-factory-30"
+  ],
+  [
+   "2027-04-04",
+   "",
+   "Konstan Klassikot",
+   "Messukylän työväentalo",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/konstan-klassikot-5"
+  ],
+  [
    "2027-04-06",
    "19:00",
    "Club For Five ja Ilmavoimien Big Band: Pave!",
@@ -2453,6 +2471,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/helena-lerkkanen-jani-helenius-06-04-2027/"
+  ],
+  [
+   "2027-04-08",
+   "",
+   "Charlie Hunter & Ella Feingold (USA)",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/charlie-hunter-ella-feingold-usa-2"
   ],
   [
    "2027-04-09",
@@ -2473,6 +2500,24 @@
    "https://tullikamari.fi/tapahtumat/nosso-nova-09-04-2027/"
   ],
   [
+   "2027-04-09",
+   "",
+   "Sir Elwood Duo",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/sir-elwood-duo-20"
+  ],
+  [
+   "2027-04-09",
+   "",
+   "Pariisin Kevät",
+   "Tavara-asema",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/pariisin-kevat-25"
+  ],
+  [
    "2027-04-10",
    "14:00",
    "ABBA – Dancing Queen Show",
@@ -2489,6 +2534,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/vesala-10-04-2027/"
+  ],
+  [
+   "2027-04-10",
+   "",
+   "Michael Bleu",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/michael-bleu-8"
   ],
   [
    "2027-04-11",
@@ -2545,6 +2599,15 @@
    "https://www.tampere-talo.fi/tapahtuma/timo-kotipelto-jarkko-ahola-voices-unleashed/"
   ],
   [
+   "2027-04-14",
+   "",
+   "Jarkko Martikainen",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/jarkko-martikainen-26"
+  ],
+  [
    "2027-04-15",
    "18:00",
    "Paula Koivuniemi 80 vuotta",
@@ -2554,6 +2617,24 @@
    "https://www.tampere-talo.fi/tapahtuma/paula-koivuniemi-80-vuotta/"
   ],
   [
+   "2027-04-15",
+   "",
+   "Happoradio",
+   "Tampereen Työväen Teatteri",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/happoradio-55"
+  ],
+  [
+   "2027-04-15",
+   "",
+   "Joku Iiris, M.I. Laine & Sortumavaara",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/joku-iiris-m-i-laine-sortumavaara"
+  ],
+  [
    "2027-04-16",
    "19:00",
    "Mozart ja merenneito",
@@ -2561,6 +2642,24 @@
    "classical",
    0,
    "https://www.tampere-talo.fi/tapahtuma/mozart-ja-merenneito/"
+  ],
+  [
+   "2027-04-16",
+   "",
+   "Mariska",
+   "Tavara-asema",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/mariska-34"
+  ],
+  [
+   "2027-04-16",
+   "",
+   "Ville Ahonen",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/ville-ahonen-6"
   ],
   [
    "2027-04-17",
@@ -2588,6 +2687,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/good-boys-17-04-2027/"
+  ],
+  [
+   "2027-04-17",
+   "",
+   "Aino & Hajonneet, Sibyl Vane (EST)",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/aino-hajonneet-sibyl-vane-est"
   ],
   [
    "2027-04-18",
@@ -2662,6 +2770,15 @@
    "https://tullikamari.fi/tapahtumat/litku-klemetti-22-04-2027/"
   ],
   [
+   "2027-04-22",
+   "",
+   "Tamikrest (MLI)",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/tamikrest-mli"
+  ],
+  [
    "2027-04-23",
    "19:00",
    "Soiva katedraali",
@@ -2678,6 +2795,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/amorphis-borderland-finland-2027-23-04-2027/"
+  ],
+  [
+   "2027-04-23",
+   "",
+   "Joose Keskitalo & The Mystic Revelation of Teppo Repo",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/joose-keskitalo-the-mystic-revelation-of-teppo-repo-10"
   ],
   [
    "2027-04-24",
@@ -2698,6 +2824,24 @@
    "https://tullikamari.fi/tapahtumat/siamese-den-24-04-2027/"
   ],
   [
+   "2027-04-24",
+   "",
+   "Lizz Wright & Kenny Banks Sr. (USA)",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/lizz-wright-kenny-banks-sr-usa-2"
+  ],
+  [
+   "2027-04-24",
+   "",
+   "Vesta",
+   "Tavara-asema",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/vesta-20"
+  ],
+  [
    "2027-04-25",
    "15:00",
    "Faunien iltapäivä: Värähtelyä!",
@@ -2716,6 +2860,15 @@
    "https://www.tampere-talo.fi/tapahtuma/frozen-1-2-musiikkishow-jaalla/"
   ],
   [
+   "2027-04-28",
+   "",
+   "Curtis Salgado (USA)",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/curtis-salgado-usa-2"
+  ],
+  [
    "2027-04-29",
    "",
    "Steve Vincent (UK), Dharma Guns + very special guest: One Eye Out: Sleaze On Wheels Tampere:",
@@ -2725,6 +2878,15 @@
    "https://tullikamari.fi/tapahtumat/steve-vincent-uk-dharma-guns-very-special-guest-one-eye-out-29-04-2027/"
   ],
   [
+   "2027-04-29",
+   "",
+   "Paul Oxley’s Unit (GBR/FIN)",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/paul-oxleys-unit-gbr-fin"
+  ],
+  [
    "2027-05-01",
    "15:00",
    "Vappukonsertti: Myrskyluodolta napapiirille",
@@ -2732,6 +2894,24 @@
    "other",
    0,
    "https://www.tampere-talo.fi/tapahtuma/vappukonsertti-myrskyluodolta-napapiirille/"
+  ],
+  [
+   "2027-05-01",
+   "",
+   "Vappu: Pelle Miljoona & Pispala Punks",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/vappu-pelle-miljoona-pispala-punks-2"
+  ],
+  [
+   "2027-05-03",
+   "",
+   "In Flames (SWE), Trivium (USA), Paleface Swiss (CHE), Vola (DNK)",
+   "Nokia-areena",
+   "other",
+   0,
+   "https://www.meteli.net/tapahtuma/in-flames-swe-trivium-usa-paleface-swiss-che-vola-dnk"
   ],
   [
    "2027-05-05",
