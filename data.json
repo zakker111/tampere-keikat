@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-15 23:18 UTC",
+ "generated": "2026-12-16 03:07 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
-  "tampere_filharmonia": "NO_EVENTS_OR_PARSE_FAILURE",
+  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "pakkahuone": "OK",
   "keikat_live": "OK",
   "vastavirta": "OK",
-  "puistokonsertit": "NO_UPCOMING_EVENTS",
+  "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
   "tampere_kirjastot": "OK",
   "meteli": "OK",
@@ -16,94 +16,13 @@
  "carried_over": {},
  "events": [
   [
-   "2026-12-15",
-   "17:00",
-   "Lauluntekijäyhdistys Kertsi ry:n juhlaklubi: Miljoonasade duo, Nina Kaitaranta, FER",
-   "G Livelab",
-   "iskelma",
-   0,
-   "https://keikat.live/keikka/5971-lauluntekijayhdistys-kertsi-ry-n-juhlaklubi-miljoonasade-duo-nina-kaitaranta-fer"
-  ],
-  [
-   "2026-12-15",
+   "2026-12-16",
    "18:30",
    "TTT-Klubi: Ina Forsman goes Motown Christmas",
    "TTT-klubi",
    "jazz",
    0,
    "https://keikat.live/keikka/5463-ttt-klubi-ina-forsman-goes-motown-christmas"
-  ],
-  [
-   "2026-12-15",
-   "19:00",
-   "Leavings-orkesteri solistinaan Timo Rautiainen: Varasteleva joulupukki",
-   "Tampere-talo",
-   "iskelma",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/leavings-orkesteri-solistinaan-timo-rautiainen-varasteleva-joulupukki/"
-  ],
-  [
-   "2026-12-15",
-   "19:00",
-   "Improklubi Riihi",
-   "Hatanpään valtatie 40",
-   "other",
-   0,
-   "https://keikat.live/keikka/6018-improklubi-riihi"
-  ],
-  [
-   "2026-12-15",
-   "20:00",
-   "Tietovisa",
-   "Terassi Pub Yläkerta",
-   "other",
-   1,
-   "https://www.vastavirta.net"
-  ],
-  [
-   "2026-12-15",
-   "21:00",
-   "Terveisiä kaaoksesta 20v Asa",
-   "Tullikamarin Klubi",
-   "hiphop",
-   0,
-   "https://keikat.live/keikka/8071-terveisia-kaaoksesta-20v-asa"
-  ],
-  [
-   "2026-12-15",
-   "",
-   "Salhojankadun Pubin jamit: House Band ja vierailijat",
-   "Salhojankadun Pub",
-   "electronic",
-   0,
-   "https://kohokohdat.fi/tampere/tapahtuma/salhojankadun-pubin-jamit-house-band-ja-vierailijat-2026-12-15/"
-  ],
-  [
-   "2026-12-16",
-   "18:00",
-   "Pojat, Vandaalit, Vaavi",
-   "Tullikamarin Klubi",
-   "electronic",
-   0,
-   "https://keikat.live/keikka/2185-pojat-vandaalit-vaavi"
-  ],
-  [
-   "2026-12-16",
-   "18:00",
-   "Osmo Ikonen: Joulujuhlat-kiertue",
-   "G Livelab",
-   "other",
-   0,
-   "https://keikat.live/keikka/5764-osmo-ikonen-joulujuhlat-kiertue"
-  ],
-  [
-   "2026-12-16",
-   "18:30",
-   "Pala joulua -konsertti: Kiireetön kahvihetki tarinallisten joululaulujen äärellä",
-   "Satakunnankatu 18",
-   "classical",
-   0,
-   "https://keikat.live/keikka/9531-pala-joulua-konsertti-kiireeton-kahvihetki-tarinallisten-joululaulujen-aarella"
   ],
   [
    "2026-12-16",
@@ -135,29 +54,11 @@
   [
    "2026-12-16",
    "19:00",
-   "Pekko Käppi & K:H:H:L",
-   "Kulttuuritalo Telakka",
-   "classical",
-   0,
-   "https://keikat.live/keikka/7301-pekko-kappi-k-h-h-l"
-  ],
-  [
-   "2026-12-16",
-   "19:00",
-   "Kortetcello: Jouluisia lauluja",
-   "Bar Oma",
+   "Improklubi Riihi",
+   "Hatanpään valtatie 40",
    "other",
    0,
-   "https://keikat.live/keikka/8611-kortetcello-jouluisia-lauluja"
-  ],
-  [
-   "2026-12-16",
-   "20:00",
-   "Maanalaisen JAMIT!",
-   "Kulttuurikeskus Maanalainen",
-   "electronic",
-   0,
-   "https://keikat.live/keikka/10402-maanalaisen-jamit"
+   "https://keikat.live/keikka/6018-improklubi-riihi"
   ],
   [
    "2026-12-16",
@@ -167,6 +68,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/asa-16-12-2026/"
+  ],
+  [
+   "2026-12-16",
+   "21:00",
+   "Terveisiä kaaoksesta 20v Asa",
+   "Tullikamarin Klubi",
+   "hiphop",
+   0,
+   "https://keikat.live/keikka/8071-terveisia-kaaoksesta-20v-asa"
   ],
   [
    "2026-12-16",
@@ -189,15 +99,6 @@
   [
    "2026-12-16",
    "",
-   "Motown Christmas: Ina Forsman",
-   "TTT-Klubi",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/motown-christmas-ina-forsman"
-  ],
-  [
-   "2026-12-16",
-   "",
    "Jannan Joulu",
    "Tampereen Tuomiokirkko",
    "other",
@@ -215,6 +116,24 @@
   ],
   [
    "2026-12-17",
+   "18:00",
+   "Pojat, Vandaalit, Vaavi",
+   "Tullikamarin Klubi",
+   "electronic",
+   0,
+   "https://keikat.live/keikka/2185-pojat-vandaalit-vaavi"
+  ],
+  [
+   "2026-12-17",
+   "18:00",
+   "Osmo Ikonen: Joulujuhlat-kiertue",
+   "G Livelab",
+   "other",
+   0,
+   "https://keikat.live/keikka/5764-osmo-ikonen-joulujuhlat-kiertue"
+  ],
+  [
+   "2026-12-17",
    "18:30",
    "Pojat & Vandaalit & Vaavi",
    "Klubi",
@@ -224,12 +143,30 @@
   ],
   [
    "2026-12-17",
+   "18:30",
+   "Pala joulua -konsertti: Kiireetön kahvihetki tarinallisten joululaulujen äärellä",
+   "Satakunnankatu 18",
+   "classical",
+   0,
+   "https://keikat.live/keikka/9531-pala-joulua-konsertti-kiireeton-kahvihetki-tarinallisten-joululaulujen-aarella"
+  ],
+  [
+   "2026-12-17",
    "19:00",
    "Santtu-Matias Rouvali & Alena Baeva",
    "Tampere-talo",
    "classical",
    0,
    "https://www.tampere-talo.fi/tapahtuma/santtu-matias-rouvali-alena-baeva/"
+  ],
+  [
+   "2026-12-17",
+   "19:00",
+   "Kortetcello: Jouluisia lauluja",
+   "Bar Oma",
+   "other",
+   0,
+   "https://keikat.live/keikka/8611-kortetcello-jouluisia-lauluja"
   ],
   [
    "2026-12-17",
@@ -243,6 +180,15 @@
   [
    "2026-12-17",
    "20:00",
+   "Maanalaisen JAMIT!",
+   "Kulttuurikeskus Maanalainen",
+   "electronic",
+   0,
+   "https://keikat.live/keikka/10402-maanalaisen-jamit"
+  ],
+  [
+   "2026-12-17",
+   "20:00",
    "Kikkerikisat",
    "Terassi Pub Yläkerta",
    "other",
@@ -252,18 +198,9 @@
   [
    "2026-12-17",
    "",
-   "Joulujuhlat: Osmo Ikonen",
-   "G Livelab Tampere",
-   "other",
-   0,
-   "https://www.meteli.net/tapahtuma/joulujuhlat-osmo-ikonen-2"
-  ],
-  [
-   "2026-12-17",
-   "",
    "Pekko Käppi & K:H:H:L",
    "Telakka",
-   "other",
+   "classical",
    0,
    "https://www.meteli.net/tapahtuma/pekko-kappi-khhl-9"
   ],
@@ -1394,6 +1331,15 @@
   ],
   [
    "2027-01-29",
+   "09:45",
+   "Open Rehearsal",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tamperefilharmonia.fi/en/tapahtuma/?event-id=6a327689a7cd070007b2df8c&date=29.01.2027&time=09.45+-+13.00"
+  ],
+  [
+   "2027-01-29",
    "17:00",
    "Tampere Chamber Music: Beethovenin sonaatit 4–5",
    "Tampere-talo",
@@ -1727,21 +1673,21 @@
   ],
   [
    "2027-02-13",
+   "14:00",
+   "Tampere Philharmonic Orchestra presents: Jazz Club Vibes",
+   "G Livelab Tampere",
+   "classical",
+   0,
+   "https://www.tamperefilharmonia.fi/en/dynamic-event/tampere-philharmonic-orchestra-presents-jazz-club-vibes/"
+  ],
+  [
+   "2027-02-13",
    "20:00",
    "Kaseva",
    "Klubi",
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/kaseva-starck-13-02-2027/"
-  ],
-  [
-   "2027-02-13",
-   "",
-   "Filharmonikot jazzklubitunnelmissa: Tampere Filharmonia",
-   "G Livelab Tampere",
-   "classical",
-   0,
-   "https://www.meteli.net/tapahtuma/filharmonikot-jazzklubitunnelmissa-tampere-filharmonia"
   ],
   [
    "2027-02-16",
@@ -2330,15 +2276,6 @@
   ],
   [
    "2027-03-20",
-   "19:00",
-   "Black Swan",
-   "Tampere-talo",
-   "other",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/black-swan-joutsenlammen-katketty-tarina/"
-  ],
-  [
-   "2027-03-20",
    "",
    "PULSE: The Finnish Tribute To Pink Floyd: Animals",
    "Pakkahuone",
@@ -2372,6 +2309,15 @@
    "other",
    0,
    "https://www.meteli.net/tapahtuma/mikko-kuustonen-3"
+  ],
+  [
+   "2027-03-21",
+   "14:00",
+   "Black Swan",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/black-swan-joutsenlammen-katketty-tarina-2/"
   ],
   [
    "2027-03-21",
@@ -2723,6 +2669,15 @@
    "classical",
    0,
    "https://www.tampere-talo.fi/tapahtuma/blind-symphony/"
+  ],
+  [
+   "2027-04-11",
+   "15:00",
+   "Afternoon of Fauns: Humourist & Activist",
+   "Sara Hildén Art Museum",
+   "classical",
+   0,
+   "https://www.tamperefilharmonia.fi/en/dynamic-event/afternoon-of-fauns-humourist-activist/"
   ],
   [
    "2027-04-11",
