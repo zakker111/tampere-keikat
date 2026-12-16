@@ -1,19 +1,21 @@
 {
- "generated": "2026-12-16 03:07 UTC",
+ "generated": "2026-12-16 07:36 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
-  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "pakkahuone": "OK",
   "keikat_live": "OK",
+  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "vastavirta": "OK",
   "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
   "tampere_kirjastot": "OK",
-  "meteli": "OK",
+  "meteli": "STALE_BLOCKED",
   "kohokohdat": "OK"
  },
- "carried_over": {},
+ "carried_over": {
+  "meteli": "2026-12-16 03:07 UTC"
+ },
  "events": [
   [
    "2026-12-16",
@@ -2276,6 +2278,15 @@
   ],
   [
    "2027-03-20",
+   "19:00",
+   "Black Swan",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/black-swan-joutsenlammen-katketty-tarina/"
+  ],
+  [
+   "2027-03-20",
    "",
    "PULSE: The Finnish Tribute To Pink Floyd: Animals",
    "Pakkahuone",
@@ -2309,15 +2320,6 @@
    "other",
    0,
    "https://www.meteli.net/tapahtuma/mikko-kuustonen-3"
-  ],
-  [
-   "2027-03-21",
-   "14:00",
-   "Black Swan",
-   "Tampere-talo",
-   "other",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/black-swan-joutsenlammen-katketty-tarina-2/"
   ],
   [
    "2027-03-21",
