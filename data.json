@@ -1,37 +1,46 @@
 {
- "generated": "2026-12-16 18:20 UTC",
+ "generated": "2026-12-16 22:54 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
-  "puistokonsertit": "NO_UPCOMING_EVENTS",
+  "tampere_filharmonia": "NO_EVENTS_OR_PARSE_FAILURE",
   "pakkahuone": "OK",
   "keikat_live": "OK",
+  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "vastavirta": "OK",
-  "meteli": "PARSE_FAILURE",
-  "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
   "tampere_kirjastot": "OK",
+  "meteli": "BLOCKED",
   "kohokohdat": "OK"
  },
  "carried_over": {},
  "events": [
   [
    "2026-12-16",
-   "17:00",
-   "Lauluntekijäyhdistys Kertsi ry:n juhlaklubi: Miljoonasade duo, Nina Kaitaranta, FER",
-   "G Livelab",
-   "iskelma",
+   "18:00",
+   "Pojat, Vandaalit, Vaavi",
+   "Tullikamarin Klubi",
+   "electronic",
    0,
-   "https://keikat.live/keikka/5971-lauluntekijayhdistys-kertsi-ry-n-juhlaklubi-miljoonasade-duo-nina-kaitaranta-fer"
+   "https://keikat.live/keikka/2185-pojat-vandaalit-vaavi"
+  ],
+  [
+   "2026-12-16",
+   "18:00",
+   "Osmo Ikonen: Joulujuhlat-kiertue",
+   "G Livelab",
+   "other",
+   0,
+   "https://keikat.live/keikka/5764-osmo-ikonen-joulujuhlat-kiertue"
   ],
   [
    "2026-12-16",
    "18:30",
-   "TTT-Klubi: Ina Forsman goes Motown Christmas",
-   "TTT-klubi",
-   "jazz",
+   "Pala joulua -konsertti: Kiireetön kahvihetki tarinallisten joululaulujen äärellä",
+   "Satakunnankatu 18",
+   "classical",
    0,
-   "https://keikat.live/keikka/5463-ttt-klubi-ina-forsman-goes-motown-christmas"
+   "https://keikat.live/keikka/9531-pala-joulua-konsertti-kiireeton-kahvihetki-tarinallisten-joululaulujen-aarella"
   ],
   [
    "2026-12-16",
@@ -63,11 +72,29 @@
   [
    "2026-12-16",
    "19:00",
-   "Improklubi Riihi",
-   "Hatanpään valtatie 40",
+   "Pekko Käppi & K:H:H:L",
+   "Kulttuuritalo Telakka",
+   "classical",
+   0,
+   "https://keikat.live/keikka/7301-pekko-kappi-k-h-h-l"
+  ],
+  [
+   "2026-12-16",
+   "19:00",
+   "Kortetcello: Jouluisia lauluja",
+   "Bar Oma",
    "other",
    0,
-   "https://keikat.live/keikka/6018-improklubi-riihi"
+   "https://keikat.live/keikka/8611-kortetcello-jouluisia-lauluja"
+  ],
+  [
+   "2026-12-16",
+   "20:00",
+   "Maanalaisen JAMIT!",
+   "Kulttuurikeskus Maanalainen",
+   "electronic",
+   0,
+   "https://keikat.live/keikka/10402-maanalaisen-jamit"
   ],
   [
    "2026-12-16",
@@ -79,13 +106,22 @@
    "https://tullikamari.fi/tapahtumat/asa-16-12-2026/"
   ],
   [
-   "2026-12-16",
-   "21:00",
-   "Terveisiä kaaoksesta 20v Asa",
-   "Tullikamarin Klubi",
+   "2026-12-17",
+   "17:00",
+   "Eva & Manu",
+   "Tavara-asema",
+   "other",
+   0,
+   "https://keikat.live/keikka/7184-eva-manu"
+  ],
+  [
+   "2026-12-17",
+   "17:00",
+   "K4L4",
+   "Satakunnankatu 12",
    "hiphop",
    0,
-   "https://keikat.live/keikka/8071-terveisia-kaaoksesta-20v-asa"
+   "https://keikat.live/keikka/11906-k4l4"
   ],
   [
    "2026-12-17",
@@ -98,39 +134,12 @@
   ],
   [
    "2026-12-17",
-   "18:00",
-   "Pojat, Vandaalit, Vaavi",
-   "Tullikamarin Klubi",
-   "electronic",
-   0,
-   "https://keikat.live/keikka/2185-pojat-vandaalit-vaavi"
-  ],
-  [
-   "2026-12-17",
-   "18:00",
-   "Osmo Ikonen: Joulujuhlat-kiertue",
-   "G Livelab",
-   "other",
-   0,
-   "https://keikat.live/keikka/5764-osmo-ikonen-joulujuhlat-kiertue"
-  ],
-  [
-   "2026-12-17",
    "18:30",
    "Pojat & Vandaalit & Vaavi",
    "Klubi",
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/pojat-vandaalit-vaavi-17-12-2026/"
-  ],
-  [
-   "2026-12-17",
-   "18:30",
-   "Pala joulua -konsertti: Kiireetön kahvihetki tarinallisten joululaulujen äärellä",
-   "Satakunnankatu 18",
-   "classical",
-   0,
-   "https://keikat.live/keikka/9531-pala-joulua-konsertti-kiireeton-kahvihetki-tarinallisten-joululaulujen-aarella"
   ],
   [
    "2026-12-17",
@@ -143,24 +152,6 @@
   ],
   [
    "2026-12-17",
-   "19:00",
-   "Pekko Käppi & K:H:H:L",
-   "Kulttuuritalo Telakka",
-   "classical",
-   0,
-   "https://keikat.live/keikka/7301-pekko-kappi-k-h-h-l"
-  ],
-  [
-   "2026-12-17",
-   "19:00",
-   "Kortetcello: Jouluisia lauluja",
-   "Bar Oma",
-   "other",
-   0,
-   "https://keikat.live/keikka/8611-kortetcello-jouluisia-lauluja"
-  ],
-  [
-   "2026-12-17",
    "19:30",
    "Ida Elinan Joulu",
    "Tampere-talo",
@@ -170,12 +161,39 @@
   ],
   [
    "2026-12-17",
+   "19:45",
+   "Closed Rooms Tour: Cledos",
+   "Tullikamarin Klubi",
+   "hiphop",
+   0,
+   "https://keikat.live/keikka/8072-closed-rooms-tour-cledos"
+  ],
+  [
+   "2026-12-17",
    "20:00",
-   "Maanalaisen JAMIT!",
-   "Kulttuurikeskus Maanalainen",
+   "Screaming Thunders plays CCR & J.C. Fogerty",
+   "G Livelab",
+   "other",
+   0,
+   "https://keikat.live/keikka/5269-screaming-thunders-plays-ccr-j-c-fogerty"
+  ],
+  [
+   "2026-12-17",
+   "20:00",
+   "Horsepower – 40-vuotisjuhlakeikka",
+   "Tullikamarin Klubi",
+   "rock",
+   0,
+   "https://keikat.live/keikka/5657-horsepower-40-vuotisjuhlakeikka"
+  ],
+  [
+   "2026-12-17",
+   "20:00",
+   "K40-disco DJ:t Sami & Antti",
+   "Tavara-asema",
    "electronic",
    0,
-   "https://keikat.live/keikka/10402-maanalaisen-jamit"
+   "https://keikat.live/keikka/11372-k40-disco-dj-t-sami-antti"
   ],
   [
    "2026-12-17",
@@ -185,6 +203,33 @@
    "other",
    1,
    "https://www.vastavirta.net"
+  ],
+  [
+   "2026-12-17",
+   "21:00",
+   "A9 Live: Teleks: Pepe Johansson K-18",
+   "Artturi 9",
+   "folk",
+   0,
+   "https://keikat.live/keikka/4825-a9-live-teleks-pepe-johansson-k-18"
+  ],
+  [
+   "2026-12-17",
+   "21:00",
+   "Yatz3",
+   "Katubaari Axu",
+   "jazz",
+   0,
+   "https://keikat.live/keikka/10950-yatz3"
+  ],
+  [
+   "2026-12-17",
+   "23:30",
+   "Jytää ja iskelmää: DJ Arttu Seppänen",
+   "Tullikamarin Klubi",
+   "iskelma",
+   0,
+   "https://keikat.live/keikka/7686-jytaa-ja-iskelmaa-dj-arttu-seppanen"
   ],
   [
    "2026-12-17",
@@ -530,8 +575,8 @@
   ],
   [
    "2027-01-07",
-   "",
-   "The Beat From Palookaville (SWE), Donna and the Dynamiters",
+   "19:45",
+   "The Beat from Palookaville & Donna and the Dynamiters",
    "Klubi",
    "other",
    0,
@@ -890,15 +935,6 @@
   ],
   [
    "2027-01-29",
-   "09:45",
-   "Open Rehearsal",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tamperefilharmonia.fi/en/tapahtuma/?event-id=6a327689a7cd070007b2df8c&date=29.01.2027&time=09.45+-+13.00"
-  ],
-  [
-   "2027-01-29",
    "17:00",
    "Tampere Chamber Music: Beethovenin sonaatit 4–5",
    "Tampere-talo",
@@ -1097,15 +1133,6 @@
   ],
   [
    "2027-02-13",
-   "14:00",
-   "Tampere Philharmonic Orchestra presents: Jazz Club Vibes",
-   "G Livelab Tampere",
-   "classical",
-   0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/tampere-philharmonic-orchestra-presents-jazz-club-vibes/"
-  ],
-  [
-   "2027-02-13",
    "20:00",
    "Kaseva",
    "Klubi",
@@ -1232,6 +1259,15 @@
   ],
   [
    "2027-02-27",
+   "15:00",
+   "Puccini: Turandot",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-2/"
+  ],
+  [
+   "2027-02-27",
    "",
    "Mikko Alatalo & Brothers Band / Coitus Int 50 Revival, Alwari Tuohitorvi Revisited, Nolo & Rähjä, Sidi & Hermottomat: Suuri Manserock-spektaakkeli:",
    "Pakkahuone",
@@ -1301,15 +1337,6 @@
    "festival",
    0,
    "https://www.tampere-talo.fi/tapahtuma/tampere-kuplii-2027-2/"
-  ],
-  [
-   "2027-03-06",
-   "15:00",
-   "Puccini: Turandot",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-4/"
   ],
   [
    "2027-03-06",
@@ -1618,6 +1645,15 @@
    "https://tullikamari.fi/tapahtumat/helena-lerkkanen-jani-helenius-06-04-2027/"
   ],
   [
+   "2027-04-08",
+   "",
+   "Crownshift",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/crownshift-08-04-2027/"
+  ],
+  [
    "2027-04-09",
    "21:00",
    "Vesterinen Yhtyeineen: Paluu Pakkahuoneelle",
@@ -1670,15 +1706,6 @@
    "classical",
    0,
    "https://www.tampere-talo.fi/tapahtuma/blind-symphony/"
-  ],
-  [
-   "2027-04-11",
-   "15:00",
-   "Afternoon of Fauns: Humourist & Activist",
-   "Sara Hildén Art Museum",
-   "classical",
-   0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/afternoon-of-fauns-humourist-activist/"
   ],
   [
    "2027-04-11",
