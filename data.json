@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-16 07:36 UTC",
+ "generated": "2026-12-16 14:42 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
   "pakkahuone": "OK",
   "keikat_live": "OK",
-  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "vastavirta": "OK",
+  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
   "tampere_kirjastot": "OK",
@@ -14,7 +14,7 @@
   "kohokohdat": "OK"
  },
  "carried_over": {
-  "meteli": "2026-12-16 03:07 UTC"
+  "meteli": "2026-12-16 07:36 UTC"
  },
  "events": [
   [
@@ -547,6 +547,15 @@
    "other",
    0,
    "https://www.tampere-talo.fi/tapahtuma/konstan-joulu/"
+  ],
+  [
+   "2026-12-22",
+   "20:00",
+   "Tietovisa",
+   "Terassi Pub Yläkerta",
+   "other",
+   1,
+   "https://www.vastavirta.net"
   ],
   [
    "2026-12-24",
@@ -1195,6 +1204,15 @@
    "other",
    0,
    "https://www.tampere-talo.fi/tapahtuma/suuret-leffahitit/"
+  ],
+  [
+   "2027-01-22",
+   "20:30",
+   "Hero Dishonest, Ydinperhe, Punio, Rääkkäys",
+   "Vastavirta-Klubi",
+   "other",
+   0,
+   "https://www.vastavirta.net"
   ],
   [
    "2027-01-22",
@@ -2269,12 +2287,12 @@
   ],
   [
    "2027-03-20",
-   "14:00",
+   "18:00",
    "RAPARPERITAIVAS – Ilta Göstä Sundqvistin kanssa",
    "Tampere-talo",
    "other",
    0,
-   "https://www.tampere-talo.fi/tapahtuma/raparperitaivas-ilta-gosta-sundqvistin-kanssa/"
+   "https://www.tampere-talo.fi/tapahtuma/raparperitaivas-ilta-gosta-sundqvistin-kanssa-2/"
   ],
   [
    "2027-03-20",
