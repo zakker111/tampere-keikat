@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 10:04 UTC",
+ "generated": "2026-12-17 14:34 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
@@ -7,8 +7,8 @@
   "puistokonsertit": "NO_UPCOMING_EVENTS",
   "keikat_live": "OK",
   "vastavirta": "OK",
-  "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
+  "tampere_filharmonia": "OK",
   "tampere_kirjastot": "OK",
   "meteli": "BLOCKED",
   "kohokohdat": "OK"
@@ -59,15 +59,6 @@
    "classical",
    0,
    "https://keikat.live/keikka/9531-pala-joulua-konsertti-kiireeton-kahvihetki-tarinallisten-joululaulujen-aarella"
-  ],
-  [
-   "2026-12-17",
-   "19:00",
-   "Santtu-Matias Rouvali & Alena Baeva",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/santtu-matias-rouvali-alena-baeva/"
   ],
   [
    "2026-12-17",
@@ -158,6 +149,15 @@
    "other",
    0,
    "https://www.tampere-talo.fi/tapahtuma/erja-lyytinen-friends-blue-christmas-2026/"
+  ],
+  [
+   "2026-12-18",
+   "19:00",
+   "Santtu-Matias Rouvali & Alena Baeva",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/santtu-matias-rouvali-alena-baeva-2/"
   ],
   [
    "2026-12-18",
@@ -1466,12 +1466,21 @@
   ],
   [
    "2027-03-20",
-   "14:00",
+   "18:00",
    "RAPARPERITAIVAS – Ilta Göstä Sundqvistin kanssa",
    "Tampere-talo",
    "other",
    0,
-   "https://www.tampere-talo.fi/tapahtuma/raparperitaivas-ilta-gosta-sundqvistin-kanssa/"
+   "https://www.tampere-talo.fi/tapahtuma/raparperitaivas-ilta-gosta-sundqvistin-kanssa-2/"
+  ],
+  [
+   "2027-03-20",
+   "19:00",
+   "Black Swan",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/black-swan-joutsenlammen-katketty-tarina/"
   ],
   [
    "2027-03-20",
@@ -1481,15 +1490,6 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/pulse-20-03-2027/"
-  ],
-  [
-   "2027-03-21",
-   "14:00",
-   "Black Swan",
-   "Tampere-talo",
-   "other",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/black-swan-joutsenlammen-katketty-tarina-2/"
   ],
   [
    "2027-03-21",
