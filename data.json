@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 14:34 UTC",
+ "generated": "2026-12-17 20:01 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
@@ -7,23 +7,14 @@
   "puistokonsertit": "NO_UPCOMING_EVENTS",
   "keikat_live": "OK",
   "vastavirta": "OK",
-  "tampere_talo": "OK",
   "tampere_filharmonia": "OK",
+  "tampere_talo": "OK",
   "tampere_kirjastot": "OK",
   "meteli": "BLOCKED",
   "kohokohdat": "OK"
  },
  "carried_over": {},
  "events": [
-  [
-   "2026-12-17",
-   "18:00",
-   "Metso LIVE: Rebekka Holi",
-   "Pääkirjasto Metso",
-   "other",
-   1,
-   "https://tapahtumat.tampere.fi/fi-FI/page/6aaa77403e3e8f000747c048"
-  ],
   [
    "2026-12-17",
    "18:00",
@@ -59,6 +50,15 @@
    "classical",
    0,
    "https://keikat.live/keikka/9531-pala-joulua-konsertti-kiireeton-kahvihetki-tarinallisten-joululaulujen-aarella"
+  ],
+  [
+   "2026-12-17",
+   "19:00",
+   "Santtu-Matias Rouvali & Alena Baeva",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/santtu-matias-rouvali-alena-baeva/"
   ],
   [
    "2026-12-17",
@@ -153,15 +153,6 @@
   [
    "2026-12-18",
    "19:00",
-   "Santtu-Matias Rouvali & Alena Baeva",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/santtu-matias-rouvali-alena-baeva-2/"
-  ],
-  [
-   "2026-12-18",
-   "19:00",
    "Oudot Ajat (21.15), Moppi akustinen yhtye (20.15), Topi Korhonen Kerho (19.15)",
    "Terassi Pub Yläkerta",
    "other",
@@ -171,20 +162,20 @@
   [
    "2026-12-18",
    "19:45",
-   "Cledos & Dw: Closed Rooms Tour:",
-   "Pakkahuone",
-   "other",
-   0,
-   "https://tullikamari.fi/tapahtumat/cledos-with-support-from-dw-18-12-2026/"
-  ],
-  [
-   "2026-12-18",
-   "19:45",
    "Closed Rooms Tour: Cledos",
    "Tullikamarin Klubi",
    "hiphop",
    0,
    "https://keikat.live/keikka/8072-closed-rooms-tour-cledos"
+  ],
+  [
+   "2026-12-18",
+   "20:00",
+   "Cledos & Dw: Closed Rooms Tour:",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/cledos-with-support-from-dw-18-12-2026/"
   ],
   [
    "2026-12-18",
@@ -1376,6 +1367,15 @@
   ],
   [
    "2027-03-12",
+   "00:00",
+   "DJ Ibusal",
+   "Klubi",
+   "electronic",
+   0,
+   "https://tullikamari.fi/tapahtumat/dj-ibusal-12-03-2027/"
+  ],
+  [
+   "2027-03-12",
    "",
    "KUUMAA",
    "Pakkahuone",
@@ -1466,12 +1466,12 @@
   ],
   [
    "2027-03-20",
-   "18:00",
+   "14:00",
    "RAPARPERITAIVAS – Ilta Göstä Sundqvistin kanssa",
    "Tampere-talo",
    "other",
    0,
-   "https://www.tampere-talo.fi/tapahtuma/raparperitaivas-ilta-gosta-sundqvistin-kanssa-2/"
+   "https://www.tampere-talo.fi/tapahtuma/raparperitaivas-ilta-gosta-sundqvistin-kanssa/"
   ],
   [
    "2027-03-20",
@@ -1969,6 +1969,15 @@
    "https://tullikamari.fi/tapahtumat/kuusumun-profeetta-05-05-2027/"
   ],
   [
+   "2027-05-07",
+   "",
+   "Havukruunu, Cryptic Hatred: Surujen Suomi Tour 2027",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/havukruunu-cryptic-hatred-07-05-2027/"
+  ],
+  [
    "2027-05-14",
    "19:00",
    "Pastoraali ja mandariini",
@@ -2003,6 +2012,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/keiski-eno-20-05-2027/"
+  ],
+  [
+   "2027-05-20",
+   "",
+   "IKINÄ, Fear of Domination",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/ikina-fear-of-domination-20-05-2027/"
   ],
   [
    "2027-05-21",
