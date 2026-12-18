@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 09:53 UTC",
+ "generated": "2026-12-18 14:05 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
@@ -7,8 +7,8 @@
   "keikat_live": "OK",
   "vastavirta": "OK",
   "puistokonsertit": "NO_UPCOMING_EVENTS",
-  "tampere_talo": "OK",
   "tampere_filharmonia": "OK",
+  "tampere_talo": "OK",
   "tampere_kirjastot": "OK",
   "meteli": "BLOCKED",
   "kohokohdat": "OK"
@@ -1214,6 +1214,15 @@
   ],
   [
    "2027-02-20",
+   "20:30",
+   "Notkea Rotta",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/notkea-rotta-20-02-2027/"
+  ],
+  [
+   "2027-02-20",
    "",
    "UMK Viewing Party",
    "Pakkahuone",
@@ -1274,6 +1283,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/mouhous-26-02-2027/"
+  ],
+  [
+   "2027-02-27",
+   "15:00",
+   "Puccini: Turandot",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot/"
   ],
   [
    "2027-02-27",
@@ -1373,15 +1391,6 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/high-school-dropouts-mtvkid-10-03-2027/"
-  ],
-  [
-   "2027-03-11",
-   "18:30",
-   "Puccini: Turandot",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-6/"
   ],
   [
    "2027-03-12",
@@ -1672,6 +1681,15 @@
    "https://tullikamari.fi/tapahtumat/helena-lerkkanen-jani-helenius-06-04-2027/"
   ],
   [
+   "2027-04-07",
+   "",
+   "King King (UK)",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/king-king-uk-07-04-2027/"
+  ],
+  [
    "2027-04-08",
    "",
    "Crownshift",
@@ -1796,6 +1814,15 @@
    "classical",
    0,
    "https://www.tampere-talo.fi/tapahtuma/mozart-ja-merenneito/"
+  ],
+  [
+   "2027-04-16",
+   "",
+   "Radiopuhelimet + Echo Is Your Love, TBA",
+   "Klubi",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/radiopuhelimet-echo-is-your-love-tba-16-04-2027/"
   ],
   [
    "2027-04-17",
