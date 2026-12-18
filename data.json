@@ -1,119 +1,20 @@
 {
- "generated": "2026-12-17 20:01 UTC",
+ "generated": "2026-12-18 09:53 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
   "pakkahuone": "OK",
-  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "keikat_live": "OK",
   "vastavirta": "OK",
-  "tampere_filharmonia": "OK",
+  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "tampere_talo": "OK",
+  "tampere_filharmonia": "OK",
   "tampere_kirjastot": "OK",
   "meteli": "BLOCKED",
   "kohokohdat": "OK"
  },
  "carried_over": {},
  "events": [
-  [
-   "2026-12-17",
-   "18:00",
-   "Pojat, Vandaalit, Vaavi",
-   "Tullikamarin Klubi",
-   "electronic",
-   0,
-   "https://keikat.live/keikka/2185-pojat-vandaalit-vaavi"
-  ],
-  [
-   "2026-12-17",
-   "18:00",
-   "Osmo Ikonen: Joulujuhlat-kiertue",
-   "G Livelab",
-   "other",
-   0,
-   "https://keikat.live/keikka/5764-osmo-ikonen-joulujuhlat-kiertue"
-  ],
-  [
-   "2026-12-17",
-   "18:30",
-   "Pojat & Vandaalit & Vaavi",
-   "Klubi",
-   "other",
-   0,
-   "https://tullikamari.fi/tapahtumat/pojat-vandaalit-vaavi-17-12-2026/"
-  ],
-  [
-   "2026-12-17",
-   "18:30",
-   "Pala joulua -konsertti: Kiireetön kahvihetki tarinallisten joululaulujen äärellä",
-   "Satakunnankatu 18",
-   "classical",
-   0,
-   "https://keikat.live/keikka/9531-pala-joulua-konsertti-kiireeton-kahvihetki-tarinallisten-joululaulujen-aarella"
-  ],
-  [
-   "2026-12-17",
-   "19:00",
-   "Santtu-Matias Rouvali & Alena Baeva",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/santtu-matias-rouvali-alena-baeva/"
-  ],
-  [
-   "2026-12-17",
-   "19:00",
-   "Pekko Käppi & K:H:H:L",
-   "Kulttuuritalo Telakka",
-   "classical",
-   0,
-   "https://keikat.live/keikka/7301-pekko-kappi-k-h-h-l"
-  ],
-  [
-   "2026-12-17",
-   "19:00",
-   "Kortetcello: Jouluisia lauluja",
-   "Bar Oma",
-   "other",
-   0,
-   "https://keikat.live/keikka/8611-kortetcello-jouluisia-lauluja"
-  ],
-  [
-   "2026-12-17",
-   "19:30",
-   "Ida Elinan Joulu",
-   "Tampere-talo",
-   "other",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/ida-elinan-joulu/"
-  ],
-  [
-   "2026-12-17",
-   "20:00",
-   "Maanalaisen JAMIT!",
-   "Kulttuurikeskus Maanalainen",
-   "electronic",
-   0,
-   "https://keikat.live/keikka/10402-maanalaisen-jamit"
-  ],
-  [
-   "2026-12-17",
-   "20:00",
-   "Kikkerikisat",
-   "Terassi Pub Yläkerta",
-   "other",
-   1,
-   "https://www.vastavirta.net"
-  ],
-  [
-   "2026-12-17",
-   "",
-   "Linda Lampenius ja Perttu Kivilaakso joulukonsertissa Tampereella",
-   "Tampereen tuomiokirkko",
-   "other",
-   0,
-   "https://kohokohdat.fi/tampere/tapahtuma/linda-lampenius-ja-perttu-kivilaakso-joulukonsertissa-tampereella/"
-  ],
   [
    "2026-12-18",
    "17:00",
@@ -149,6 +50,15 @@
    "other",
    0,
    "https://www.tampere-talo.fi/tapahtuma/erja-lyytinen-friends-blue-christmas-2026/"
+  ],
+  [
+   "2026-12-18",
+   "19:00",
+   "Santtu-Matias Rouvali & Alena Baeva",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/santtu-matias-rouvali-alena-baeva-2/"
   ],
   [
    "2026-12-18",
@@ -278,21 +188,21 @@
   ],
   [
    "2026-12-19",
-   "11:30",
-   "Joululounas Scandic Rosendahl",
-   "Ravintola Rosendahl",
-   "other",
-   0,
-   "https://kohokohdat.fi/tampere/tapahtuma/joululounas-scandic-rosendahl-2/"
-  ],
-  [
-   "2026-12-19",
    "15:00",
    "Jepa Lambert – Soulful Christmas",
    "Tampere-talo",
    "other",
    0,
    "https://www.tampere-talo.fi/tapahtuma/jepa-lambert-soulful-christmas-2/"
+  ],
+  [
+   "2026-12-19",
+   "16:00",
+   "Pizza e Birra: Riku Breilin",
+   "Vuolteenkatu 1",
+   "other",
+   0,
+   "https://keikat.live/keikka/10316-pizza-e-birra-riku-breilin"
   ],
   [
    "2026-12-19",
@@ -305,6 +215,33 @@
   ],
   [
    "2026-12-19",
+   "18:00",
+   "Kartanon komediaklubi!",
+   "Hiedanranta",
+   "jazz",
+   0,
+   "https://keikat.live/keikka/5539-kartanon-komediaklubi"
+  ],
+  [
+   "2026-12-19",
+   "19:00",
+   "BESS",
+   "Tavara-asema",
+   "pop",
+   0,
+   "https://keikat.live/keikka/4009-bess"
+  ],
+  [
+   "2026-12-19",
+   "19:00",
+   "Popeda + DJ Juissi",
+   "Tullikamarin Klubi",
+   "electronic",
+   0,
+   "https://keikat.live/keikka/6054-popeda-dj-juissi"
+  ],
+  [
+   "2026-12-19",
    "19:00",
    "Jaakko & Jay (21.00), Afternoon Omens (20.00), Kirjakerho (19.00)",
    "Terassi Pub Yläkerta",
@@ -314,12 +251,75 @@
   ],
   [
    "2026-12-19",
+   "20:00",
+   "NOKIA ARENAN AITIOT: Raskasta Joulua",
+   "Nokia Arena",
+   "other",
+   0,
+   "https://keikat.live/keikka/2179-nokia-arenan-aitiot-raskasta-joulua"
+  ],
+  [
+   "2026-12-19",
+   "20:00",
+   "Michael Bleu, Aro",
+   "Kulttuuritalo Telakka",
+   "iskelma",
+   0,
+   "https://keikat.live/keikka/4532-michael-bleu-aro"
+  ],
+  [
+   "2026-12-19",
+   "20:00",
+   "Emma Salokoski & Ilmiliekki Quartet: Joulu, joulu, jul",
+   "G Livelab",
+   "jazz",
+   0,
+   "https://keikat.live/keikka/5811-emma-salokoski-ilmiliekki-quartet-joulu-joulu-jul"
+  ],
+  [
+   "2026-12-19",
+   "20:00",
+   "Nenerchy",
+   "Tullikamarin Klubi",
+   "rock",
+   0,
+   "https://keikat.live/keikka/5831-nenerchy"
+  ],
+  [
+   "2026-12-19",
+   "20:00",
+   "Deitti-ilta Kartanolla!",
+   "Hiedanranta",
+   "other",
+   0,
+   "https://keikat.live/keikka/9116-deitti-ilta-kartanolla"
+  ],
+  [
+   "2026-12-19",
+   "20:00",
+   "Texas Oil Live @ Desibeli",
+   "Ravintola Suoma",
+   "other",
+   0,
+   "https://keikat.live/keikka/12033-texas-oil-live-desibeli"
+  ],
+  [
+   "2026-12-19",
    "21:00",
    "Popeda",
    "Pakkahuone",
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/popeda-dj-juissi-19-12-2026/"
+  ],
+  [
+   "2026-12-19",
+   "21:00",
+   "Jeffrey Moon",
+   "Katubaari Axu",
+   "classical",
+   0,
+   "https://keikat.live/keikka/10951-jeffrey-moon"
   ],
   [
    "2026-12-19",
@@ -338,6 +338,24 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/nenerchy-19-12-2026/"
+  ],
+  [
+   "2026-12-19",
+   "22:00",
+   "Ilona Tampere: Timo Pieni Huijaus & Uniikki K-22",
+   "Viihdemaailma Ilona",
+   "other",
+   0,
+   "https://keikat.live/keikka/6668-ilona-tampere-timo-pieni-huijaus-uniikki-k-22"
+  ],
+  [
+   "2026-12-19",
+   "23:30",
+   "Sokka irti – suomalaisen musiikin superdisko DJ:t Antti H & Sami",
+   "Tavara-asema",
+   "pop",
+   0,
+   "https://keikat.live/keikka/11373-sokka-irti-suomalaisen-musiikin-superdisko-dj-t-antti-h-sami"
   ],
   [
    "2026-12-19",
@@ -882,11 +900,11 @@
   [
    "2027-01-28",
    "19:00",
-   "Tampere Chamber Music: Avajaiskonsertti – Beethovenin sonaatit 1–3",
+   "Tampere Chamber Music: Avajaiskonsertti – Beethovenin sonaatit 2, 4 & 3",
    "Tampere-talo",
    "classical",
    0,
-   "https://www.tampere-talo.fi/tapahtuma/tampere-chamber-music-avajaiskonsertti-beethovenin-sonaatit-1-3/"
+   "https://www.tampere-talo.fi/tapahtuma/tampere-chamber-music-beethovenin-sonaatit-2-4-3/"
   ],
   [
    "2027-01-28",
@@ -918,11 +936,11 @@
   [
    "2027-01-29",
    "17:00",
-   "Tampere Chamber Music: Beethovenin sonaatit 4–5",
+   "Tampere Chamber Music: Beethovenin sonaatit 1 & 5",
    "Tampere-talo",
    "classical",
    0,
-   "https://www.tampere-talo.fi/tapahtuma/tampere-chamber-music-beethovenin-sonaatit-4-ja-5/"
+   "https://www.tampere-talo.fi/tapahtuma/tampere-chamber-music-beethovenin-sonaatit-1-5/"
   ],
   [
    "2027-01-29",
@@ -1259,15 +1277,6 @@
   ],
   [
    "2027-02-27",
-   "15:00",
-   "Puccini: Turandot",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot/"
-  ],
-  [
-   "2027-02-27",
    "",
    "Mikko Alatalo & Brothers Band / Coitus Int 50 Revival, Alwari Tuohitorvi Revisited, Nolo & Rähjä, Sidi & Hermottomat: Suuri Manserock-spektaakkeli:",
    "Pakkahuone",
@@ -1364,6 +1373,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/high-school-dropouts-mtvkid-10-03-2027/"
+  ],
+  [
+   "2027-03-11",
+   "18:30",
+   "Puccini: Turandot",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-6/"
   ],
   [
    "2027-03-12",
