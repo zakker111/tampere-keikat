@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-18 23:01 UTC",
+ "generated": "2026-12-19 09:29 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
-  "tampere_filharmonia": "NO_EVENTS_OR_PARSE_FAILURE",
+  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "pakkahuone": "OK",
   "keikat_live": "OK",
-  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "vastavirta": "OK",
+  "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
   "tampere_kirjastot": "OK",
   "meteli": "BLOCKED",
@@ -16,195 +16,6 @@
  "carried_over": {},
  "events": [
   [
-   "2026-12-18",
-   "16:00",
-   "Pizza e Birra: Riku Breilin",
-   "Vuolteenkatu 1",
-   "other",
-   0,
-   "https://keikat.live/keikka/10316-pizza-e-birra-riku-breilin"
-  ],
-  [
-   "2026-12-18",
-   "18:00",
-   "Kartanon komediaklubi!",
-   "Hiedanranta",
-   "jazz",
-   0,
-   "https://keikat.live/keikka/5539-kartanon-komediaklubi"
-  ],
-  [
-   "2026-12-18",
-   "19:00",
-   "Erja Lyytinen & Friends: Blue Christmas 2026",
-   "Tampere-talo",
-   "other",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/erja-lyytinen-friends-blue-christmas-2026/"
-  ],
-  [
-   "2026-12-18",
-   "19:00",
-   "Santtu-Matias Rouvali & Alena Baeva",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/santtu-matias-rouvali-alena-baeva-2/"
-  ],
-  [
-   "2026-12-18",
-   "19:00",
-   "BESS",
-   "Tavara-asema",
-   "pop",
-   0,
-   "https://keikat.live/keikka/4009-bess"
-  ],
-  [
-   "2026-12-18",
-   "19:00",
-   "Popeda + DJ Juissi",
-   "Tullikamarin Klubi",
-   "electronic",
-   0,
-   "https://keikat.live/keikka/6054-popeda-dj-juissi"
-  ],
-  [
-   "2026-12-18",
-   "19:00",
-   "Oudot Ajat (21.15), Moppi akustinen yhtye (20.15), Topi Korhonen Kerho (19.15)",
-   "Terassi Pub Yläkerta",
-   "other",
-   1,
-   "https://facebook.com/events/s/oudot-ajat-mopin-uusi-akustine/1599875615505115/"
-  ],
-  [
-   "2026-12-18",
-   "20:00",
-   "Cledos & Dw: Closed Rooms Tour:",
-   "Pakkahuone",
-   "other",
-   0,
-   "https://tullikamari.fi/tapahtumat/cledos-with-support-from-dw-18-12-2026/"
-  ],
-  [
-   "2026-12-18",
-   "20:00",
-   "NOKIA ARENAN AITIOT: Raskasta Joulua",
-   "Nokia Arena",
-   "other",
-   0,
-   "https://keikat.live/keikka/2179-nokia-arenan-aitiot-raskasta-joulua"
-  ],
-  [
-   "2026-12-18",
-   "20:00",
-   "Michael Bleu, Aro",
-   "Kulttuuritalo Telakka",
-   "iskelma",
-   0,
-   "https://keikat.live/keikka/4532-michael-bleu-aro"
-  ],
-  [
-   "2026-12-18",
-   "20:00",
-   "Emma Salokoski & Ilmiliekki Quartet: Joulu, joulu, jul",
-   "G Livelab",
-   "jazz",
-   0,
-   "https://keikat.live/keikka/5811-emma-salokoski-ilmiliekki-quartet-joulu-joulu-jul"
-  ],
-  [
-   "2026-12-18",
-   "20:00",
-   "Nenerchy",
-   "Tullikamarin Klubi",
-   "rock",
-   0,
-   "https://keikat.live/keikka/5831-nenerchy"
-  ],
-  [
-   "2026-12-18",
-   "20:00",
-   "Deitti-ilta Kartanolla!",
-   "Hiedanranta",
-   "other",
-   0,
-   "https://keikat.live/keikka/9116-deitti-ilta-kartanolla"
-  ],
-  [
-   "2026-12-18",
-   "20:00",
-   "Texas Oil Live @ Desibeli",
-   "Ravintola Suoma",
-   "other",
-   0,
-   "https://keikat.live/keikka/12033-texas-oil-live-desibeli"
-  ],
-  [
-   "2026-12-18",
-   "21:00",
-   "Jeffrey Moon",
-   "Katubaari Axu",
-   "classical",
-   0,
-   "https://keikat.live/keikka/10951-jeffrey-moon"
-  ],
-  [
-   "2026-12-18",
-   "21:00",
-   "Sewer Altar, Tunkio, Bolt Cross, Dross",
-   "Vastavirta-Klubi",
-   "other",
-   0,
-   "https://www.vastavirta.net"
-  ],
-  [
-   "2026-12-18",
-   "22:00",
-   "Horsepower",
-   "Klubi",
-   "other",
-   0,
-   "https://tullikamari.fi/tapahtumat/horsepower-40-vuotisjuhlakeikka-18-12-2026/"
-  ],
-  [
-   "2026-12-18",
-   "22:00",
-   "Ilona Tampere: Timo Pieni Huijaus & Uniikki K-22",
-   "Viihdemaailma Ilona",
-   "other",
-   0,
-   "https://keikat.live/keikka/6668-ilona-tampere-timo-pieni-huijaus-uniikki-k-22"
-  ],
-  [
-   "2026-12-18",
-   "23:30",
-   "Sokka irti – suomalaisen musiikin superdisko DJ:t Antti H & Sami",
-   "Tavara-asema",
-   "pop",
-   0,
-   "https://keikat.live/keikka/11373-sokka-irti-suomalaisen-musiikin-superdisko-dj-t-antti-h-sami"
-  ],
-  [
-   "2026-12-18",
-   "",
-   "DJ Arttu Seppänen: Jytää ja iskelmää",
-   "Klubi",
-   "electronic",
-   0,
-   "https://tullikamari.fi/tapahtumat/dj-arttu-seppanen-18-12-2026/"
-  ],
-  [
-   "2026-12-18",
-   "",
-   "NO HOPE FOR MANKIND part XII – Automated Downfall",
-   "Desibeli tapahtumat",
-   "other",
-   0,
-   "https://kohokohdat.fi/tampere/tapahtuma/no-hope-for-mankind-part-xii-automated-downfall/"
-  ],
-  [
    "2026-12-19",
    "15:00",
    "Jepa Lambert – Soulful Christmas",
@@ -212,6 +23,15 @@
    "other",
    0,
    "https://www.tampere-talo.fi/tapahtuma/jepa-lambert-soulful-christmas-2/"
+  ],
+  [
+   "2026-12-19",
+   "16:00",
+   "Pizza e Birra: Riku Breilin",
+   "Vuolteenkatu 1",
+   "other",
+   0,
+   "https://keikat.live/keikka/10316-pizza-e-birra-riku-breilin"
   ],
   [
    "2026-12-19",
@@ -225,11 +45,29 @@
   [
    "2026-12-19",
    "18:00",
-   "Screaming Thunders plays CCR & J.C. Fogerty (lisäkeikka)",
-   "G Livelab",
-   "other",
+   "Kartanon komediaklubi!",
+   "Hiedanranta",
+   "jazz",
    0,
-   "https://keikat.live/keikka/5656-screaming-thunders-plays-ccr-j-c-fogerty-lisakeikka"
+   "https://keikat.live/keikka/5539-kartanon-komediaklubi"
+  ],
+  [
+   "2026-12-19",
+   "19:00",
+   "BESS",
+   "Tavara-asema",
+   "pop",
+   0,
+   "https://keikat.live/keikka/4009-bess"
+  ],
+  [
+   "2026-12-19",
+   "19:00",
+   "Popeda + DJ Juissi",
+   "Tullikamarin Klubi",
+   "electronic",
+   0,
+   "https://keikat.live/keikka/6054-popeda-dj-juissi"
   ],
   [
    "2026-12-19",
@@ -242,12 +80,75 @@
   ],
   [
    "2026-12-19",
+   "20:00",
+   "NOKIA ARENAN AITIOT: Raskasta Joulua",
+   "Nokia Arena",
+   "other",
+   0,
+   "https://keikat.live/keikka/2179-nokia-arenan-aitiot-raskasta-joulua"
+  ],
+  [
+   "2026-12-19",
+   "20:00",
+   "Michael Bleu, Aro",
+   "Kulttuuritalo Telakka",
+   "iskelma",
+   0,
+   "https://keikat.live/keikka/4532-michael-bleu-aro"
+  ],
+  [
+   "2026-12-19",
+   "20:00",
+   "Emma Salokoski & Ilmiliekki Quartet: Joulu, joulu, jul",
+   "G Livelab",
+   "jazz",
+   0,
+   "https://keikat.live/keikka/5811-emma-salokoski-ilmiliekki-quartet-joulu-joulu-jul"
+  ],
+  [
+   "2026-12-19",
+   "20:00",
+   "Nenerchy",
+   "Tullikamarin Klubi",
+   "rock",
+   0,
+   "https://keikat.live/keikka/5831-nenerchy"
+  ],
+  [
+   "2026-12-19",
+   "20:00",
+   "Deitti-ilta Kartanolla!",
+   "Hiedanranta",
+   "other",
+   0,
+   "https://keikat.live/keikka/9116-deitti-ilta-kartanolla"
+  ],
+  [
+   "2026-12-19",
+   "20:00",
+   "Texas Oil Live @ Desibeli",
+   "Ravintola Suoma",
+   "other",
+   0,
+   "https://keikat.live/keikka/12033-texas-oil-live-desibeli"
+  ],
+  [
+   "2026-12-19",
    "21:00",
    "Popeda",
    "Pakkahuone",
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/popeda-dj-juissi-19-12-2026/"
+  ],
+  [
+   "2026-12-19",
+   "21:00",
+   "Jeffrey Moon",
+   "Katubaari Axu",
+   "classical",
+   0,
+   "https://keikat.live/keikka/10951-jeffrey-moon"
   ],
   [
    "2026-12-19",
@@ -269,6 +170,24 @@
   ],
   [
    "2026-12-19",
+   "22:00",
+   "Ilona Tampere: Timo Pieni Huijaus & Uniikki K-22",
+   "Viihdemaailma Ilona",
+   "other",
+   0,
+   "https://keikat.live/keikka/6668-ilona-tampere-timo-pieni-huijaus-uniikki-k-22"
+  ],
+  [
+   "2026-12-19",
+   "23:30",
+   "Sokka irti – suomalaisen musiikin superdisko DJ:t Antti H & Sami",
+   "Tavara-asema",
+   "pop",
+   0,
+   "https://keikat.live/keikka/11373-sokka-irti-suomalaisen-musiikin-superdisko-dj-t-antti-h-sami"
+  ],
+  [
+   "2026-12-19",
    "",
    "DJ:t Serial Kitty & Riku: Meininkidisko",
    "Klubi",
@@ -284,6 +203,15 @@
    "other",
    0,
    "https://kohokohdat.fi/tampere/tapahtuma/raskasta-joulua-tampereella/"
+  ],
+  [
+   "2026-12-20",
+   "18:00",
+   "Screaming Thunders plays CCR & J.C. Fogerty (lisäkeikka)",
+   "G Livelab",
+   "other",
+   0,
+   "https://keikat.live/keikka/5656-screaming-thunders-plays-ccr-j-c-fogerty-lisakeikka"
   ],
   [
    "2026-12-20",
@@ -836,6 +764,15 @@
   ],
   [
    "2027-01-29",
+   "09:45",
+   "Open Rehearsal",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tamperefilharmonia.fi/en/tapahtuma/?event-id=6a327689a7cd070007b2df8c&date=29.01.2027&time=09.45+-+13.00"
+  ],
+  [
+   "2027-01-29",
    "17:00",
    "Tampere Chamber Music: Beethovenin sonaatit 1 & 5",
    "Tampere-talo",
@@ -1040,6 +977,15 @@
    "electronic",
    0,
    "https://tullikamari.fi/tapahtumat/djs-koolla-victoria-line-slaya-bit-12-02-2027/"
+  ],
+  [
+   "2027-02-13",
+   "14:00",
+   "Tampere Philharmonic Orchestra presents: Jazz Club Vibes",
+   "G Livelab Tampere",
+   "classical",
+   0,
+   "https://www.tamperefilharmonia.fi/en/dynamic-event/tampere-philharmonic-orchestra-presents-jazz-club-vibes/"
   ],
   [
    "2027-02-13",
@@ -1652,6 +1598,15 @@
    "classical",
    0,
    "https://www.tampere-talo.fi/tapahtuma/blind-symphony/"
+  ],
+  [
+   "2027-04-11",
+   "15:00",
+   "Afternoon of Fauns: Humourist & Activist",
+   "Sara Hildén Art Museum",
+   "classical",
+   0,
+   "https://www.tamperefilharmonia.fi/en/dynamic-event/afternoon-of-fauns-humourist-activist/"
   ],
   [
    "2027-04-11",
