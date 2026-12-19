@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-19 13:30 UTC",
+ "generated": "2026-12-19 19:20 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
   "pakkahuone": "OK",
-  "keikat_live": "OK",
   "puistokonsertit": "NO_UPCOMING_EVENTS",
+  "keikat_live": "OK",
   "vastavirta": "OK",
   "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
@@ -194,15 +194,6 @@
    "electronic",
    0,
    "https://tullikamari.fi/tapahtumat/djt-serial-kitty-riku-19-12-2026/"
-  ],
-  [
-   "2026-12-19",
-   "",
-   "Raskasta Joulua 2026 -metallijoulukonsertti Tampereella",
-   "Nokia Arena",
-   "other",
-   0,
-   "https://kohokohdat.fi/tampere/tapahtuma/raskasta-joulua-tampereella/"
   ],
   [
    "2026-12-20",
@@ -1124,6 +1115,15 @@
   ],
   [
    "2027-02-27",
+   "15:00",
+   "Puccini: Turandot",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot/"
+  ],
+  [
+   "2027-02-27",
    "",
    "Mikko Alatalo & Brothers Band / Coitus Int 50 Revival, Alwari Tuohitorvi Revisited, Nolo & Rähjä, Sidi & Hermottomat: Suuri Manserock-spektaakkeli:",
    "Pakkahuone",
@@ -1220,15 +1220,6 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/high-school-dropouts-mtvkid-10-03-2027/"
-  ],
-  [
-   "2027-03-11",
-   "18:30",
-   "Puccini: Turandot",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-6/"
   ],
   [
    "2027-03-12",
