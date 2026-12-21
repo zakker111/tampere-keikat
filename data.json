@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-21 10:49 UTC",
+ "generated": "2026-12-21 17:08 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
-  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "pakkahuone": "OK",
   "keikat_live": "NO_EVENTS_OR_PARSE_FAILURE",
+  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "vastavirta": "OK",
   "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
@@ -270,7 +270,7 @@
   [
    "2027-01-09",
    "21:00",
-   "Hannibal & Lecters, Mister Lucy",
+   "Hannibal & Lecters,  Lucy",
    "Vastavirta-Klubi",
    "other",
    0,
