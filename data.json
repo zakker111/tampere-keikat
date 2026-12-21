@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-21 17:08 UTC",
+ "generated": "2026-12-21 20:30 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
+  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "pakkahuone": "OK",
   "keikat_live": "NO_EVENTS_OR_PARSE_FAILURE",
-  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "vastavirta": "OK",
   "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
@@ -15,15 +15,6 @@
  },
  "carried_over": {},
  "events": [
-  [
-   "2026-12-21",
-   "17:00",
-   "Vinyyli-illat",
-   "Pääkirjasto Metso",
-   "electronic",
-   1,
-   "https://tapahtumat.tampere.fi/fi-FI/page/6a74881751d559000726da7f"
-  ],
   [
    "2026-12-21",
    "18:00",
