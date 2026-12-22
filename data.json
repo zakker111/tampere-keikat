@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-22 01:44 UTC",
+ "generated": "2026-12-22 10:28 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
   "pakkahuone": "OK",
   "keikat_live": "NO_EVENTS_OR_PARSE_FAILURE",
-  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "vastavirta": "OK",
+  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
   "tampere_kirjastot": "OK",
@@ -1285,6 +1285,15 @@
    "https://www.tampere-talo.fi/tapahtuma/antti-paalanen/"
   ],
   [
+   "2027-04-04",
+   "18:00",
+   "Angélique Kidjo & Youssou N’Dour – Chimes of Freedom Tour",
+   "Tampere-talo",
+   "jazz",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/angelique-kidjo-youssou-ndour-chimes-of-freedom-tour/"
+  ],
+  [
    "2027-04-06",
    "19:00",
    "Club For Five ja Ilmavoimien Big Band: Pave!",
@@ -1476,6 +1485,15 @@
   [
    "2027-04-17",
    "",
+   "VIIVI: Herkkisten liiga tour 2027",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/viivi-17-04-2027/"
+  ],
+  [
+   "2027-04-17",
+   "",
    "good boys: VEACE-TOUR",
    "Klubi",
    "other",
@@ -1643,6 +1661,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/kuusumun-profeetta-05-05-2027/"
+  ],
+  [
+   "2027-05-07",
+   "20:00",
+   "Magic Men – World Tour 2027",
+   "Tampere-talo",
+   "folk",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/magic-men-world-tour-2027/"
   ],
   [
    "2027-05-07",
