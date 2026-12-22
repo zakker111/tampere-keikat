@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-22 10:28 UTC",
+ "generated": "2026-12-22 15:14 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
   "pakkahuone": "OK",
   "keikat_live": "NO_EVENTS_OR_PARSE_FAILURE",
-  "vastavirta": "OK",
   "puistokonsertit": "NO_UPCOMING_EVENTS",
+  "vastavirta": "OK",
   "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
   "tampere_kirjastot": "OK",
@@ -1358,12 +1358,12 @@
   ],
   [
    "2027-04-10",
-   "14:00",
+   "18:00",
    "ABBA – Dancing Queen Show",
    "Tampere-talo",
    "other",
    0,
-   "https://www.tampere-talo.fi/tapahtuma/abba-dancing-queen-show/"
+   "https://www.tampere-talo.fi/tapahtuma/abba-dancing-queen-show-2/"
   ],
   [
    "2027-04-10",
@@ -1399,7 +1399,7 @@
    "Sara Hildén Art Museum",
    "classical",
    0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/afternoon-of-fauns-humourist-activist/"
+   "https://www.tamperefilharmonia.fi/en/tapahtuma/?event-id=6b0035388e81bc0007ed660f&date=11.04.2027&time=15.00+-+16.00"
   ],
   [
    "2027-04-11",
