@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 21:08 UTC",
+ "generated": "2026-12-23 10:13 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
@@ -15,24 +15,6 @@
  },
  "carried_over": {},
  "events": [
-  [
-   "2026-12-22",
-   "19:00",
-   "Konstan joulu",
-   "Tampere-talo",
-   "other",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/konstan-joulu/"
-  ],
-  [
-   "2026-12-22",
-   "20:00",
-   "Tietovisa",
-   "Terassi Pub Yläkerta",
-   "other",
-   1,
-   "https://www.vastavirta.net"
-  ],
   [
    "2026-12-24",
    "19:00",
@@ -293,6 +275,15 @@
    "pop",
    0,
    "https://www.tampere-talo.fi/tapahtuma/kpop-forever/"
+  ],
+  [
+   "2027-01-15",
+   "12:00",
+   "Kirjastokaraoke",
+   "Tesoman kirjasto",
+   "pop",
+   1,
+   "https://tapahtumat.tampere.fi/fi-FI/page/6b2b9718d10cb90007110c8a"
   ],
   [
    "2027-01-15",
@@ -917,15 +908,6 @@
   ],
   [
    "2027-02-27",
-   "15:00",
-   "Puccini: Turandot",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot/"
-  ],
-  [
-   "2027-02-27",
    "",
    "Mikko Alatalo & Brothers Band / Coitus Int 50 Revival, Alwari Tuohitorvi Revisited, Nolo & Rähjä, Sidi & Hermottomat: Suuri Manserock-spektaakkeli:",
    "Pakkahuone",
@@ -1004,6 +986,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/mikael-gabriel-support-mikael-laurent-06-03-2027/"
+  ],
+  [
+   "2027-03-09",
+   "17:00",
+   "Puccini: Turandot",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-5/"
   ],
   [
    "2027-03-09",
@@ -1124,12 +1115,12 @@
   ],
   [
    "2027-03-20",
-   "18:00",
+   "14:00",
    "RAPARPERITAIVAS – Ilta Göstä Sundqvistin kanssa",
    "Tampere-talo",
    "other",
    0,
-   "https://www.tampere-talo.fi/tapahtuma/raparperitaivas-ilta-gosta-sundqvistin-kanssa-2/"
+   "https://www.tampere-talo.fi/tapahtuma/raparperitaivas-ilta-gosta-sundqvistin-kanssa/"
   ],
   [
    "2027-03-20",
@@ -1376,12 +1367,12 @@
   ],
   [
    "2027-04-10",
-   "18:00",
+   "14:00",
    "ABBA – Dancing Queen Show",
    "Tampere-talo",
    "other",
    0,
-   "https://www.tampere-talo.fi/tapahtuma/abba-dancing-queen-show-2/"
+   "https://www.tampere-talo.fi/tapahtuma/abba-dancing-queen-show/"
   ],
   [
    "2027-04-10",
