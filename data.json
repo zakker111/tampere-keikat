@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-23 20:46 UTC",
+ "generated": "2026-12-24 10:26 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
   "puistokonsertit": "NO_UPCOMING_EVENTS",
   "pakkahuone": "OK",
-  "keikat_live": "NO_EVENTS_OR_PARSE_FAILURE",
+  "keikat_live": "OK",
   "vastavirta": "OK",
   "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
@@ -23,6 +23,15 @@
    "other",
    1,
    "https://www.vastavirta.net"
+  ],
+  [
+   "2026-12-25",
+   "17:00",
+   "Live music afterwork - Riika & Dad",
+   "Hämeenkatu 26",
+   "rock",
+   0,
+   "https://keikat.live/keikka/12034-live-music-afterwork-riika-dad"
   ],
   [
    "2026-12-25",
@@ -989,15 +998,6 @@
   ],
   [
    "2027-02-27",
-   "15:00",
-   "Puccini: Turandot",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot/"
-  ],
-  [
-   "2027-02-27",
    "",
    "Mikko Alatalo & Brothers Band / Coitus Int 50 Revival, Alwari Tuohitorvi Revisited, Nolo & Rähjä, Sidi & Hermottomat: Suuri Manserock-spektaakkeli:",
    "Pakkahuone",
@@ -1094,6 +1094,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/high-school-dropouts-mtvkid-10-03-2027/"
+  ],
+  [
+   "2027-03-11",
+   "18:30",
+   "Puccini: Turandot",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-6/"
   ],
   [
    "2027-03-12",
