@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 14:49 UTC",
+ "generated": "2026-12-25 20:35 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [
   "kohokohdat: 502 Server Error: Bad Gateway for url: https://kohokohdat.fi/tampere/tapahtumat-tampere/keikat-tampere-tammikuu/"
@@ -9,8 +9,8 @@
   "keikat_live": "OK",
   "puistokonsertit": "NO_UPCOMING_EVENTS",
   "vastavirta": "OK",
-  "kohokohdat": "FAILED",
   "tampere_filharmonia": "OK",
+  "kohokohdat": "FAILED",
   "tampere_talo": "OK",
   "tampere_kirjastot": "OK",
   "meteli": "BLOCKED"
@@ -919,15 +919,6 @@
   ],
   [
    "2027-02-27",
-   "15:00",
-   "Puccini: Turandot",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot/"
-  ],
-  [
-   "2027-02-27",
    "",
    "Mikko Alatalo & Brothers Band / Coitus Int 50 Revival, Alwari Tuohitorvi Revisited, Nolo & Rähjä, Sidi & Hermottomat: Suuri Manserock-spektaakkeli:",
    "Pakkahuone",
@@ -943,6 +934,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/risto-nevala-duo-02-03-2027/"
+  ],
+  [
+   "2027-03-03",
+   "18:30",
+   "Puccini: Turandot",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-3/"
   ],
   [
    "2027-03-04",
