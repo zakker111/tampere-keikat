@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26 10:01 UTC",
+ "generated": "2026-12-26 14:14 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
@@ -998,6 +998,15 @@
   ],
   [
    "2027-02-27",
+   "15:00",
+   "Puccini: Turandot",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot/"
+  ],
+  [
+   "2027-02-27",
    "",
    "Mikko Alatalo & Brothers Band / Coitus Int 50 Revival, Alwari Tuohitorvi Revisited, Nolo & Rähjä, Sidi & Hermottomat: Suuri Manserock-spektaakkeli:",
    "Pakkahuone",
@@ -1076,15 +1085,6 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/mikael-gabriel-support-mikael-laurent-06-03-2027/"
-  ],
-  [
-   "2027-03-09",
-   "17:00",
-   "Puccini: Turandot",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-5/"
   ],
   [
    "2027-03-09",
@@ -1205,21 +1205,12 @@
   ],
   [
    "2027-03-20",
-   "18:00",
+   "14:00",
    "RAPARPERITAIVAS – Ilta Göstä Sundqvistin kanssa",
    "Tampere-talo",
    "other",
    0,
-   "https://www.tampere-talo.fi/tapahtuma/raparperitaivas-ilta-gosta-sundqvistin-kanssa-2/"
-  ],
-  [
-   "2027-03-20",
-   "19:00",
-   "Black Swan",
-   "Tampere-talo",
-   "other",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/black-swan-joutsenlammen-katketty-tarina/"
+   "https://www.tampere-talo.fi/tapahtuma/raparperitaivas-ilta-gosta-sundqvistin-kanssa/"
   ],
   [
    "2027-03-20",
@@ -1229,6 +1220,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/pulse-20-03-2027/"
+  ],
+  [
+   "2027-03-21",
+   "14:00",
+   "Black Swan",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/black-swan-joutsenlammen-katketty-tarina-2/"
   ],
   [
    "2027-03-21",
