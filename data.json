@@ -1,40 +1,20 @@
 {
- "generated": "2026-12-25 20:35 UTC",
+ "generated": "2026-12-26 10:01 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
- "errors": [
-  "kohokohdat: 502 Server Error: Bad Gateway for url: https://kohokohdat.fi/tampere/tapahtumat-tampere/keikat-tampere-tammikuu/"
- ],
+ "errors": [],
  "source_status": {
   "pakkahuone": "OK",
   "keikat_live": "OK",
   "puistokonsertit": "NO_UPCOMING_EVENTS",
   "vastavirta": "OK",
   "tampere_filharmonia": "OK",
-  "kohokohdat": "FAILED",
   "tampere_talo": "OK",
   "tampere_kirjastot": "OK",
-  "meteli": "BLOCKED"
+  "meteli": "BLOCKED",
+  "kohokohdat": "OK"
  },
  "carried_over": {},
  "events": [
-  [
-   "2026-12-25",
-   "17:00",
-   "Live music afterwork - Riika & Dad",
-   "Hämeenkatu 26",
-   "rock",
-   0,
-   "https://keikat.live/keikka/12034-live-music-afterwork-riika-dad"
-  ],
-  [
-   "2026-12-25",
-   "20:00",
-   "JOULUREGGAE : Jere Dangerous & Friends",
-   "Vastavirta-Klubi",
-   "other",
-   1,
-   "https://facebook.com/events/s/vastavirta-joulureggae-2026/1743906077340056/"
-  ],
   [
    "2026-12-26",
    "19:00",
@@ -79,6 +59,15 @@
    "other",
    1,
    "https://facebook.com/events/s/hulluklubi-44-kuolema-duo-visi/1500389405392318/"
+  ],
+  [
+   "2026-12-27",
+   "19:00",
+   "Välipäivärock: HEPUT soittaa Eppuja",
+   "Katubaari Axu",
+   "rock",
+   0,
+   "https://keikat.live/keikka/11518-valipaivarock-heput-soittaa-eppuja"
   ],
   [
    "2026-12-30",
@@ -142,6 +131,33 @@
    "other",
    1,
    "https://www.facebook.com/events/1449097783449710"
+  ],
+  [
+   "2027-01-03",
+   "",
+   "Telakka Jazz 2027",
+   "Telakan keikat",
+   "jazz",
+   0,
+   "https://kohokohdat.fi/tampere/tapahtuma/telakka-jazz/"
+  ],
+  [
+   "2027-01-03",
+   "",
+   "Telakka Jazz: KAOSSA (Kantonen-Ospovat-Saastamoinen), Rauhala-Herrala, Jussi Suonikko + DJ Matti Nives",
+   "Telakan keikat",
+   "jazz",
+   0,
+   "https://kohokohdat.fi/tampere/tapahtuma/telakka-jazz-kaossa-kantonen-ospovat-saastamoinen-rauhala-herrala-jussi-suonikko-dj-matti-nives/"
+  ],
+  [
+   "2027-01-03",
+   "",
+   "Telakka Jazz: Piip, Pepa Päivinen Peace Pipe, Fjälen Grim + DJ Matti Nives",
+   "Telakan keikat",
+   "jazz",
+   0,
+   "https://kohokohdat.fi/tampere/tapahtuma/telakka-jazz-piip-pepa-paivinen-peace-pipe-fjalen-grim-dj-matti-nives/"
   ],
   [
    "2027-01-05",
@@ -225,6 +241,24 @@
    "https://tullikamari.fi/tapahtumat/dj-riku-08-01-2027/"
   ],
   [
+   "2027-01-08",
+   "",
+   "Tampereen TalviHelvetti 2027",
+   "Tavara-asema",
+   "other",
+   0,
+   "https://kohokohdat.fi/tampere/tapahtuma/tampereen-talvihelvetti/"
+  ],
+  [
+   "2027-01-08",
+   "",
+   "Marjo Leinonen & The BubliCans",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://kohokohdat.fi/tampere/tapahtuma/marjo-leinonen-the-bublicans/"
+  ],
+  [
    "2027-01-09",
    "15:00",
    "Uudenvuodenkonsertti: Beethoven 5",
@@ -259,6 +293,15 @@
    "electronic",
    0,
    "https://tullikamari.fi/tapahtumat/djt-sami-riku-09-01-2027/"
+  ],
+  [
+   "2027-01-09",
+   "",
+   "J. Jyrkänkoski Jam Blues Band feat. Pepe Ahlqvist, Sidi & The Crayons",
+   "Telakan keikat",
+   "jazz",
+   0,
+   "https://kohokohdat.fi/tampere/tapahtuma/j-jyrkankoski-jam-blues-band-feat-pepe-ahlqvist-sidi-the-crayons/"
   ],
   [
    "2027-01-13",
@@ -450,6 +493,15 @@
    "https://tullikamari.fi/tapahtumat/wolfram-support-pretty-21-01-2027/"
   ],
   [
+   "2027-01-21",
+   "",
+   "Annika Pudas: Romantica (levyjulkkarit) + Saga Mast",
+   "G Livelab Tampere",
+   "other",
+   0,
+   "https://kohokohdat.fi/tampere/tapahtuma/annika-pudas-romantica-levyjulkkarit-saga-mast/"
+  ],
+  [
    "2027-01-22",
    "19:00",
    "Suuret leffahitit",
@@ -486,6 +538,15 @@
    "https://tullikamari.fi/tapahtumat/dj-sara-maaria-22-01-2027/"
   ],
   [
+   "2027-01-22",
+   "",
+   "Hilland Playboys, Hot Streaks",
+   "Telakan keikat",
+   "other",
+   0,
+   "https://kohokohdat.fi/tampere/tapahtuma/hilland-playboys-hot-streaks-2/"
+  ],
+  [
    "2027-01-23",
    "",
    "Graveyard Johnnys (UK), Dry Tortugas (Ger), Dead Shout (UK), Rockin’ Paradox (Fin) + DJ Paha Setä: Blackbird Stomp",
@@ -493,6 +554,15 @@
    "electronic",
    0,
    "https://tullikamari.fi/tapahtumat/graveyard-johnnys-uk-dry-tortugas-ger-dead-shout-uk-rockin-paradox-fin-dj-paha-seta-23-01-2027/"
+  ],
+  [
+   "2027-01-23",
+   "",
+   "Joni Ekman Group, Albert",
+   "Telakan keikat",
+   "other",
+   0,
+   "https://kohokohdat.fi/tampere/tapahtuma/joni-ekman-group-albert/"
   ],
   [
    "2027-01-24",
@@ -511,6 +581,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/jere-toivonen-pekka-juntunen-26-01-2027/"
+  ],
+  [
+   "2027-01-27",
+   "",
+   "Roamin Street Bandin Gumbo Club Huurteessa",
+   "Public House Huurre",
+   "electronic",
+   0,
+   "https://kohokohdat.fi/tampere/tapahtuma/roamin-street-bandin-gumbo-club-huurteessa-2-2027-01-27/"
   ],
   [
    "2027-01-28",
@@ -936,15 +1015,6 @@
    "https://tullikamari.fi/tapahtumat/risto-nevala-duo-02-03-2027/"
   ],
   [
-   "2027-03-03",
-   "18:30",
-   "Puccini: Turandot",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-3/"
-  ],
-  [
    "2027-03-04",
    "",
    "Mikkey Dee & Friends",
@@ -1006,6 +1076,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/mikael-gabriel-support-mikael-laurent-06-03-2027/"
+  ],
+  [
+   "2027-03-09",
+   "17:00",
+   "Puccini: Turandot",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-5/"
   ],
   [
    "2027-03-09",
@@ -1126,12 +1205,12 @@
   ],
   [
    "2027-03-20",
-   "14:00",
+   "18:00",
    "RAPARPERITAIVAS – Ilta Göstä Sundqvistin kanssa",
    "Tampere-talo",
    "other",
    0,
-   "https://www.tampere-talo.fi/tapahtuma/raparperitaivas-ilta-gosta-sundqvistin-kanssa/"
+   "https://www.tampere-talo.fi/tapahtuma/raparperitaivas-ilta-gosta-sundqvistin-kanssa-2/"
   ],
   [
    "2027-03-20",
