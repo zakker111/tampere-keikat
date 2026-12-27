@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-26 22:52 UTC",
+ "generated": "2026-12-27 10:20 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
-  "tampere_filharmonia": "NO_EVENTS_OR_PARSE_FAILURE",
-  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "pakkahuone": "OK",
   "keikat_live": "OK",
   "vastavirta": "OK",
+  "puistokonsertit": "NO_UPCOMING_EVENTS",
+  "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
   "tampere_kirjastot": "OK",
   "meteli": "BLOCKED",
@@ -16,33 +16,6 @@
  "carried_over": {},
  "events": [
   [
-   "2026-12-26",
-   "19:00",
-   "Välipäivärock: HEPUT soittaa Eppuja",
-   "Katubaari Axu",
-   "rock",
-   0,
-   "https://keikat.live/keikka/11518-valipaivarock-heput-soittaa-eppuja"
-  ],
-  [
-   "2026-12-26",
-   "20:30",
-   "CLUB27 : Kalle Kinos, 6mäki, Nuori Ilves & Uto Epilä, PaDa & Mimosa, E-E Meino, Nelikasi",
-   "Vastavirta-Klubi",
-   "other",
-   0,
-   "https://www.vastavirta.net"
-  ],
-  [
-   "2026-12-26",
-   "",
-   "DJ:t Sara-Maaria & Riku: Tapsan tanssit",
-   "Klubi",
-   "electronic",
-   0,
-   "https://tullikamari.fi/tapahtumat/djt-sara-maaria-riku-26-12-2026/"
-  ],
-  [
    "2026-12-27",
    "17:00",
    "Hullu!Klubi : Kuolema-duo (20.00), Tähdet & Don (19.15), Vision 2000 (18.30), Sado Mode (17.45), Saara Heikkilä & Saki Yokayama (17.00)",
@@ -50,6 +23,15 @@
    "other",
    1,
    "https://facebook.com/events/s/hulluklubi-44-kuolema-duo-visi/1500389405392318/"
+  ],
+  [
+   "2026-12-27",
+   "19:00",
+   "Välipäivärock: HEPUT soittaa Eppuja",
+   "Katubaari Axu",
+   "rock",
+   0,
+   "https://keikat.live/keikka/11518-valipaivarock-heput-soittaa-eppuja"
   ],
   [
    "2026-12-30",
@@ -665,6 +647,15 @@
   ],
   [
    "2027-01-29",
+   "09:45",
+   "Open Rehearsal",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tamperefilharmonia.fi/en/tapahtuma/?event-id=6a327689a7cd070007b2df8c&date=29.01.2027&time=09.45+-+13.00"
+  ],
+  [
+   "2027-01-29",
    "17:00",
    "Tampere Chamber Music: Beethovenin sonaatit 1 & 5",
    "Tampere-talo",
@@ -881,6 +872,15 @@
   ],
   [
    "2027-02-13",
+   "14:00",
+   "Tampere Philharmonic Orchestra presents: Jazz Club Vibes",
+   "G Livelab Tampere",
+   "classical",
+   0,
+   "https://www.tamperefilharmonia.fi/en/dynamic-event/tampere-philharmonic-orchestra-presents-jazz-club-vibes/"
+  ],
+  [
+   "2027-02-13",
    "20:00",
    "Kaseva",
    "Klubi",
@@ -1021,7 +1021,7 @@
    "Tampere-talo",
    "classical",
    0,
-   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-2/"
+   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot/"
   ],
   [
    "2027-02-27",
@@ -1223,12 +1223,21 @@
   ],
   [
    "2027-03-20",
-   "14:00",
+   "18:00",
    "RAPARPERITAIVAS – Ilta Göstä Sundqvistin kanssa",
    "Tampere-talo",
    "other",
    0,
-   "https://www.tampere-talo.fi/tapahtuma/raparperitaivas-ilta-gosta-sundqvistin-kanssa/"
+   "https://www.tampere-talo.fi/tapahtuma/raparperitaivas-ilta-gosta-sundqvistin-kanssa-2/"
+  ],
+  [
+   "2027-03-20",
+   "19:00",
+   "Black Swan",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/black-swan-joutsenlammen-katketty-tarina/"
   ],
   [
    "2027-03-20",
@@ -1238,15 +1247,6 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/pulse-20-03-2027/"
-  ],
-  [
-   "2027-03-21",
-   "14:00",
-   "Black Swan",
-   "Tampere-talo",
-   "other",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/black-swan-joutsenlammen-katketty-tarina-2/"
   ],
   [
    "2027-03-21",
@@ -1508,6 +1508,15 @@
    "classical",
    0,
    "https://www.tampere-talo.fi/tapahtuma/blind-symphony/"
+  ],
+  [
+   "2027-04-11",
+   "15:00",
+   "Afternoon of Fauns: Humourist & Activist",
+   "Sara Hildén Art Museum",
+   "classical",
+   0,
+   "https://www.tamperefilharmonia.fi/en/tapahtuma/?event-id=6b0035388e81bc0007ed660f&date=11.04.2027&time=15.00+-+16.00"
   ],
   [
    "2027-04-11",
