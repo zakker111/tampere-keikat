@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-27 22:56 UTC",
+ "generated": "2026-12-28 11:33 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
   "pakkahuone": "OK",
-  "tampere_filharmonia": "NO_EVENTS_OR_PARSE_FAILURE",
-  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "keikat_live": "NO_EVENTS_OR_PARSE_FAILURE",
+  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "vastavirta": "OK",
+  "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
   "tampere_kirjastot": "OK",
   "meteli": "BLOCKED",
@@ -15,15 +15,6 @@
  },
  "carried_over": {},
  "events": [
-  [
-   "2026-12-27",
-   "17:00",
-   "Hullu!Klubi : Kuolema-duo (20.00), Tähdet & Don (19.15), Vision 2000 (18.30), Sado Mode (17.45), Saara Heikkilä & Saki Yokayama (17.00)",
-   "Terassi Pub Yläkerta",
-   "other",
-   1,
-   "https://facebook.com/events/s/hulluklubi-44-kuolema-duo-visi/1500389405392318/"
-  ],
   [
    "2026-12-30",
    "20:00",
@@ -244,7 +235,7 @@
    "2027-01-09",
    "16:00",
    "Roskis levyjulkkarit",
-   "Terassi Pub Yläkerta",
+   "Vastavirta-Klubi",
    "other",
    1,
    "https://www.vastavirta.net"
@@ -638,6 +629,15 @@
   ],
   [
    "2027-01-29",
+   "09:45",
+   "Open Rehearsal",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tamperefilharmonia.fi/en/tapahtuma/?event-id=6a327689a7cd070007b2df8c&date=29.01.2027&time=09.45+-+13.00"
+  ],
+  [
+   "2027-01-29",
    "17:00",
    "Tampere Chamber Music: Beethovenin sonaatit 1 & 5",
    "Tampere-talo",
@@ -854,6 +854,15 @@
   ],
   [
    "2027-02-13",
+   "14:00",
+   "Tampere Philharmonic Orchestra presents: Jazz Club Vibes",
+   "G Livelab Tampere",
+   "classical",
+   0,
+   "https://www.tamperefilharmonia.fi/en/dynamic-event/tampere-philharmonic-orchestra-presents-jazz-club-vibes/"
+  ],
+  [
+   "2027-02-13",
    "20:00",
    "Kaseva",
    "Klubi",
@@ -989,15 +998,6 @@
   ],
   [
    "2027-02-27",
-   "15:00",
-   "Puccini: Turandot",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot/"
-  ],
-  [
-   "2027-02-27",
    "",
    "Mikko Alatalo & Brothers Band / Coitus Int 50 Revival, Alwari Tuohitorvi Revisited, Nolo & Rähjä, Sidi & Hermottomat: Suuri Manserock-spektaakkeli:",
    "Pakkahuone",
@@ -1112,6 +1112,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/kuumaa-12-03-2027/"
+  ],
+  [
+   "2027-03-13",
+   "15:00",
+   "Puccini: Turandot",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-7/"
   ],
   [
    "2027-03-16",
@@ -1481,6 +1490,15 @@
    "classical",
    0,
    "https://www.tampere-talo.fi/tapahtuma/blind-symphony/"
+  ],
+  [
+   "2027-04-11",
+   "15:00",
+   "Afternoon of Fauns: Humourist & Activist",
+   "Sara Hildén Art Museum",
+   "classical",
+   0,
+   "https://www.tamperefilharmonia.fi/en/tapahtuma/?event-id=6b0035388e81bc0007ed660f&date=11.04.2027&time=15.00+-+16.00"
   ],
   [
    "2027-04-11",
