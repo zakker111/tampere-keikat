@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-28 17:53 UTC",
+ "generated": "2026-12-28 21:33 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
   "pakkahuone": "OK",
-  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "keikat_live": "NO_EVENTS_OR_PARSE_FAILURE",
+  "puistokonsertit": "NO_UPCOMING_EVENTS",
   "vastavirta": "OK",
   "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
@@ -675,7 +675,7 @@
   [
    "2027-01-29",
    "19:30",
-   "Dave Treganna Band, One Eye Out, Nasty Vibes",
+   "Dave Treganna Band, One Eye Out, Nasty Bombs",
    "Vastavirta-Klubi",
    "other",
    0,
@@ -719,21 +719,21 @@
   ],
   [
    "2027-01-30",
+   "19:45",
+   "SARA & AINOA",
+   "Pakkahuone",
+   "other",
+   0,
+   "https://tullikamari.fi/tapahtumat/sara-ainoa-30-01-2027/"
+  ],
+  [
+   "2027-01-30",
    "21:00",
    "Ty Roxy, Ulf Wolf, It’s About Us",
    "Vastavirta-Klubi",
    "other",
    0,
    "https://www.vastavirta.net"
-  ],
-  [
-   "2027-01-30",
-   "",
-   "Sara, Ainoa",
-   "Pakkahuone",
-   "other",
-   0,
-   "https://tullikamari.fi/tapahtumat/sara-ainoa-30-01-2027/"
   ],
   [
    "2027-02-02",
@@ -1025,6 +1025,15 @@
   ],
   [
    "2027-02-27",
+   "15:00",
+   "Puccini: Turandot",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot/"
+  ],
+  [
+   "2027-02-27",
    "",
    "Mikko Alatalo & Brothers Band / Coitus Int 50 Revival, Alwari Tuohitorvi Revisited, Nolo & Rähjä, Sidi & Hermottomat: Suuri Manserock-spektaakkeli:",
    "Pakkahuone",
@@ -1040,15 +1049,6 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/risto-nevala-duo-02-03-2027/"
-  ],
-  [
-   "2027-03-03",
-   "18:30",
-   "Puccini: Turandot",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-3/"
   ],
   [
    "2027-03-04",
