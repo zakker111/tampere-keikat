@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 18:31 UTC",
+ "generated": "2026-12-31 00:33 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
@@ -7,50 +7,14 @@
   "keikat_live": "OK",
   "vastavirta": "OK",
   "tampere_filharmonia": "OK",
+  "tampere_kirjastot": "NO_EVENTS_OR_PARSE_FAILURE",
   "tampere_talo": "OK",
-  "tampere_kirjastot": "OK",
   "puistokonsertit": "NO_UPCOMING_EVENTS",
   "meteli": "BLOCKED",
   "kohokohdat": "OK"
  },
  "carried_over": {},
  "events": [
-  [
-   "2026-12-30",
-   "19:00",
-   "Latebird’s New Year Bash",
-   "Kulttuuritalo Telakka",
-   "other",
-   0,
-   "https://keikat.live/keikka/5969-latebird-s-new-year-bash"
-  ],
-  [
-   "2026-12-30",
-   "19:00",
-   "Irkkujamit",
-   "Pub Sisko ja sen Veli",
-   "other",
-   0,
-   "https://keikat.live/keikka/6340-irkkujamit"
-  ],
-  [
-   "2026-12-30",
-   "20:00",
-   "R4VITY-bingo",
-   "Terassi Pub Yläkerta",
-   "other",
-   1,
-   "https://www.vastavirta.net"
-  ],
-  [
-   "2026-12-30",
-   "22:00",
-   "R4VITY : Kinked up, djt: Herkkisjetro, Cuntykuma b2b Tapsa, Nilkki6000, Cheezy Fingers, Dj Ronioni",
-   "Vastavirta-Klubi",
-   "electronic",
-   0,
-   "https://www.vastavirta.net"
-  ],
   [
    "2026-12-31",
    "18:00",
@@ -104,6 +68,15 @@
    "electronic",
    0,
    "https://tullikamari.fi/tapahtumat/djt-antti-h-sami-31-12-2026/"
+  ],
+  [
+   "2027-01-01",
+   "17:00",
+   "Live music afterwork - Henry Kuronen duo",
+   "Hämeenkatu 26",
+   "iskelma",
+   0,
+   "https://keikat.live/keikka/12173-live-music-afterwork-henry-kuronen-duo"
   ],
   [
    "2027-01-01",
@@ -359,30 +332,12 @@
   ],
   [
    "2027-01-14",
-   "18:00",
-   "Metso LIVE: Asla Jo",
-   "Pääkirjasto Metso",
-   "other",
-   1,
-   "https://tapahtumat.tampere.fi/fi-FI/page/6b194deb49296f00074b8eee"
-  ],
-  [
-   "2027-01-14",
    "19:00",
    "K-POP FOREVER!",
    "Tampere-talo",
    "pop",
    0,
    "https://www.tampere-talo.fi/tapahtuma/kpop-forever/"
-  ],
-  [
-   "2027-01-15",
-   "12:00",
-   "Kirjastokaraoke",
-   "Tesoman kirjasto",
-   "pop",
-   1,
-   "https://tapahtumat.tampere.fi/fi-FI/page/6b2b9718d10cb90007110c8a"
   ],
   [
    "2027-01-15",
