@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-31 15:22 UTC",
+ "generated": "2026-12-31 18:50 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
-  "pakkahuone": "OK",
   "keikat_live": "OK",
+  "pakkahuone": "OK",
   "vastavirta": "OK",
   "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
@@ -102,7 +102,7 @@
    "alkupsyke",
    "Vastavirta-Klubi",
    "other",
-   1,
+   0,
    "https://www.facebook.com/events/1449097783449710"
   ],
   [
