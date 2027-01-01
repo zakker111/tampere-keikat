@@ -1,74 +1,20 @@
 {
- "generated": "2026-12-31 18:50 UTC",
+ "generated": "2027-01-01 00:43 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
-  "keikat_live": "OK",
+  "tampere_filharmonia": "NO_EVENTS_OR_PARSE_FAILURE",
   "pakkahuone": "OK",
   "vastavirta": "OK",
-  "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
   "tampere_kirjastot": "OK",
+  "keikat_live": "OK",
   "puistokonsertit": "NO_UPCOMING_EVENTS",
   "meteli": "BLOCKED",
   "kohokohdat": "OK"
  },
  "carried_over": {},
  "events": [
-  [
-   "2026-12-31",
-   "18:00",
-   "Uudenvuoden aattoilta",
-   "Winebistro1910 viiniravintola kaupungin",
-   "other",
-   0,
-   "https://keikat.live/keikka/12035-uudenvuoden-aattoilta"
-  ],
-  [
-   "2026-12-31",
-   "20:00",
-   "Heput soittaa Eppuja",
-   "Terassi Pub Yläkerta",
-   "other",
-   1,
-   "https://www.facebook.com/events/1021543157072237/"
-  ],
-  [
-   "2026-12-31",
-   "21:00",
-   "New Year's Invasion: Skyjoggers, Echolove [EE], Pystyyn Kuolleet Hipit",
-   "Vastavirta-Klubi",
-   "rock",
-   0,
-   "https://keikat.live/keikka/11437-new-year-s-invasion-skyjoggers-echolove-ee-pystyyn-kuolleet-hipit"
-  ],
-  [
-   "2026-12-31",
-   "21:00",
-   "Perunapuffet : uuden vuoden vastaanotto",
-   "Terassi Pub Yläkerta",
-   "other",
-   1,
-   "https://facebook.com/events/s/perunabuffet-uuden-vuoden-vast/4726048524332516/"
-  ],
-  [
-   "2026-12-31",
-   "21:30",
-   "Skyjoggers (00.10), Echolove (ee) (23.00) , Pystyyn Kuolleet Hipit (22.00)",
-   "Vastavirta-Klubi",
-   "other",
-   0,
-   "https://www.vastavirta.net"
-  ],
-  [
-   "2026-12-31",
-   "",
-   "DJ:t Antti H & Sami: Hang The DJ – New Year Party!",
-   "Klubi",
-   "electronic",
-   0,
-   "https://tullikamari.fi/tapahtumat/djt-antti-h-sami-31-12-2026/"
-  ],
   [
    "2027-01-01",
    "17:00",
@@ -89,12 +35,30 @@
   ],
   [
    "2027-01-02",
+   "16:00",
+   "Pizza e Birra: Kaisa Karhunen",
+   "Vuolteenkatu 1",
+   "other",
+   0,
+   "https://keikat.live/keikka/9473-pizza-e-birra-kaisa-karhunen"
+  ],
+  [
+   "2027-01-02",
    "19:00",
    "Pillars Trio (19.00), Crisella (20.00), Aaro Joki yhtye (21.00)",
    "Terassi Pub Yläkerta",
    "other",
    1,
    "https://www.vastavirta.net"
+  ],
+  [
+   "2027-01-02",
+   "20:00",
+   "Paleface & DJ Leijonamieli",
+   "G Livelab",
+   "hiphop",
+   0,
+   "https://keikat.live/keikka/8033-paleface-dj-leijonamieli"
   ],
   [
    "2027-01-02",
@@ -619,15 +583,6 @@
    "https://tullikamari.fi/tapahtumat/jere-toivonen-pekka-juntunen-26-01-2027/"
   ],
   [
-   "2027-01-27",
-   "",
-   "Roamin Street Bandin Gumbo Club Huurteessa",
-   "Public House Huurre",
-   "electronic",
-   0,
-   "https://kohokohdat.fi/tampere/tapahtuma/roamin-street-bandin-gumbo-club-huurteessa-2-2027-01-27/"
-  ],
-  [
    "2027-01-28",
    "17:00",
    "Hullu!Klubi : Kokoomus, Rosazol, Primitive Future, Kärsimys, Sumu",
@@ -680,15 +635,6 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/pekka-laine-the-enchanted-tinyhawk-bizzarro-28-01-2027/"
-  ],
-  [
-   "2027-01-29",
-   "09:45",
-   "Open Rehearsal",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tamperefilharmonia.fi/en/tapahtuma/?event-id=6a327689a7cd070007b2df8c&date=29.01.2027&time=09.45+-+13.00"
   ],
   [
    "2027-01-29",
@@ -890,15 +836,6 @@
   ],
   [
    "2027-02-13",
-   "14:00",
-   "Tampere Philharmonic Orchestra presents: Jazz Club Vibes",
-   "G Livelab Tampere",
-   "classical",
-   0,
-   "https://www.tamperefilharmonia.fi/en/dynamic-event/tampere-philharmonic-orchestra-presents-jazz-club-vibes/"
-  ],
-  [
-   "2027-02-13",
    "20:00",
    "Kaseva",
    "Klubi",
@@ -979,6 +916,15 @@
    "https://tullikamari.fi/tapahtumat/umk-viewing-party-20-02-2027/"
   ],
   [
+   "2027-02-20",
+   "",
+   "Uuden Musiikin Kilpailu 2027 – UMK Tampereella",
+   "Nokia Arena",
+   "other",
+   0,
+   "https://kohokohdat.fi/tampere/tapahtuma/uuden-musiikin-kilpailu/"
+  ],
+  [
    "2027-02-21",
    "15:00",
    "Faunien iltapäivä: The Dark Train",
@@ -995,6 +941,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/tarja-turunen-support-lily-lowe-nor-symphonity-cze-23-02-2027/"
+  ],
+  [
+   "2027-02-24",
+   "",
+   "Roamin Street Bandin Gumbo Club Huurteessa",
+   "Public House Huurre",
+   "electronic",
+   0,
+   "https://kohokohdat.fi/tampere/tapahtuma/roamin-street-bandin-gumbo-club-huurteessa-2-2027-02-24/"
   ],
   [
    "2027-02-25",
@@ -1526,15 +1481,6 @@
    "classical",
    0,
    "https://www.tampere-talo.fi/tapahtuma/blind-symphony/"
-  ],
-  [
-   "2027-04-11",
-   "15:00",
-   "Afternoon of Fauns: Humourist & Activist",
-   "Sara Hildén Art Museum",
-   "classical",
-   0,
-   "https://www.tamperefilharmonia.fi/en/tapahtuma/?event-id=6b0035388e81bc0007ed660f&date=11.04.2027&time=15.00+-+16.00"
   ],
   [
    "2027-04-11",
