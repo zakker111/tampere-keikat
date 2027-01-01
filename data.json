@@ -1,14 +1,14 @@
 {
- "generated": "2027-01-01 00:43 UTC",
+ "generated": "2027-01-01 11:08 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
-  "tampere_filharmonia": "NO_EVENTS_OR_PARSE_FAILURE",
   "pakkahuone": "OK",
+  "keikat_live": "OK",
   "vastavirta": "OK",
+  "tampere_filharmonia": "OK",
   "tampere_talo": "OK",
   "tampere_kirjastot": "OK",
-  "keikat_live": "OK",
   "puistokonsertit": "NO_UPCOMING_EVENTS",
   "meteli": "BLOCKED",
   "kohokohdat": "OK"
@@ -638,6 +638,15 @@
   ],
   [
    "2027-01-29",
+   "09:45",
+   "Open Rehearsal",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tamperefilharmonia.fi/en/tapahtuma/?event-id=6a327689a7cd070007b2df8c&date=29.01.2027&time=09.45+-+13.00"
+  ],
+  [
+   "2027-01-29",
    "17:00",
    "Tampere Chamber Music: Beethovenin sonaatit 1 & 5",
    "Tampere-talo",
@@ -692,12 +701,30 @@
   ],
   [
    "2027-01-30",
+   "19:00",
+   "Punainen Korppi, Huone, Kaide Luukkonen & Lupaus",
+   "Terassi Pub Yläkerta",
+   "other",
+   1,
+   "https://www.vastavirta.net"
+  ],
+  [
+   "2027-01-30",
    "19:45",
    "SARA & AINOA",
    "Pakkahuone",
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/sara-ainoa-30-01-2027/"
+  ],
+  [
+   "2027-01-30",
+   "21:00",
+   "Ty Roxy, Ulf Wolf, It’s About Us",
+   "Vastavirta-Klubi",
+   "other",
+   0,
+   "https://www.vastavirta.net"
   ],
   [
    "2027-02-02",
@@ -752,6 +779,15 @@
    "pop",
    0,
    "https://www.tampere-talo.fi/tapahtuma/chris-klafford-the-kitchen-session-tour/"
+  ],
+  [
+   "2027-02-05",
+   "21:00",
+   "SUSI-ILTA : Mielivalta, Bulrusher, Kasa luita, Ecotage",
+   "Vastavirta-Klubi",
+   "other",
+   0,
+   "https://www.facebook.com/events/1154755747156157/"
   ],
   [
    "2027-02-05",
@@ -833,6 +869,15 @@
    "electronic",
    0,
    "https://tullikamari.fi/tapahtumat/djs-koolla-victoria-line-slaya-bit-12-02-2027/"
+  ],
+  [
+   "2027-02-13",
+   "14:00",
+   "Tampere Philharmonic Orchestra presents: Jazz Club Vibes",
+   "G Livelab Tampere",
+   "classical",
+   0,
+   "https://www.tamperefilharmonia.fi/en/dynamic-event/tampere-philharmonic-orchestra-presents-jazz-club-vibes/"
   ],
   [
    "2027-02-13",
@@ -1205,21 +1250,21 @@
   ],
   [
    "2027-03-20",
-   "19:00",
-   "Black Swan",
-   "Tampere-talo",
-   "other",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/black-swan-joutsenlammen-katketty-tarina/"
-  ],
-  [
-   "2027-03-20",
    "",
    "PULSE: The Finnish Tribute To Pink Floyd: Animals",
    "Pakkahuone",
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/pulse-20-03-2027/"
+  ],
+  [
+   "2027-03-21",
+   "14:00",
+   "Black Swan",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/black-swan-joutsenlammen-katketty-tarina-2/"
   ],
   [
    "2027-03-21",
@@ -1481,6 +1526,15 @@
    "classical",
    0,
    "https://www.tampere-talo.fi/tapahtuma/blind-symphony/"
+  ],
+  [
+   "2027-04-11",
+   "15:00",
+   "Afternoon of Fauns: Humourist & Activist",
+   "Sara Hildén Art Museum",
+   "classical",
+   0,
+   "https://www.tamperefilharmonia.fi/en/tapahtuma/?event-id=6b0035388e81bc0007ed660f&date=11.04.2027&time=15.00+-+16.00"
   ],
   [
    "2027-04-11",
