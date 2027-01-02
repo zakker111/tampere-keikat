@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02 10:27 UTC",
+ "generated": "2027-01-02 14:33 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
@@ -1016,15 +1016,6 @@
   ],
   [
    "2027-02-27",
-   "15:00",
-   "Puccini: Turandot",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot/"
-  ],
-  [
-   "2027-02-27",
    "",
    "Mikko Alatalo & Brothers Band / Coitus Int 50 Revival, Alwari Tuohitorvi Revisited, Nolo & Rähjä, Sidi & Hermottomat: Suuri Manserock-spektaakkeli:",
    "Pakkahuone",
@@ -1040,6 +1031,15 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/risto-nevala-duo-02-03-2027/"
+  ],
+  [
+   "2027-03-03",
+   "18:30",
+   "Puccini: Turandot",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-3/"
   ],
   [
    "2027-03-04",
@@ -1232,21 +1232,21 @@
   ],
   [
    "2027-03-20",
+   "19:00",
+   "Black Swan",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/black-swan-joutsenlammen-katketty-tarina/"
+  ],
+  [
+   "2027-03-20",
    "",
    "PULSE: The Finnish Tribute To Pink Floyd: Animals",
    "Pakkahuone",
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/pulse-20-03-2027/"
-  ],
-  [
-   "2027-03-21",
-   "14:00",
-   "Black Swan",
-   "Tampere-talo",
-   "other",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/black-swan-joutsenlammen-katketty-tarina-2/"
   ],
   [
    "2027-03-21",
