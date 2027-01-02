@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01 21:46 UTC",
+ "generated": "2027-01-02 10:27 UTC",
  "source_note": "Auto-scraped from 9 sources. Music gigs only — theatre/comedy filtered out.",
  "errors": [],
  "source_status": {
@@ -15,24 +15,6 @@
  },
  "carried_over": {},
  "events": [
-  [
-   "2027-01-01",
-   "17:00",
-   "Live music afterwork - Henry Kuronen duo",
-   "Hämeenkatu 26",
-   "iskelma",
-   0,
-   "https://keikat.live/keikka/12173-live-music-afterwork-henry-kuronen-duo"
-  ],
-  [
-   "2027-01-01",
-   "21:00",
-   "alkucore",
-   "Vastavirta-Klubi",
-   "other",
-   1,
-   "https://www.facebook.com/events/4098974247077386/"
-  ],
   [
    "2027-01-02",
    "16:00",
@@ -1034,6 +1016,15 @@
   ],
   [
    "2027-02-27",
+   "15:00",
+   "Puccini: Turandot",
+   "Tampere-talo",
+   "classical",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot/"
+  ],
+  [
+   "2027-02-27",
    "",
    "Mikko Alatalo & Brothers Band / Coitus Int 50 Revival, Alwari Tuohitorvi Revisited, Nolo & Rähjä, Sidi & Hermottomat: Suuri Manserock-spektaakkeli:",
    "Pakkahuone",
@@ -1112,15 +1103,6 @@
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/mikael-gabriel-support-mikael-laurent-06-03-2027/"
-  ],
-  [
-   "2027-03-09",
-   "17:00",
-   "Puccini: Turandot",
-   "Tampere-talo",
-   "classical",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/puccini-turandot-5/"
   ],
   [
    "2027-03-09",
@@ -1250,21 +1232,21 @@
   ],
   [
    "2027-03-20",
-   "19:00",
-   "Black Swan",
-   "Tampere-talo",
-   "other",
-   0,
-   "https://www.tampere-talo.fi/tapahtuma/black-swan-joutsenlammen-katketty-tarina/"
-  ],
-  [
-   "2027-03-20",
    "",
    "PULSE: The Finnish Tribute To Pink Floyd: Animals",
    "Pakkahuone",
    "other",
    0,
    "https://tullikamari.fi/tapahtumat/pulse-20-03-2027/"
+  ],
+  [
+   "2027-03-21",
+   "14:00",
+   "Black Swan",
+   "Tampere-talo",
+   "other",
+   0,
+   "https://www.tampere-talo.fi/tapahtuma/black-swan-joutsenlammen-katketty-tarina-2/"
   ],
   [
    "2027-03-21",
